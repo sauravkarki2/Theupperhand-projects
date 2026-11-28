@@ -123,6 +123,8 @@ All buttons are at least 48px tall (44px in the header) and full width on phones
 
 Rules: every image is generated with Higgsfield only after the owner approves the model, settings, count and credit cost. The portrait of Saurav is the only photo with a person.
 
+Approved image set (28 Nov 2026): the real portrait (home hero), one generated photo (`band-home`, the full-width skyline band), and flat SVG illustrations for everything else (service tiles, service heroes, blog posts), built by `design/build_illustrations.py` in the brand palette with no text, numbers, people or logos. Generated photos only where mood is the point; illustrations wherever the image must explain the page. See `design/image-slots.md`.
+
 ## 7. Approved home hero copy (owner, 28 Nov 2026)
 
 - H1: "I help Melbourne businesses show up on Google and ChatGPT."
