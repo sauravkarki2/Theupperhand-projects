@@ -1,0 +1,68 @@
+[
+  {
+    "slot": "tile-local-seo",
+    "page": "/",
+    "aspect_ratio": "4:3",
+    "prompt": "An elevated view over a quiet suburban Melbourne neighbourhood: terracotta and grey tiled rooftops, gum trees, a small strip of low shops with plain awnings, streets curving away. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "tile-ai-seo",
+    "page": "/",
+    "aspect_ratio": "4:3",
+    "prompt": "A tidy home office desk by a tall window, a closed silver laptop, a ceramic mug and a small trailing plant, the window glass catching the last warm light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "band-home",
+    "page": "/",
+    "aspect_ratio": "16:9",
+    "prompt": "A wide view across Melbourne's northern suburbs from a low hill: rooftops, trees and power lines in the foreground, the distant city skyline small and hazy on the horizon. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "hero-local-seo",
+    "page": "/services/local-seo/",
+    "aspect_ratio": "4:3",
+    "prompt": "A quiet suburban shopping street corner: a small cafe with a plain dark green awning, two empty outdoor chairs, a street tree casting long shadows on the footpath. All shopfronts plain, without any signs. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "hero-ai-seo",
+    "page": "/services/ai-seo/",
+    "aspect_ratio": "4:3",
+    "prompt": "A window at dusk, the last warm glow in the sky, looking out over suburban rooftops and a few lit windows, a desk in soft focus in the foreground with a small brass lamp switched on. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "hero-website-design",
+    "page": "/services/website-design/",
+    "aspect_ratio": "4:3",
+    "prompt": "A bright timber desk with loose sheets of plain paper showing simple pencil-drawn boxes and lines, a sharpened pencil, and a laptop half open with its screen turned away. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "blog-seo-cost",
+    "page": "/blog/how-much-does-seo-cost/",
+    "aspect_ratio": "4:3",
+    "prompt": "A closed leather-bound ledger notebook and a fountain pen on a timber desk next to a small potted plant, side light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "blog-website-cost",
+    "page": "/blog/how-much-does-a-website-cost/",
+    "aspect_ratio": "4:3",
+    "prompt": "Plain natural wooden building blocks stacked into a simple house shape on a light table, soft window light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "blog-geo",
+    "page": "/blog/what-is-generative-engine-optimisation/",
+    "aspect_ratio": "4:3",
+    "prompt": "A suburban street at dusk, the last warm glow in the sky, with a single warmly lit window in a weatherboard house, a lone street lamp just switched on. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "blog-gbp-optimisation",
+    "page": "/blog/how-to-optimise-google-business-profile/",
+    "aspect_ratio": "4:3",
+    "prompt": "A small shop's glass front door standing slightly open, warm interior light spilling onto a clean tiled step, a potted olive tree beside it, no signage. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  },
+  {
+    "slot": "blog-google-reviews",
+    "page": "/blog/how-to-get-more-google-reviews/",
+    "aspect_ratio": "4:3",
+    "prompt": "A small brass service bell on a timber shop counter beside a vase of native flowers, soft afternoon light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging."
+  }
+]

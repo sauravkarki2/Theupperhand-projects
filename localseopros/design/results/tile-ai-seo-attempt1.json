@@ -1,0 +1,19 @@
+{
+  "slot": "tile-ai-seo",
+  "attempt": 1,
+  "provider": "higgsfield",
+  "model": "flux_2",
+  "params": {
+    "variant": "pro",
+    "resolution": "2k",
+    "aspect_ratio": "4:3",
+    "count": 1
+  },
+  "prompt": "A tidy home office desk by a tall window, a closed silver laptop, a ceramic mug and a small trailing plant, the window glass catching the last warm light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging.",
+  "job_id": "ad1b61bb-2022-4fa6-b298-4289d6bd5442",
+  "status": "completed",
+  "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_334zmM6QoJHyUKxzNTNAsPOmlJD/hf_20261128_074715_ad1b61bb-2022-4fa6-b298-4289d6bd5442.png",
+  "credits": 1.5,
+  "created": "2026-11-28",
+  "rejected_reason": "Apple logo on laptop, book spines, phone"
+}

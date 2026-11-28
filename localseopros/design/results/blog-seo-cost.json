@@ -1,0 +1,18 @@
+{
+  "slot": "blog-seo-cost",
+  "attempt": 1,
+  "provider": "higgsfield",
+  "model": "flux_2",
+  "params": {
+    "variant": "pro",
+    "resolution": "2k",
+    "aspect_ratio": "4:3",
+    "count": 1
+  },
+  "prompt": "A closed leather-bound ledger notebook and a fountain pen on a timber desk next to a small potted plant, side light. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging.",
+  "job_id": "c56b14d5-0bd1-4015-b9a6-875aad720ca1",
+  "status": "completed",
+  "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_334zmM6QoJHyUKxzNTNAsPOmlJD/hf_20261128_074729_c56b14d5-0bd1-4015-b9a6-875aad720ca1.png",
+  "credits": 1.5,
+  "created": "2026-11-28"
+}

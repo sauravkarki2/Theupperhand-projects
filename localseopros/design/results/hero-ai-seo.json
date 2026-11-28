@@ -1,0 +1,18 @@
+{
+  "slot": "hero-ai-seo",
+  "attempt": 1,
+  "provider": "higgsfield",
+  "model": "flux_2",
+  "params": {
+    "variant": "pro",
+    "resolution": "2k",
+    "aspect_ratio": "4:3",
+    "count": 1
+  },
+  "prompt": "A window at dusk, the last warm glow in the sky, looking out over suburban rooftops and a few lit windows, a desk in soft focus in the foreground with a small brass lamp switched on. Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging.",
+  "job_id": "19a4f5a7-ce2e-4301-ae33-392cc14ccc42",
+  "status": "completed",
+  "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_334zmM6QoJHyUKxzNTNAsPOmlJD/hf_20261128_074729_19a4f5a7-ce2e-4301-ae33-392cc14ccc42.png",
+  "credits": 1.5,
+  "created": "2026-11-28"
+}
