@@ -1,0 +1,91 @@
+---
+import { Picture } from "astro:assets";
+import portrait from "../assets/saurav-portrait.jpg";
+---
+<section class="hero-wrap bg-paper">
+  <div class="hero mx-auto max-w-page px-5 pb-12 pt-8 sm:px-8 md:pb-20 md:pt-16">
+    <h1 class="hero-h1 max-w-[18ch] text-ink">I help Melbourne businesses show up on Google and ChatGPT.</h1>
+
+    <p class="hero-sub prose-measure mt-4 text-lead text-ink/90 md:mt-6">
+      Local SEO for the Google map pack, search results and AI answers.
+      Free audit first, then from <strong class="font-semibold text-ink">$495 a month</strong>. No lock-in.
+    </p>
+
+    <div class="hero-photo">
+      <Picture
+        src={portrait}
+        formats={["avif", "webp"]}
+        fallbackFormat="jpg"
+        widths={[112, 224, 440, 880]}
+        sizes="(min-width: 768px) 440px, 56px"
+        alt="Saurav Karki, founder of Local SEO Pros"
+        loading="eager"
+        fetchpriority="high"
+        class="hero-img"
+      />
+    </div>
+
+    <p class="hero-trust text-small text-slate md:mt-6">
+      <span class="font-semibold text-ink">No account managers. You talk to me, the person doing the work.</span>{" "}
+      Building websites for Melbourne businesses since 2025.
+    </p>
+
+    <div class="hero-cta mt-6 flex flex-col gap-3 sm:flex-row md:mt-8">
+      <a href="/contact/#audit" class="btn btn-primary">Get your free SEO audit</a>
+      <a href="tel:+61473119978" class="btn btn-secondary">Or call 0473 119 978</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    grid-template-areas:
+      "h1 h1"
+      "sub sub"
+      "photo trust"
+      "cta cta";
+    column-gap: 0.875rem;
+    align-items: center;
+  }
+  .hero-h1 { grid-area: h1; }
+  .hero-sub { grid-area: sub; }
+  .hero-photo { grid-area: photo; margin-top: 1.25rem; align-self: start; }
+  .hero-trust { grid-area: trust; margin-top: 1.25rem; }
+  .hero-cta { grid-area: cta; }
+  .hero-photo :global(img) {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 9999px;
+    object-fit: cover;
+    object-position: 50% 15%;
+  }
+
+  @media (min-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr 22rem;
+      grid-template-rows: auto auto auto 1fr;
+      grid-template-areas:
+        "h1 photo"
+        "sub photo"
+        "trust photo"
+        "cta photo";
+      column-gap: 3rem;
+      align-items: start;
+    }
+    .hero-photo { margin-top: 0; }
+    .hero-trust { margin-top: 1.5rem; }
+    .hero-photo :global(img) {
+      width: 22rem;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-card);
+      object-position: 50% 30%;
+    }
+  }
+  @media (min-width: 1024px) {
+    .hero { grid-template-columns: 1fr 27.5rem; column-gap: 4.5rem; }
+    .hero-photo :global(img) { width: 27.5rem; }
+  }
+</style>

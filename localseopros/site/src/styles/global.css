@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+/* Self-hosted fonts: Latin subset WOFF2 from @fontsource, copied to public/fonts. */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-600-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-latin-600-normal.woff2") format("woff2");
+}
+
+@theme {
+  /* Brand colours (owner approved), then tested text variants. Ratios in design/style.md. */
+  --color-ink: #14213d;
+  --color-ink-2: #1c2b4d;
+  --color-paper: #fbf8f3;
+  --color-sand: #f1eadf;
+  --color-coral: #e4572e;        /* accents only, never text or text background */
+  --color-coral-deep: #b8401c;   /* buttons with white text, 5.54:1 */
+  --color-coral-dark: #9a3517;   /* button hover, 7.25:1 */
+  --color-coral-soft: #f59c7e;   /* text accent on ink only, 7.56:1 */
+  --color-teal: #1f7a6e;         /* icons and ticks only */
+  --color-teal-deep: #17645a;    /* links and text, 5.84:1 or better */
+  --color-slate: #5b6472;
+  --color-mist: #c8ceda;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+
+  /* Type scale (fluid, minor third on phones to perfect fourth on desktop) */
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.65;
+  --text-small: 0.9375rem;
+  --text-small--line-height: 1.5;
+  --text-lead: clamp(1.1875rem, 1.1rem + 0.4vw, 1.3125rem);
+  --text-lead--line-height: 1.55;
+  --text-h3: clamp(1.3125rem, 1.2rem + 0.5vw, 1.5rem);
+  --text-h3--line-height: 1.3;
+  --text-h2: clamp(1.75rem, 1.45rem + 1.4vw, 2.5rem);
+  --text-h2--line-height: 1.15;
+  --text-h1: clamp(2.125rem, 1.6rem + 2.6vw, 3.625rem);
+  --text-h1--line-height: 1.08;
+
+  --container-page: 72rem;
+  --container-prose: 40rem;
+
+  --radius-card: 0.75rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  h1 { font-size: var(--text-h1); line-height: var(--text-h1--line-height); }
+  h2 { font-size: var(--text-h2); line-height: var(--text-h2--line-height); margin-top: 2.5em; margin-bottom: 0.5em; }
+  h3 { font-size: var(--text-h3); line-height: var(--text-h3--line-height); margin-top: 2em; margin-bottom: 0.4em; }
+  p { text-wrap: pretty; }
+  a { color: var(--color-teal-deep); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--color-coral-deep); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+}
+
+@layer components {
+  .prose-measure { max-width: 65ch; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.375rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  }
+  .btn-primary { background: var(--color-coral-deep); color: #fff; }
+  .btn-primary:hover { background: var(--color-coral-dark); color: #fff; }
+  .btn-secondary { background: transparent; color: var(--color-ink); border: 2px solid var(--color-ink); }
+  .btn-secondary:hover { background: var(--color-ink); color: var(--color-paper); }
+}
