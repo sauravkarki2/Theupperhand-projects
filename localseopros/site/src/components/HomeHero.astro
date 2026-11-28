@@ -1,5 +1,5 @@
 ---
-import { Picture } from "astro:assets";
+import { Image } from "astro:assets";
 import portrait from "../assets/saurav-portrait.jpg";
 ---
 <section class="hero-wrap bg-paper">
@@ -12,10 +12,9 @@ import portrait from "../assets/saurav-portrait.jpg";
     </p>
 
     <div class="hero-photo">
-      <Picture
+      <Image
         src={portrait}
-        formats={["avif", "webp"]}
-        fallbackFormat="jpg"
+        format="webp"
         widths={[112, 224, 440, 880]}
         sizes="(min-width: 768px) 440px, 56px"
         alt="Saurav Karki, founder of Local SEO Pros"

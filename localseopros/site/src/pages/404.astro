@@ -1,0 +1,35 @@
+---
+// Served by Cloudflare Pages for any unknown URL (dist/404.html). Not indexed, no canonical.
+import Base from "../layouts/Base.astro";
+import { site } from "../data/site.js";
+
+const page = {
+  url: "/404/",
+  type: "legal",
+  page_name: "Page not found",
+  noindex: true,
+  noCanonical: true,
+  title: "Page Not Found | Local SEO Pros",
+  description: `That page does not exist. Try the services, the guides or call Local SEO Pros on ${site.phone} and Saurav will point you to the right place.`,
+};
+const links = [
+  { url: "/", label: "Back to home" },
+  { url: "/services/", label: "See the services" },
+  { url: "/blog/", label: "Read a guide" },
+  { url: "/contact/", label: "Get your free SEO audit" },
+];
+---
+<Base page={page}>
+  <section class="bg-paper">
+    <div class="mx-auto max-w-page px-5 pb-16 pt-8 sm:px-8 md:pt-12">
+      <h1 class="max-w-[20ch]">Page not found</h1>
+      <p class="prose-measure mt-4 text-lead text-ink/90">
+        That page does not exist, or it has moved. Try one of the links below, or call me on
+        <a href={site.phoneHref}>{site.phone}</a>, {site.hoursText}.
+      </p>
+      <ul class="mt-8 flex flex-wrap gap-3">
+        {links.map((l) => <li><a href={l.url} class="btn btn-secondary">{l.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>

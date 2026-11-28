@@ -1,10 +1,13 @@
 ---
-// SVG illustration (approved image set). Vector, so one file serves every screen size.
+// Illustration (approved image set). Shipped as WebP at 800 and 1600 wide; sources are SVG in design/illustrations-src.
 interface Props { src: string; alt: string; eager?: boolean; class?: string; }
 const { src, alt, eager = false, class: cls = "" } = Astro.props;
+const src2x = src.replace("-800.webp", "-1600.webp");
 ---
 <img
   src={src}
+  srcset={`${src} 800w, ${src2x} 1600w`}
+  sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
   alt={alt}
   width="800"
   height="600"

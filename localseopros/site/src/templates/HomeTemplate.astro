@@ -9,7 +9,7 @@ import Steps from "../components/Steps.astro";
 import Testimonials from "../components/Testimonials.astro";
 import Faq from "../components/Faq.astro";
 import EstimateForm from "../components/EstimateForm.astro";
-import { Picture } from "astro:assets";
+import { Image } from "astro:assets";
 import portrait from "../assets/saurav-portrait.jpg";
 const { page } = Astro.props;
 const [main, ...rest] = page.tiles;
@@ -73,7 +73,7 @@ const [main, ...rest] = page.tiles;
 
 <section class="bg-paper" aria-labelledby="about-h">
   <div class="mx-auto grid max-w-page items-center gap-8 px-5 py-14 sm:px-8 md:grid-cols-[18rem_1fr] md:py-20">
-    <Picture src={portrait} formats={["avif", "webp"]} fallbackFormat="jpg" widths={[288, 576]} sizes="(min-width: 768px) 288px, 100vw"
+    <Image src={portrait} format="webp" widths={[288, 576]} sizes="(min-width: 768px) 288px, 100vw"
       alt="Saurav Karki, founder of Local SEO Pros" loading="lazy" class="aspect-[4/5] w-full max-w-72 rounded-card object-cover object-[50%_25%]" />
     <div>
       <h2 id="about-h" class="!mt-0">{page.about.h2}</h2>

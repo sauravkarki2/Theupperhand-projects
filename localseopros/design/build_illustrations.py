@@ -1,11 +1,11 @@
 # Flat SVG illustrations in the brand palette. No text, no numbers, no people, no logos.
-# Output: site/public/illustrations/<slot>.svg (viewBox 800x600, 4:3).
+# Output: design/illustrations-src/<slot>.svg (viewBox 800x600, 4:3). Run site/scripts/render-illustrations.py afterwards to make the shipped WebP files.
 import math, os
 
 INK, INK2, PAPER, SAND, CORAL, CDEEP, TEAL, TDEEP, SLATE, MIST, WHITE = (
     "#14213D", "#1C2B4D", "#FBF8F3", "#F1EADF", "#E4572E", "#B8401C", "#1F7A6E", "#17645A", "#5B6472", "#C8CEDA", "#FFFFFF")
 TEAL_L, MIST_L, CORAL_L = "#D5E7E2", "#E4E8EF", "#F7D9CE"
-OUT = os.path.join(os.path.dirname(__file__), "..", "site", "public", "illustrations")
+OUT = os.path.join(os.path.dirname(__file__), "illustrations-src")
 os.makedirs(OUT, exist_ok=True)
 
 

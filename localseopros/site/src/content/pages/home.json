@@ -12,21 +12,21 @@
   "tiles": [
     {
       "url": "/services/local-seo/",
-      "image": "/illustrations/tile-local-seo.svg",
+      "image": "/illustrations/tile-local-seo-800.webp",
       "alt": "Illustration of a neighbourhood map with one business pin standing out",
       "text": "Get into the Google map pack and higher in local search, with your Business Profile, listings, pages and reviews worked on every month.",
       "price": "From $495 a month, no lock-in"
     },
     {
       "url": "/services/ai-seo/",
-      "image": "/illustrations/tile-ai-seo.svg",
+      "image": "/illustrations/tile-ai-seo-800.webp",
       "alt": "Illustration of an AI chat answer recommending a local business",
       "text": "Make it easier for ChatGPT, Claude and Google's AI to find and suggest you.",
       "price": "Included in local SEO"
     },
     {
       "url": "/services/website-design/",
-      "image": "/illustrations/hero-website-design.svg",
+      "image": "/illustrations/hero-website-design-800.webp",
       "alt": "Illustration of a website layout on a desktop browser and a phone",
       "text": "A fast, SEO-ready website with a page for every service.",
       "price": "From $1,500, hosting included"
