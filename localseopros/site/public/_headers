@@ -1,0 +1,14 @@
+# Cloudflare Pages response headers.
+# Hashed build files never change under the same name.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fonts never change under the same name.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images keep their file names, so cache for a week and revalidate.
+/img/*
+  Cache-Control: public, max-age=604800
+/illustrations/*
+  Cache-Control: public, max-age=604800

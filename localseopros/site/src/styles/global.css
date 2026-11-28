@@ -30,6 +30,49 @@
   src: url("/fonts/source-sans-3-latin-600-normal.woff2") format("woff2");
 }
 
+
+/* Fallback faces sized to match the web fonts, so text does not reflow when the fonts load (CLS). */
+@font-face {
+  font-family: "Source Sans 3 Fallback";
+  src: local("Arial");
+  font-style: normal;
+  font-weight: 400;
+  size-adjust: 92.68%;
+  ascent-override: 110.49%;
+  descent-override: 43.16%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Source Sans 3 Fallback";
+  src: local("Arial Bold");
+  font-style: normal;
+  font-weight: 600;
+  size-adjust: 88.62%;
+  ascent-override: 115.55%;
+  descent-override: 45.14%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Fraunces Fallback";
+  src: local("Times New Roman Bold");
+  font-style: normal;
+  font-weight: 600;
+  size-adjust: 111.40%;
+  ascent-override: 87.80%;
+  descent-override: 22.89%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Fraunces Fallback";
+  src: local("Times New Roman Bold Italic");
+  font-style: italic;
+  font-weight: 600;
+  size-adjust: 110.68%;
+  ascent-override: 88.36%;
+  descent-override: 23.04%;
+  line-gap-override: 0%;
+}
+
 @theme {
   /* Brand colours (owner approved), then tested text variants. Ratios in design/style.md. */
   --color-ink: #14213d;
@@ -45,8 +88,8 @@
   --color-slate: #5b6472;
   --color-mist: #c8ceda;
 
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-display: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Source Sans 3 Fallback", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
 
   /* Type scale (fluid, minor third on phones to perfect fourth on desktop) */
   --text-body: 1.125rem;
