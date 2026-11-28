@@ -1,0 +1,180 @@
+{
+  "url": "/services/local-seo/",
+  "type": "service",
+  "page_name": "Local SEO",
+  "order": 1,
+  "title": "Local SEO Services: No Account Managers | Local SEO Pros",
+  "description": "Local SEO services for Melbourne businesses: Google map pack, local search and AI visibility from $495 a month, no lock-in. Get your free SEO audit.",
+  "target_keyword": "local seo services",
+  "h1": "Local SEO services for Melbourne businesses",
+  "lead": "I get your business into the Google map pack and higher in local search, with AI visibility included. From <strong>$495 a month</strong> at the founding rate. No lock-in.",
+  "trust": "No account managers. You talk to me, the person doing the work.",
+  "summary": "Google map pack, local search and Business Profile work every month, with AI visibility included. From $495 a month.",
+  "image": {
+    "src": "/illustrations/hero-local-seo.svg",
+    "alt": "Illustration of Google map pack results with one business highlighted at the top"
+  },
+  "service": {
+    "name": "Local SEO",
+    "price": 495,
+    "monthly": true,
+    "priceNote": "Founding rate for the first 5 clients, month to month, AI SEO included."
+  },
+  "sections": [
+    {
+      "h2": "What's included every month",
+      "paragraphs": [
+        "Local SEO is the work that decides whether your business shows up when someone nearby searches for what you do. On Google that means two places: the map pack, the three businesses Google shows on a map, and the normal results underneath. My monthly plan covers both, plus the AI answers that more people now read first.",
+        "Every month you get the same core work, done by me:"
+      ],
+      "list": [
+        "<strong>Google Business Profile optimisation</strong> and 4 posts a month, so your profile stays complete, accurate and active.",
+        "<strong>A review request setup</strong> that makes it easy to ask real customers for honest reviews. No incentives, ever.",
+        "<strong>Australian directory listings</strong>, cleaned up first so your name, phone and suburb match everywhere, then new listings added.",
+        "<strong>One new or improved page a month</strong> for a service or area you actually serve.",
+        "<strong>On-page fixes and technical checks</strong> on your website: titles, headings, speed and anything that blocks Google.",
+        "<strong>A monthly AI visibility check</strong> across ChatGPT, Claude and Google's AI answers.",
+        "<strong>Rank tracking and a monthly report</strong>: a PDF, plus a short screen recording of me walking you through it when that helps."
+      ],
+      "after": [
+        "There are no account managers in between. The person who does the work is the person who answers your call."
+      ]
+    },
+    {
+      "h2": "Local SEO, Google Ads or doing it yourself",
+      "paragraphs": [
+        "All three can bring in customers. They suit different budgets and different amounts of patience, so here they are side by side."
+      ],
+      "table": {
+        "head": [
+          "Option",
+          "What you pay for",
+          "How quickly it works",
+          "What happens when you stop"
+        ],
+        "rows": [
+          [
+            "Google Ads",
+            "Every click, at a price set by competition in your trade",
+            "Within days of launch",
+            "The calls stop when the budget stops"
+          ],
+          [
+            "Doing it yourself",
+            "Your own time, every week",
+            "Depends on how much time you can give it",
+            "Your profile slowly goes stale"
+          ],
+          [
+            "Local SEO with me",
+            "A monthly fee, from $495 at the founding rate",
+            "Builds over months, not days",
+            "The work already done keeps working for a while"
+          ]
+        ]
+      },
+      "after": [
+        "Plenty of businesses use ads for quick calls while local SEO builds up underneath. If you would rather start with SEO only, the free audit tells you where the quick wins are, so the first months are spent on the changes most likely to bring in enquiries."
+      ]
+    },
+    {
+      "h2": "What drives the cost of local SEO",
+      "paragraphs": [
+        "Local SEO is usually priced as a monthly retainer. An independent Australian cost guide puts single-suburb local campaigns in Melbourne at about $800 to $1,500 a month (<a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au, July 2026</a>). My founding rate starts at $495 a month for the first 5 clients, in return for permission to publish a case study of the results.",
+        "The effort behind any price comes down to a few things:"
+      ],
+      "list": [
+        "<strong>How competitive your trade is</strong> in your part of Melbourne. More businesses chasing the same customers means more work to stand out.",
+        "<strong>How many services and areas</strong> you want to be found for. Each one needs its own page and its own signals.",
+        "<strong>The state of your Google Business Profile.</strong> A neglected profile with wrong categories or old hours takes longer to fix than a tidy one.",
+        "<strong>Your reviews.</strong> If competitors have far more reviews, closing that gap is part of the plan.",
+        "<strong>Your website.</strong> If it is slow or missing service pages, it may need fixing first. If it needs replacing, websites start at $1,500."
+      ],
+      "after": [
+        "The audit shows which of these apply to you before you spend anything, so you know what the first months will focus on."
+      ]
+    },
+    {
+      "h2": "How local search works in Melbourne",
+      "paragraphs": [
+        "Google's map pack leans heavily on distance. Someone searching in Epping is more likely to see businesses close to Epping than ones in Frankston, however good those are. That is why local SEO starts from where you are based and works outward over time.",
+        "If customers do not visit your premises, Google's rules say your street address should be hidden and replaced with a service area. You can list up to 20 service areas, and Google asks that the whole area stays within about two hours' drive of your base (<a href=\"https://support.google.com/business/answer/9157481\" rel=\"noopener\">Google Business Profile Help</a>). Getting this right protects your profile from suspension.",
+        "Search habits matter too. In many trades, people search for the city or for \"near me\" far more often than for a single suburb. Forty near-identical suburb pages with only the name swapped rarely help and can look like spam to Google. One strong page per service, plus genuinely useful pages for the places you really serve, usually works better."
+      ]
+    },
+    {
+      "h2": "What to expect, and what I will not promise",
+      "paragraphs": [
+        "Nobody controls Google, so nobody can honestly promise you top spot. What I can promise is clear work every month, a plain report on what changed, and straight answers when something is not moving.",
+        "Local SEO builds over months. The first month is mostly fixing: your profile, your listings and your website basics. After that the monthly work adds pages, reviews and activity that Google can see. Every month you can see your rankings and the enquiries that came from them.",
+        "Success is measured in things you can check: where you appear in the map pack for the searches you and I picked in the plan, how many people call or fill in your form from Google, and whether your profile is getting more views and reviews over time. If a number is going the wrong way, the report says so and explains what I am changing.",
+        "There is no lock-in. You pay month to month, so if it is not worth it to you, you can stop. If something is not right, you raise it with me directly, because I am the person doing the work."
+      ]
+    },
+    {
+      "h2": "Keeping your rankings once you have them",
+      "paragraphs": [
+        "Rankings are not a one-off job. Competitors keep improving, and Google keeps checking whether your details are current. A few habits protect the ground you gain:"
+      ],
+      "list": [
+        "Keep asking happy and unhappy customers alike for honest reviews, and reply to every one.",
+        "Tell me when your hours, phone number or services change, so I can update them everywhere at once.",
+        "Send me photos of real work as it happens. Fresh, real photos keep your profile alive.",
+        "Let me know about new services early, so they get a page before you need the calls."
+      ],
+      "after": [
+        "If you ever stop the monthly plan, these habits are the ones worth keeping."
+      ]
+    }
+  ],
+  "stepsHeading": "How local SEO with me works",
+  "steps": [
+    {
+      "title": "Free audit",
+      "text": "I check your map pack position, Business Profile, reviews compared with nearby competitors, and whether AI tools mention you. You get a PDF and, when it helps, a short screen recording."
+    },
+    {
+      "title": "A plan for your business",
+      "text": "You and I agree which services and areas matter most and what to fix first. No lock-in contract to sign."
+    },
+    {
+      "title": "Monthly work",
+      "text": "Profile updates and posts, listings, one new or improved page, on-page fixes and review requests. All done by me."
+    },
+    {
+      "title": "Monthly report",
+      "text": "Rankings, enquiries and what I did, in plain English, plus a screen recording when that is easier to follow."
+    }
+  ],
+  "related": [
+    "/services/ai-seo/",
+    "/services/website-design/"
+  ],
+  "relatedBlog": "/blog/how-much-does-seo-cost/",
+  "faqs": [
+    {
+      "q": "How much do your local SEO services cost?",
+      "a": "From $495 a month at the founding rate, for the first 5 clients, in return for permission to publish a case study. AI visibility work is included. No GST is charged and there is no lock-in."
+    },
+    {
+      "q": "How long until I see results?",
+      "a": "It builds over months, not days. The first month is mostly fixing your profile, listings and website basics. Your monthly report shows what moved, so you are never guessing."
+    },
+    {
+      "q": "Do I have to sign a long contract?",
+      "a": "No. It is month to month. If it stops being worth it for you, you can stop."
+    },
+    {
+      "q": "Can you promise I will be top of Google Maps?",
+      "a": "No, and be careful of anyone who does. Nobody controls Google. I can promise honest work every month and a clear report on the results."
+    },
+    {
+      "q": "Do I need a new website for local SEO?",
+      "a": "Not always. Many sites only need fixes, which are part of the monthly work. If yours is holding you back, I can build a new SEO-ready site from $1,500."
+    },
+    {
+      "q": "Do you work with businesses outside Melbourne?",
+      "a": "Yes. I meet clients in person anywhere in Melbourne and work online with local businesses anywhere in Australia."
+    }
+  ]
+}

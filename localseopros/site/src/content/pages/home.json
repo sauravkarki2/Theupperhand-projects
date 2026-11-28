@@ -1,0 +1,118 @@
+{
+  "url": "/",
+  "type": "home",
+  "page_name": "Home",
+  "title": "Local SEO Melbourne: Map Pack & AI Search | Local SEO Pros",
+  "description": "Local SEO in Melbourne: show up in the Google map pack, search and ChatGPT. Free audit first, then from $495 a month, no lock-in. Get your free SEO audit.",
+  "target_keyword": "local seo melbourne",
+  "h1": "I help Melbourne businesses show up on Google and ChatGPT.",
+  "summary": "Local SEO, AI search visibility and SEO-ready websites for Melbourne businesses, done by one person.",
+  "servicesHeading": "Three ways I help local businesses get found",
+  "servicesIntro": "Most clients start with local SEO. AI visibility is included, and a new website is there if yours is holding you back.",
+  "tiles": [
+    {
+      "url": "/services/local-seo/",
+      "image": "/illustrations/tile-local-seo.svg",
+      "alt": "Illustration of a neighbourhood map with one business pin standing out",
+      "text": "Get into the Google map pack and higher in local search, with your Business Profile, listings, pages and reviews worked on every month.",
+      "price": "From $495 a month, no lock-in"
+    },
+    {
+      "url": "/services/ai-seo/",
+      "image": "/illustrations/tile-ai-seo.svg",
+      "alt": "Illustration of an AI chat answer recommending a local business",
+      "text": "Make it easier for ChatGPT, Claude and Google's AI to find and suggest you.",
+      "price": "Included in local SEO"
+    },
+    {
+      "url": "/services/website-design/",
+      "image": "/illustrations/hero-website-design.svg",
+      "alt": "Illustration of a website layout on a desktop browser and a phone",
+      "text": "A fast, SEO-ready website with a page for every service.",
+      "price": "From $1,500, hosting included"
+    }
+  ],
+  "band": {
+    "alt": "Melbourne's northern suburbs in late afternoon light, with the city skyline in the distance",
+    "caption": "From Craigieburn to the city, I work with businesses right across Melbourne."
+  },
+  "stepsHeading": "How it works",
+  "steps": [
+    {
+      "title": "Free audit",
+      "text": "I check where you show up on Google Maps, in search and in AI answers, and how your reviews compare with nearby competitors. You get a PDF, plus a short screen recording when it helps."
+    },
+    {
+      "title": "A plan",
+      "text": "You and I agree what matters most for your business and what to fix first. No lock-in contract."
+    },
+    {
+      "title": "Monthly work",
+      "text": "Business Profile updates and posts, directory listings, a new or improved page and review requests, all done by me."
+    },
+    {
+      "title": "Monthly report",
+      "text": "Rankings, enquiries and what I did, in plain English. If it stops being worth it, you can stop."
+    }
+  ],
+  "pricing": {
+    "h2": "Simple pricing, no lock-in",
+    "paragraphs": [
+      "Local SEO starts at <strong>$495 a month</strong>. That is a founding rate for my first 5 clients, in return for permission to publish a case study of your results. AI visibility work is included, not sold as an extra.",
+      "Need a new website as well? Websites start at <strong>$1,500</strong>, including hosting. No GST is charged on either."
+    ],
+    "includes": [
+      "Google Business Profile optimisation and 4 posts a month",
+      "Review request setup, with no incentives",
+      "Australian directory listings cleaned up and added",
+      "One new or improved page a month",
+      "On-page fixes and technical checks",
+      "Monthly AI visibility check",
+      "Monthly report, PDF plus screen recording"
+    ]
+  },
+  "testimonialsHeading": "What clients say",
+  "testimonialsNote": "These Google reviews are from clients whose websites I built. Local SEO case studies will follow from my founding clients.",
+  "testimonials": [
+    "Rajiv P.",
+    "Prakash S.",
+    "Sulov G."
+  ],
+  "about": {
+    "h2": "No account managers. Just me.",
+    "paragraphs": [
+      "I'm Saurav, and I run Local SEO Pros from Craigieburn. I have been building websites for Melbourne businesses since 2025, and local SEO is now my main focus.",
+      "When you work with me, the person on the phone is the person doing the work. Nothing is outsourced or handed to someone junior."
+    ]
+  },
+  "areas": {
+    "h2": "Where I work",
+    "text": "I'm based in Craigieburn and meet clients anywhere in Melbourne. The work itself is online, so I also help local businesses anywhere in Australia."
+  },
+  "faqs": [
+    {
+      "q": "What is included in local SEO?",
+      "a": "Google Business Profile optimisation and 4 posts a month, review requests, directory listings, one new or improved page a month, on-page fixes, a monthly AI visibility check and a monthly report. See <a href=\"/services/local-seo/\">local SEO</a> for the details."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Local SEO starts at $495 a month at the founding rate for the first 5 clients. Websites start at $1,500 including hosting. No GST is charged."
+    },
+    {
+      "q": "Is there a contract?",
+      "a": "No lock-in. Local SEO is month to month."
+    },
+    {
+      "q": "What do I get in the free audit?",
+      "a": "A check of your Google map pack position, Business Profile, reviews compared with nearby competitors, and whether AI tools mention you. It comes as a PDF, plus a short screen recording of me explaining it when that helps."
+    },
+    {
+      "q": "Can you guarantee results?",
+      "a": "Nobody controls Google or AI tools, so I will not promise rankings. I promise honest monthly work and a clear report on what changed."
+    },
+    {
+      "q": "Do you only work in Melbourne?",
+      "a": "I meet clients in person anywhere in Melbourne and work online with local businesses across Australia."
+    }
+  ]
+}

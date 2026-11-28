@@ -1,0 +1,100 @@
+{
+  "url": "/blog/how-much-does-seo-cost/",
+  "type": "blog",
+  "page_name": "How much does SEO cost in Australia?",
+  "order": 1,
+  "date": "2026-11-28",
+  "title": "SEO Cost in Australia: What You Really Pay | Local SEO Pros",
+  "description": "SEO cost in Australia in 2026: typical monthly prices, what changes them and the red flags to avoid. Then get a free audit before you pay anyone.",
+  "target_keyword": "seo cost",
+  "h1": "SEO cost in Australia: what small businesses really pay",
+  "summary": "Typical monthly SEO prices in Australia, what drives them, and the red flags.",
+  "image": {
+    "src": "/illustrations/blog-seo-cost.svg",
+    "alt": "Illustration of a price tag beside columns rising over time"
+  },
+  "serviceUrl": "/services/local-seo/",
+  "answer": "<p>Most Australian small businesses pay about <strong>$1,500 to $3,000 a month</strong> for SEO in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Local campaigns aimed at one suburb cost less: in Melbourne they run at about $800 to $1,500 a month. My <a href=\"/services/local-seo/\">local SEO</a> starts at $495 a month at the founding rate, with AI visibility included and no lock-in.</p>",
+  "sections": [
+    {
+      "h2": "Typical SEO prices in 2026",
+      "paragraphs": [
+        "The same guide breaks prices down by city and type of campaign. These are monthly figures in Australian dollars:"
+      ],
+      "table": {
+        "head": [
+          "Type of campaign",
+          "Typical monthly cost"
+        ],
+        "rows": [
+          [
+            "Single-suburb local SEO, Melbourne",
+            "$800 to $1,500"
+          ],
+          [
+            "Small business SEO, Australia-wide",
+            "$1,500 to $3,000"
+          ],
+          [
+            "Small business SEO, Melbourne",
+            "$1,500 to $3,500"
+          ]
+        ]
+      },
+      "after": [
+        "Source: <a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au</a>, July 2026. Your quote may sit outside these ranges, but they are a fair reality check."
+      ]
+    },
+    {
+      "h2": "What changes the price",
+      "paragraphs": [
+        "Two quotes for \"SEO\" can be very different jobs. The things that move the price most are:"
+      ],
+      "list": [
+        "<strong>Competition.</strong> A plumber in a busy suburb needs more work than a niche business in a quiet one.",
+        "<strong>How many services and places</strong> you want to be found for.",
+        "<strong>Where you are starting from.</strong> A tidy Google Business Profile and a decent website need less fixing.",
+        "<strong>What is included.</strong> Some plans include content, listings and reporting. Others are mostly reporting.",
+        "<strong>Who does the work.</strong> Larger agencies carry account managers and offices. A solo specialist does not."
+      ]
+    },
+    {
+      "h2": "Red flags when you compare quotes",
+      "list": [
+        "<strong>Guaranteed rankings.</strong> Nobody controls Google. A promise of top spot is a sales line, not a plan.",
+        "<strong>Long lock-in contracts.</strong> Good results should keep you, not paperwork. Month to month is fair.",
+        "<strong>Vague deliverables.</strong> \"SEO optimisation\" is not a task list. Ask exactly what gets done each month.",
+        "<strong>No access.</strong> Your Google Business Profile and website should stay in your name."
+      ]
+    },
+    {
+      "h2": "Is SEO worth paying for?",
+      "paragraphs": [
+        "It depends on whether customers search for what you do. For most local service businesses they do, every day, and the businesses near the top of the map pack are the ones people see first. Unlike ads, the work you pay for keeps helping after the month it was done in.",
+        "It is not instant. Local SEO builds over months, so it suits businesses that can wait for results or that run ads in the meantime."
+      ]
+    },
+    {
+      "h2": "What $495 a month gets you with me",
+      "paragraphs": [
+        "My founding rate is for my first 5 clients, in return for permission to publish a case study. Each month it covers Google Business Profile optimisation and 4 posts, review requests, directory listings, one new or improved page, on-page fixes, an AI visibility check and a report you can actually read. It is month to month, and the free audit comes first so you can see what needs doing before you spend anything."
+      ]
+    }
+  ],
+  "ctaText": "Want to know what SEO would involve for your business?",
+  "ctaLink": "See what my local SEO includes",
+  "faqs": [
+    {
+      "q": "Is low-cost SEO worth it?",
+      "a": "Price alone tells you little. Ask what gets done each month, who does it, and whether you are locked in. A clear task list at a fair price beats a vague plan at any price."
+    },
+    {
+      "q": "Why do SEO quotes vary so much?",
+      "a": "Because the scope varies. Competition, the number of services and areas, the state of your website and what is included all change the work involved."
+    },
+    {
+      "q": "Is GST included in your price?",
+      "a": "I am not registered for GST, so no GST is charged on my prices."
+    }
+  ]
+}

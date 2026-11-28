@@ -1,0 +1,61 @@
+{
+  "url": "/blog/how-to-optimise-google-business-profile/",
+  "type": "blog",
+  "page_name": "How to optimise your Google Business Profile",
+  "order": 4,
+  "date": "2026-11-28",
+  "title": "Google Business Profile Optimisation Guide | Local SEO Pros",
+  "description": "Google Business Profile optimisation in 9 steps for Australian local businesses, including service areas, categories and reviews. Then get a free audit.",
+  "target_keyword": "google business profile optimisation",
+  "h1": "Google Business Profile optimisation: a 9-step guide",
+  "summary": "Nine practical steps to optimise your Google Business Profile.",
+  "image": {
+    "src": "/illustrations/blog-gbp-optimisation.svg",
+    "alt": "Illustration of a business profile card next to a checklist with most items ticked"
+  },
+  "serviceUrl": "/services/local-seo/",
+  "answer": "<p>Google Business Profile optimisation means making your profile complete, accurate and active so Google is more likely to show it in the map pack. Choose the right categories, set your service area correctly, keep hours and services up to date, add real photos, post regularly and keep collecting honest reviews. These nine steps cover the basics; ongoing profile work is part of my <a href=\"/services/local-seo/\">local SEO</a> plan.</p>",
+  "sections": [
+    {
+      "h2": "The 9 steps",
+      "list": [
+        "<strong>Pick the most accurate primary category.</strong> It is one of the strongest signals of what you do. Add secondary categories only for things you genuinely offer.",
+        "<strong>Set your address or service area correctly.</strong> If customers do not visit you, Google says to hide your address and list a service area instead (<a href=\"https://support.google.com/business/answer/9157481\" rel=\"noopener\">Google Business Profile Help</a>).",
+        "<strong>Stay within the service area limits.</strong> Google allows up to 20 service areas and asks that the whole area stays within about two hours' drive of your base. States and countries are not allowed.",
+        "<strong>Keep your hours exact,</strong> including public holidays. Wrong hours send customers to a closed door.",
+        "<strong>Use your real business name.</strong> Adding keywords or suburbs that are not part of your name breaks Google's guidelines.",
+        "<strong>Write a clear description.</strong> Say what you do, who for and where, in plain English. Check it for typos.",
+        "<strong>List your services</strong> with a sentence on each, using the words customers search for.",
+        "<strong>Add real photos regularly.</strong> Your work, your premises or your vehicle. Real beats stock every time.",
+        "<strong>Post updates and ask for reviews.</strong> Regular posts show the profile is active, and reviews build trust with both customers and Google."
+      ]
+    },
+    {
+      "h2": "Mistakes that hold profiles back",
+      "list": [
+        "Showing a home address when customers never visit. That breaks Google's rules for service-area businesses.",
+        "Details that do not match your website or directory listings.",
+        "Months without a post, a photo or a reply to a review.",
+        "Offering discounts or gifts for reviews, which Google does not allow."
+      ]
+    },
+    {
+      "h2": "How long does it take to see a change?",
+      "paragraphs": [
+        "Some fixes, such as correct categories and hours, can matter quickly. Others, like reviews and regular activity, build over months. Distance from the searcher also plays a big part in the map pack, so a well-optimised profile shows up most strongly around your base first."
+      ]
+    }
+  ],
+  "ctaText": "Want a second pair of eyes on your profile?",
+  "ctaLink": "See how local SEO with me works",
+  "faqs": [
+    {
+      "q": "Should I hide my home address on Google?",
+      "a": "If customers do not come to your address, yes. Google says service-area businesses should hide their address and list service areas instead."
+    },
+    {
+      "q": "How many service areas can I add?",
+      "a": "Up to 20, and Google asks that they stay within about two hours' drive of where your business is based."
+    }
+  ]
+}

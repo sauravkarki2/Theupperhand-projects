@@ -1,0 +1,35 @@
+---
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import Illustration from "../components/Illustration.astro";
+import Sections from "../components/Sections.astro";
+import Faq from "../components/Faq.astro";
+import EstimateForm from "../components/EstimateForm.astro";
+import { linkTo } from "../lib/pages.js";
+const { page } = Astro.props;
+const service = linkTo(page.serviceUrl);
+const date = new Date(page.date).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
+---
+<Breadcrumbs page={page} />
+<article>
+  <header class="bg-paper">
+    <div class="mx-auto grid max-w-page items-center gap-8 px-5 pb-10 pt-6 sm:px-8 md:grid-cols-[1.15fr_1fr] md:pt-10">
+      <div>
+        <h1 class="max-w-[22ch]">{page.h1}</h1>
+        <p class="mt-4 text-small text-slate">By <a href="/about/">Saurav Karki</a>, {date}</p>
+      </div>
+      <Illustration src={page.image.src} alt={page.image.alt} eager />
+    </div>
+  </header>
+  <div class="bg-paper">
+    <div class="mx-auto max-w-page px-5 pb-14 sm:px-8 md:pb-20">
+      <div class="prose-measure text-lead" set:html={page.answer} />
+      <div class="mt-10"><Sections sections={page.sections} /></div>
+      <aside class="prose-measure mt-12 rounded-card border-l-4 border-coral bg-sand p-6" style="border-radius:0 0.75rem 0.75rem 0">
+        <p class="font-semibold">{page.ctaText}</p>
+        <p class="mt-2"><a href={service.url} class="font-semibold">{page.ctaLink ?? `See ${service.page_name.toLowerCase()}`}</a></p>
+      </aside>
+    </div>
+  </div>
+</article>
+{page.faqs?.length > 0 && <Faq faqs={page.faqs} bg="bg-sand" />}
+<EstimateForm page={page} />

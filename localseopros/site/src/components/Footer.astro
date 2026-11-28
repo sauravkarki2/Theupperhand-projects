@@ -1,0 +1,50 @@
+---
+import { site } from "../data/site.js";
+import Logo from "./Logo.astro";
+const links = [
+  { href: "/services/local-seo/", label: "Local SEO" },
+  { href: "/services/ai-seo/", label: "AI SEO" },
+  { href: "/services/website-design/", label: "Website design" },
+  { href: "/about/", label: "About" },
+  { href: "/blog/", label: "Blog" },
+  { href: "/contact/", label: "Contact" },
+  { href: "/privacy-policy/", label: "Privacy policy" },
+];
+const year = new Date().getFullYear();
+---
+<footer class="bg-ink text-paper">
+  <div class="mx-auto grid max-w-page gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.2fr_1fr_1fr]">
+    <div>
+      <div class="[&_a]:text-paper [&_span.rounded-full]:bg-paper [&_span.rounded-full]:text-ink"><Logo /></div>
+      <p class="mt-4 max-w-[34ch] text-small text-mist">
+        Local SEO and websites for Melbourne businesses, from {site.locality} {site.region}. Servicing businesses Australia-wide.
+      </p>
+      <div class="mt-5 flex gap-3">
+        <a href={site.linkedin} class="grid size-11 place-items-center rounded-full bg-ink-2 text-paper hover:bg-teal-deep" aria-label="Saurav Karki on LinkedIn" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg>
+        </a>
+        <a href={site.gbp} class="grid size-11 place-items-center rounded-full bg-ink-2 text-paper hover:bg-teal-deep" aria-label="Local SEO Pros on Google" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.35 11.1H12v3.2h5.35c-.5 2.4-2.6 3.7-5.35 3.7a6 6 0 1 1 0-12c1.5 0 2.85.55 3.9 1.45l2.4-2.4A9.4 9.4 0 0 0 12 2.6a9.4 9.4 0 1 0 0 18.8c5.4 0 9.5-3.8 9.5-9.5 0-.6-.05-1.2-.15-1.8z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h2 class="!m-0 font-sans text-small font-semibold uppercase tracking-wider text-mist">Get in touch</h2>
+      <ul class="mt-4 space-y-2">
+        <li><a href={site.phoneHref} class="font-semibold text-paper no-underline hover:underline">{site.phone}</a></li>
+        <li><a href={`mailto:${site.email}`} class="text-paper no-underline hover:underline">{site.email}</a></li>
+        <li class="text-mist">{site.hoursText}</li>
+        <li class="text-mist">{site.locality} {site.region} {site.postcode}</li>
+      </ul>
+    </div>
+    <nav aria-label="Footer">
+      <h2 class="!m-0 font-sans text-small font-semibold uppercase tracking-wider text-mist">Pages</h2>
+      <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 md:grid-cols-1">
+        {links.map((l) => <li><a href={l.href} class="text-paper no-underline hover:underline">{l.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+  <div class="border-t border-paper/10">
+    <p class="mx-auto max-w-page px-5 py-5 text-small text-mist sm:px-8">© {year} {site.name}. No GST charged.</p>
+  </div>
+</footer>

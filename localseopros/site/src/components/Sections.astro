@@ -1,0 +1,52 @@
+---
+// Long-form body: each section has an h2, paragraphs (may hold simple inline HTML), and optional list or table.
+const { sections } = Astro.props;
+---
+<div class="prose-body">
+  {sections.map((s) => (
+    <section>
+      <h2>{s.h2}</h2>
+      {s.paragraphs?.map((p) => <p set:html={p} />)}
+      {s.list && (
+        <ul class="ticks">
+          {s.list.map((li) => <li set:html={li} />)}
+        </ul>
+      )}
+      {s.table && (
+        <div class="table-wrap">
+          <table>
+            <thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+            <tbody>{s.table.rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row" set:html={c} /> : <td data-label={s.table.head[i]} set:html={c} />))}</tr>)}</tbody>
+          </table>
+        </div>
+      )}
+      {s.after?.map((p) => <p set:html={p} />)}
+    </section>
+  ))}
+</div>
+
+<style>
+  .prose-body { max-width: 65ch; }
+  .prose-body :global(h2) { margin-top: 2.2em; }
+  .prose-body > section:first-child :global(h2) { margin-top: 0; }
+  .prose-body :global(p) { margin-top: 1em; }
+  .prose-body :global(.ticks) { margin-top: 1em; display: grid; gap: 0.6em; }
+  .prose-body :global(.ticks li) { position: relative; padding-left: 1.75em; }
+  .prose-body :global(.ticks li)::before {
+    content: ""; position: absolute; left: 0.1em; top: 0.45em; width: 0.9em; height: 0.5em;
+    border-left: 3px solid var(--color-teal); border-bottom: 3px solid var(--color-teal); transform: rotate(-45deg);
+  }
+  .prose-body :global(.table-wrap) { margin-top: 1.25em; overflow-x: auto; }
+  .prose-body :global(table) { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  .prose-body :global(th), .prose-body :global(td) { text-align: left; vertical-align: top; padding: 0.7em 0.8em; border-bottom: 1px solid rgb(20 33 61 / 0.12); }
+  .prose-body :global(thead th) { background: var(--color-sand); font-weight: 600; }
+  .prose-body :global(tbody th) { font-weight: 600; }
+  @media (max-width: 640px) {
+    .prose-body :global(thead) { position: absolute; left: -9999px; }
+    .prose-body :global(table), .prose-body :global(tbody), .prose-body :global(tr), .prose-body :global(th), .prose-body :global(td) { display: block; width: 100%; }
+    .prose-body :global(tr) { border: 1px solid rgb(20 33 61 / 0.12); border-radius: 0.75rem; margin-bottom: 0.875rem; overflow: hidden; }
+    .prose-body :global(tbody th) { background: var(--color-sand); border-bottom: none; }
+    .prose-body :global(td) { border-bottom: none; padding-top: 0.35em; }
+    .prose-body :global(td)::before { content: attr(data-label); display: block; font-size: 0.8125rem; font-weight: 600; color: var(--color-slate); }
+  }
+</style>

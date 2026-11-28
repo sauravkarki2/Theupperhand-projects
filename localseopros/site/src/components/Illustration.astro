@@ -1,0 +1,15 @@
+---
+// SVG illustration (approved image set). Vector, so one file serves every screen size.
+interface Props { src: string; alt: string; eager?: boolean; class?: string; }
+const { src, alt, eager = false, class: cls = "" } = Astro.props;
+---
+<img
+  src={src}
+  alt={alt}
+  width="800"
+  height="600"
+  loading={eager ? "eager" : "lazy"}
+  fetchpriority={eager ? "high" : "auto"}
+  decoding={eager ? "sync" : "async"}
+  class={`h-auto w-full rounded-card ${cls}`}
+/>

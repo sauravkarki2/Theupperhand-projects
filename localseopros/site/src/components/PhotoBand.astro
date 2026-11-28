@@ -1,0 +1,18 @@
+---
+// Full-width photo band. WebP at 640, 960, 1600 (design/image-slots.md). Below the fold, so lazy.
+const { alt, caption } = Astro.props;
+---
+<figure class="bg-ink">
+  <img
+    src="/img/band-home-960.webp"
+    srcset="/img/band-home-640.webp 640w, /img/band-home-960.webp 960w, /img/band-home-1600.webp 1600w"
+    sizes="100vw"
+    width="1600"
+    height="907"
+    alt={alt}
+    loading="lazy"
+    decoding="async"
+    class="block h-[240px] w-full object-cover sm:h-[360px] lg:h-[460px]"
+  />
+  {caption && <figcaption class="mx-auto max-w-page px-5 py-3 text-small text-mist sm:px-8">{caption}</figcaption>}
+</figure>

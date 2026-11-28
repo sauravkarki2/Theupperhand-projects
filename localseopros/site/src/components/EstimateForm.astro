@@ -1,0 +1,66 @@
+---
+// Free audit request form. Posts to the Cloudflare Pages Function at /api/contact, which redirects to /thanks/.
+import { site } from "../data/site.js";
+const { page, heading = "Get your free SEO audit" } = Astro.props;
+---
+<section id="estimate" class="scroll-mt-6 bg-ink text-paper" aria-labelledby="estimate-h">
+  <div class="mx-auto grid max-w-page gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1.15fr] md:py-20">
+    <div>
+      <h2 id="estimate-h" class="!mt-0 text-paper">{heading}</h2>
+      <p class="prose-measure mt-4 text-mist">
+        Tell me about your business and I will check where you show up on Google Maps, in search and in AI answers.
+        You get a PDF, plus a short screen recording of me explaining it when that helps. No cost, no obligation.
+      </p>
+      <ul class="mt-6 space-y-2 text-mist">
+        <li><span class="font-semibold text-paper">Call:</span> <a href={site.phoneHref} class="text-coral-soft">{site.phone}</a></li>
+        <li><span class="font-semibold text-paper">Email:</span> <a href={`mailto:${site.email}`} class="text-coral-soft">{site.email}</a></li>
+        <li><span class="font-semibold text-paper">Hours:</span> {site.hoursText}</li>
+        <li>Prefer a set time? <a href={site.calendly} class="text-coral-soft" rel="noopener">Book a 30-minute call</a>.</li>
+      </ul>
+    </div>
+
+    <form action="/api/contact" method="post" class="rounded-card bg-white p-6 text-ink sm:p-8">
+      <input type="hidden" name="page" value={page.url} />
+      <div class="hp" aria-hidden="true">
+        <label for="company_site">Leave this field empty</label>
+        <input type="text" id="company_site" name="company_site" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <label class="field">Your name <span class="req">required</span>
+          <input name="name" type="text" required autocomplete="name" />
+        </label>
+        <label class="field">Business name <span class="req">required</span>
+          <input name="business" type="text" required autocomplete="organization" />
+        </label>
+        <label class="field">Email <span class="req">required</span>
+          <input name="email" type="email" required autocomplete="email" />
+        </label>
+        <label class="field">Phone
+          <input name="phone" type="tel" autocomplete="tel" />
+        </label>
+        <label class="field">Website, if you have one
+          <input name="website" type="url" inputmode="url" placeholder="https://" />
+        </label>
+        <label class="field">Suburb or town
+          <input name="suburb" type="text" autocomplete="address-level2" />
+        </label>
+        <label class="field sm:col-span-2">What would you like more of?
+          <textarea name="message" rows="3"></textarea>
+        </label>
+      </div>
+      <button type="submit" class="btn btn-primary mt-6 w-full">Send my free audit request</button>
+      <p class="mt-3 text-small text-slate">I only use your details to reply. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .field { display: flex; flex-direction: column; gap: 0.375rem; font-weight: 600; font-size: 0.9375rem; }
+  .req { font-weight: 400; color: var(--color-slate); font-size: 0.8125rem; }
+  .field input, .field textarea {
+    font: inherit; font-weight: 400; font-size: 1rem; color: var(--color-ink);
+    border: 1.5px solid #7e8899; border-radius: 0.5rem; padding: 0.7rem 0.8rem; background: #fff; min-height: 3rem;
+  }
+  .field input:focus-visible, .field textarea:focus-visible { outline: 3px solid var(--color-coral-deep); outline-offset: 1px; }
+</style>

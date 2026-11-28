@@ -1,0 +1,99 @@
+---
+import { site } from "../data/site.js";
+import { linkTo } from "../lib/pages.js";
+import HomeHero from "../components/HomeHero.astro";
+import TrustLine from "../components/TrustLine.astro";
+import Illustration from "../components/Illustration.astro";
+import PhotoBand from "../components/PhotoBand.astro";
+import Steps from "../components/Steps.astro";
+import Testimonials from "../components/Testimonials.astro";
+import Faq from "../components/Faq.astro";
+import EstimateForm from "../components/EstimateForm.astro";
+import { Picture } from "astro:assets";
+import portrait from "../assets/saurav-portrait.jpg";
+const { page } = Astro.props;
+const [main, ...rest] = page.tiles;
+---
+<HomeHero />
+<TrustLine />
+
+<section class="bg-paper" aria-labelledby="services-h">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="services-h" class="!mt-0 max-w-[22ch]">{page.servicesHeading}</h2>
+    <p class="prose-measure mt-3 text-slate">{page.servicesIntro}</p>
+    <div class="mt-8 grid gap-6 lg:grid-cols-[1.35fr_1fr]">
+      <a href={main.url} class="group flex flex-col overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep">
+        <Illustration src={main.image} alt={main.alt} class="rounded-none" />
+        <div class="p-6">
+          <h3 class="!mt-0 group-hover:underline">{linkTo(main.url).page_name}</h3>
+          <p class="mt-2 text-ink/90">{main.text}</p>
+          <p class="mt-3 font-semibold text-teal-deep">{main.price}</p>
+        </div>
+      </a>
+      <div class="grid gap-6">
+        {rest.map((t) => (
+          <a href={t.url} class="group grid overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep sm:grid-cols-[0.9fr_1fr] lg:grid-cols-1 xl:grid-cols-[0.9fr_1fr]">
+            <Illustration src={t.image} alt={t.alt} class="rounded-none" />
+            <div class="p-5">
+              <h3 class="!mt-0 group-hover:underline">{linkTo(t.url).page_name}</h3>
+              <p class="mt-2 text-ink/90">{t.text}</p>
+              <p class="mt-3 font-semibold text-teal-deep">{t.price}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<PhotoBand alt={page.band.alt} caption={page.band.caption} />
+
+<Steps steps={page.steps} heading={page.stepsHeading} />
+
+<section class="bg-paper" aria-labelledby="price-h">
+  <div class="mx-auto grid max-w-page gap-8 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1fr] md:py-20">
+    <div>
+      <h2 id="price-h" class="!mt-0">{page.pricing.h2}</h2>
+      {page.pricing.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
+    </div>
+    <div class="rounded-card border-2 border-ink p-6 sm:p-8">
+      <p class="text-small font-semibold uppercase tracking-wider text-slate">Founding rate, 5 spots</p>
+      <p class="mt-1 font-display text-[2.5rem] font-semibold leading-none">${site.prices.localSeo}<span class="font-sans text-lead font-normal text-slate"> a month</span></p>
+      <ul class="mt-5 space-y-2">
+        {page.pricing.includes.map((i) => (
+          <li class="flex gap-2"><svg class="mt-1.5 shrink-0" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1F7A6E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{i}</span></li>
+        ))}
+      </ul>
+      <a href="#estimate" class="btn btn-primary mt-6 w-full">Get your free SEO audit</a>
+    </div>
+  </div>
+</section>
+
+<Testimonials names={page.testimonials} heading={page.testimonialsHeading} note={page.testimonialsNote} />
+
+<section class="bg-paper" aria-labelledby="about-h">
+  <div class="mx-auto grid max-w-page items-center gap-8 px-5 py-14 sm:px-8 md:grid-cols-[18rem_1fr] md:py-20">
+    <Picture src={portrait} formats={["avif", "webp"]} fallbackFormat="jpg" widths={[288, 576]} sizes="(min-width: 768px) 288px, 100vw"
+      alt="Saurav Karki, founder of Local SEO Pros" loading="lazy" class="aspect-[4/5] w-full max-w-72 rounded-card object-cover object-[50%_25%]" />
+    <div>
+      <h2 id="about-h" class="!mt-0">{page.about.h2}</h2>
+      {page.about.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
+      <p class="mt-5"><a href="/about/" class="font-semibold">More about me</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-sand" aria-labelledby="areas-h">
+  <div class="mx-auto max-w-page px-5 py-12 sm:px-8">
+    <h2 id="areas-h" class="!mt-0">{page.areas.h2}</h2>
+    <p class="prose-measure mt-3">{page.areas.text}</p>
+    <ul class="mt-5 flex flex-wrap gap-2">
+      {site.suburbs.map((s) => <li class="rounded-full border border-ink/15 bg-white px-4 py-1.5 font-semibold">{s}</li>)}
+      <li class="rounded-full bg-ink px-4 py-1.5 font-semibold text-paper">Anywhere in Melbourne</li>
+      <li class="rounded-full border border-ink/15 bg-white px-4 py-1.5 font-semibold">Online, Australia-wide</li>
+    </ul>
+  </div>
+</section>
+
+<Faq faqs={page.faqs} />
+<EstimateForm page={page} />

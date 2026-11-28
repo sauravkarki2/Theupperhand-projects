@@ -90,7 +90,7 @@
   h2 { font-size: var(--text-h2); line-height: var(--text-h2--line-height); margin-top: 2.5em; margin-bottom: 0.5em; }
   h3 { font-size: var(--text-h3); line-height: var(--text-h3--line-height); margin-top: 2em; margin-bottom: 0.4em; }
   p { text-wrap: pretty; }
-  a { color: var(--color-teal-deep); text-underline-offset: 0.18em; }
+  a { color: var(--color-teal-deep); text-decoration-line: underline; text-underline-offset: 0.18em; }
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 3px solid var(--color-coral-deep); outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) {

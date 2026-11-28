@@ -1,0 +1,34 @@
+---
+// Single catch-all route: every page in src/content/pages/ is rendered through its type's template.
+import Base from "../layouts/Base.astro";
+import HomeTemplate from "../templates/HomeTemplate.astro";
+import ServiceTemplate from "../templates/ServiceTemplate.astro";
+import AreaTemplate from "../templates/AreaTemplate.astro";
+import BlogTemplate from "../templates/BlogTemplate.astro";
+import HubTemplate from "../templates/HubTemplate.astro";
+import AboutTemplate from "../templates/AboutTemplate.astro";
+import ContactTemplate from "../templates/ContactTemplate.astro";
+import LegalTemplate from "../templates/LegalTemplate.astro";
+import { pages, pathParam } from "../lib/pages.js";
+
+export function getStaticPaths() {
+  return pages.map((page) => ({ params: { path: pathParam(page.url) }, props: { page } }));
+}
+
+const templates = {
+  home: HomeTemplate,
+  service: ServiceTemplate,
+  area: AreaTemplate,
+  blog: BlogTemplate,
+  hub: HubTemplate,
+  about: AboutTemplate,
+  contact: ContactTemplate,
+  legal: LegalTemplate,
+};
+const { page } = Astro.props;
+const Template = templates[page.type];
+if (!Template) throw new Error(`No template for page type "${page.type}" (${page.url})`);
+---
+<Base page={page}>
+  <Template page={page} />
+</Base>

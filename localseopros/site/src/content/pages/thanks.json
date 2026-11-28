@@ -1,0 +1,20 @@
+{
+  "url": "/thanks/",
+  "type": "legal",
+  "page_name": "Thank you",
+  "noindex": true,
+  "title": "Thanks, Your Request Is In | Local SEO Pros",
+  "description": "Thanks for your free SEO audit request. Saurav will be in touch soon. In the meantime, read a guide or call 0473 119 978.",
+  "h1": "Thanks, your request is in",
+  "lead": "I will look at your business and get back to you soon. If it is urgent, call me on <a href=\"tel:+61473119978\">0473 119 978</a>, 9am to 7pm, 7 days.",
+  "links": [
+    {
+      "url": "/",
+      "label": "Back to home"
+    },
+    {
+      "url": "/blog/",
+      "label": "Read a guide"
+    }
+  ]
+}

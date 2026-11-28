@@ -1,0 +1,19 @@
+---
+// Short trust facts from business/client.md trust points.
+const items = Astro.props.items ?? [
+  "Free audit first",
+  "No lock-in, month to month",
+  "You talk to me, the person doing the work",
+  "Building websites for Melbourne businesses since 2025",
+];
+---
+<section class="bg-sand" aria-label="Why work with me">
+  <ul class="mx-auto flex max-w-page flex-wrap gap-x-8 gap-y-3 px-5 py-5 sm:px-8">
+    {items.map((t) => (
+      <li class="flex items-center gap-2 font-semibold text-ink">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1F7A6E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        {t}
+      </li>
+    ))}
+  </ul>
+</section>

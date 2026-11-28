@@ -1,0 +1,22 @@
+---
+// Hero for inner pages: H1, one offer line, optional trust line, buttons, optional illustration (eager, LCP).
+import { site } from "../data/site.js";
+import Illustration from "./Illustration.astro";
+const { page, showButtons = true } = Astro.props;
+---
+<section class="bg-paper">
+  <div class={`mx-auto grid max-w-page items-center gap-8 px-5 pb-12 pt-6 sm:px-8 md:pb-16 md:pt-10 ${page.image ? "md:grid-cols-[1.1fr_1fr] md:gap-12" : ""}`}>
+    <div>
+      <h1 class="max-w-[20ch]">{page.h1}</h1>
+      {page.lead && <p class="prose-measure mt-4 text-lead text-ink/90" set:html={page.lead} />}
+      {page.trust && <p class="mt-4 text-small text-slate"><span class="font-semibold text-ink">{page.trust}</span></p>}
+      {showButtons && (
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          <a href="#estimate" class="btn btn-primary">Get your free SEO audit</a>
+          <a href={site.phoneHref} class="btn btn-secondary">Or call {site.phone}</a>
+        </div>
+      )}
+    </div>
+    {page.image && <Illustration src={page.image.src} alt={page.image.alt} eager />}
+  </div>
+</section>

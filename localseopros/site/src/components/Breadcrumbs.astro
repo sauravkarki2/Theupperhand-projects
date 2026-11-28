@@ -1,0 +1,18 @@
+---
+import { crumbs } from "../lib/schema.js";
+const { page } = Astro.props;
+const items = crumbs(page);
+---
+<nav aria-label="Breadcrumb" class="mx-auto max-w-page px-5 pt-5 sm:px-8">
+  <ol class="flex flex-wrap items-center gap-1.5 text-small text-slate">
+    {items.map((c, i) => (
+      <li class="flex items-center gap-1.5">
+        {i < items.length - 1 ? (
+          <><a href={c.url} class="text-slate">{c.name}</a><span aria-hidden="true">/</span></>
+        ) : (
+          <span aria-current="page" class="text-ink">{c.name}</span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>

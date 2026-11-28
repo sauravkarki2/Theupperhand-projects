@@ -1,0 +1,22 @@
+---
+// Area page template (phase 2 pages: /areas-served/, /areas-served/geelong-vic/). Content must be specific to the town.
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import PageHero from "../components/PageHero.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import Sections from "../components/Sections.astro";
+import Related from "../components/Related.astro";
+import Faq from "../components/Faq.astro";
+import EstimateForm from "../components/EstimateForm.astro";
+const { page } = Astro.props;
+---
+<Breadcrumbs page={page} />
+<PageHero page={page} />
+<TrustStrip items={page.trustItems} />
+<div class="bg-paper">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <Sections sections={page.sections} />
+  </div>
+</div>
+{page.related && <Related urls={page.related} />}
+{page.faqs?.length > 0 && <Faq faqs={page.faqs} />}
+<EstimateForm page={page} />

@@ -1,0 +1,19 @@
+---
+const { faqs, heading = "Questions people ask", bg = "bg-paper" } = Astro.props;
+---
+<section class={bg} aria-labelledby="faq-h">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="faq-h" class="!mt-0">{heading}</h2>
+    <div class="mt-8 max-w-[46rem] divide-y divide-ink/10 border-y border-ink/10">
+      {faqs.map((f) => (
+        <details class="group py-1">
+          <summary class="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 py-3 font-semibold [&::-webkit-details-marker]:hidden">
+            <span>{f.q}</span>
+            <span class="text-[1.5rem] leading-none text-teal group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <div class="prose-measure pb-4 text-ink/90" set:html={f.a} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

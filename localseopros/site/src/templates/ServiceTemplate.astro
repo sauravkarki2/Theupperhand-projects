@@ -1,0 +1,35 @@
+---
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import PageHero from "../components/PageHero.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import Sections from "../components/Sections.astro";
+import Steps from "../components/Steps.astro";
+import Testimonials from "../components/Testimonials.astro";
+import Related from "../components/Related.astro";
+import Faq from "../components/Faq.astro";
+import EstimateForm from "../components/EstimateForm.astro";
+const { page } = Astro.props;
+const [first, ...more] = page.sections;
+---
+<Breadcrumbs page={page} />
+<PageHero page={page} />
+<TrustStrip items={page.trustItems} />
+
+<div class="bg-paper">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <Sections sections={[first, ...more.slice(0, 2)]} />
+  </div>
+</div>
+
+<Steps steps={page.steps} heading={page.stepsHeading} />
+
+<div class="bg-paper">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <Sections sections={more.slice(2)} />
+  </div>
+</div>
+
+{page.testimonials?.length > 0 && <Testimonials names={page.testimonials} heading={page.testimonialsHeading} />}
+<Related urls={page.related} blog={page.relatedBlog} />
+<Faq faqs={page.faqs} bg="bg-paper" />
+<EstimateForm page={page} />

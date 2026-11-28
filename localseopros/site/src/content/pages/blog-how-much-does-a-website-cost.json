@@ -1,0 +1,83 @@
+{
+  "url": "/blog/how-much-does-a-website-cost/",
+  "type": "blog",
+  "page_name": "How much does a website cost in Australia?",
+  "order": 2,
+  "date": "2026-11-28",
+  "title": "Website Design Cost: Australian Prices | Local SEO Pros",
+  "description": "Website design cost in Australia in 2026: typical prices, what pushes a quote up, and the ongoing costs people forget. Then ask for a free audit of your site.",
+  "target_keyword": "website design cost",
+  "h1": "Website design cost in Australia: what to budget in 2026",
+  "summary": "Typical website prices in Australia, what pushes a quote up, and ongoing costs.",
+  "image": {
+    "src": "/illustrations/blog-website-cost.svg",
+    "alt": "Illustration of a website window with a price tag hanging from its corner"
+  },
+  "serviceUrl": "/services/website-design/",
+  "answer": "<p>Most Australian small businesses pay about <strong>$2,000 to $6,000</strong> for a professionally designed website in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/web-design-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Doing it yourself on a builder costs less money and more time; custom builds cost more. My <a href=\"/services/website-design/\">websites</a> start at $1,500, with hosting, on-site SEO and a page for each service included.</p>",
+  "sections": [
+    {
+      "h2": "Three ways to get a website",
+      "table": {
+        "head": [
+          "Option",
+          "What it suits",
+          "The trade-off"
+        ],
+        "rows": [
+          [
+            "DIY website builder",
+            "Very small budgets, simple sites",
+            "Your time, and SEO settings that are easy to get wrong"
+          ],
+          [
+            "Professional small business site",
+            "Most local service businesses",
+            "A bigger upfront cost, but built properly from the start"
+          ],
+          [
+            "Custom build",
+            "Complex features or large sites",
+            "The highest cost and the longest timeline"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "What pushes a quote up",
+      "list": [
+        "<strong>Number of pages.</strong> Each service deserves its own page, so more services means more pages.",
+        "<strong>Writing.</strong> Someone has to write useful content for each page. Check whether that is included.",
+        "<strong>Features.</strong> Online booking, payments and shops add cost.",
+        "<strong>Moving an old site.</strong> Keeping the pages that already rank and redirecting the rest takes care.",
+        "<strong>Photos.</strong> Real photos of your work beat stock photos, but someone has to take them."
+      ]
+    },
+    {
+      "h2": "The costs people forget",
+      "paragraphs": [
+        "The build is not the only cost. Ask every designer about hosting, your domain name, updates after launch, and who owns the site if you part ways. A low-priced build with expensive hosting or no handover can cost more over a few years than a fairer quote up front.",
+        "My websites include hosting in the price, which removes one of those questions."
+      ]
+    },
+    {
+      "h2": "Questions to ask before you pay",
+      "list": [
+        "Will each of my services get its own page?",
+        "Is on-site SEO set up, such as page titles, descriptions and structured data?",
+        "Is written content included, or do I supply it?",
+        "Will the site be fast on a phone?",
+        "Can I update it myself?",
+        "Who do I talk to during the build?"
+      ]
+    },
+    {
+      "h2": "Where my websites fit",
+      "paragraphs": [
+        "My websites start at $1,500 and include hosting, the pages your business needs, on-site SEO, a proper sitemap and written content for each service page. You talk to me, the person building it, the whole way through."
+      ]
+    }
+  ],
+  "ctaText": "Thinking about a new website?",
+  "ctaLink": "See what my website design includes"
+}

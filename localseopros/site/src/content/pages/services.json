@@ -1,0 +1,24 @@
+{
+  "url": "/services/",
+  "type": "hub",
+  "page_name": "Services",
+  "title": "SEO Services: Local, AI Search & Websites | Local SEO Pros",
+  "description": "SEO services for Melbourne and Australian local businesses: local SEO, AI search visibility and SEO-ready websites, all done by one person. Get your free audit.",
+  "h1": "SEO services for local businesses",
+  "lead": "Three services, one person doing the work. Local SEO is the core, AI visibility comes with it, and websites are there when yours is holding you back.",
+  "summary": "Local SEO, AI SEO and website design for local businesses.",
+  "sections": [
+    {
+      "h2": "Prices at a glance",
+      "list": [
+        "<strong>Local SEO:</strong> from $495 a month at the founding rate for the first 5 clients, month to month.",
+        "<strong>AI SEO:</strong> included in local SEO, no extra charge.",
+        "<strong>Website design:</strong> from $1,500, hosting included.",
+        "<strong>Free audit:</strong> a PDF and, when it helps, a short screen recording. No cost, no obligation."
+      ],
+      "after": [
+        "No GST is charged on any service."
+      ]
+    }
+  ]
+}

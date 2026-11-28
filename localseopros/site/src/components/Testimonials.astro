@@ -1,0 +1,27 @@
+---
+// Real Google reviews, word for word, from src/data/testimonials.json (copy of business/testimonials.json).
+import all from "../data/testimonials.json";
+const { names, heading = "What clients say", note } = Astro.props;
+const list = names.map((n) => {
+  const t = all.find((x) => x.name === n);
+  if (!t) throw new Error(`Testimonial not found: ${n}`);
+  return t;
+});
+---
+<section class="bg-sand" aria-labelledby="reviews-h">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="reviews-h" class="!mt-0">{heading}</h2>
+    {note && <p class="prose-measure mt-3 text-slate">{note}</p>}
+    <div class="mt-8 grid gap-5 md:grid-cols-2">
+      {list.map((t, i) => (
+        <figure class={`rounded-card bg-white p-6 ${i === 0 ? "md:row-span-2" : ""}`}>
+          <blockquote class={i === 0 ? "font-display text-[1.25rem] italic leading-snug" : ""}>“{t.quote}”</blockquote>
+          <figcaption class="mt-4 text-small text-slate">
+            <span class="font-semibold text-ink">{t.name}{t.place !== "Not known" ? `, ${t.place}` : ""}</span><br />
+            {t.service}, Google review
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

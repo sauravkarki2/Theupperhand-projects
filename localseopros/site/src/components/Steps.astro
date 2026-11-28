@@ -1,0 +1,18 @@
+---
+// Process steps as plain HTML on the dark band (owner dropped process photos, 28 Nov 2026).
+const { steps, heading = "How it works" } = Astro.props;
+---
+<section class="bg-ink text-paper" aria-labelledby="steps-h">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="steps-h" class="!mt-0 text-paper">{heading}</h2>
+    <ol class="mt-8 grid gap-5 md:grid-cols-2">
+      {steps.map((s, i) => (
+        <li class="rounded-card bg-ink-2 p-6">
+          <p class="text-small font-semibold uppercase tracking-wider text-coral-soft">Step {i + 1}</p>
+          <h3 class="!mt-2 text-paper">{s.title}</h3>
+          <p class="mt-2 text-mist">{s.text}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

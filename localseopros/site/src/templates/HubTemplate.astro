@@ -1,0 +1,34 @@
+---
+// Hub pages: /services/ and /blog/. Children are read from the site map, so a new page shows up automatically.
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import PageHero from "../components/PageHero.astro";
+import Illustration from "../components/Illustration.astro";
+import Sections from "../components/Sections.astro";
+import EstimateForm from "../components/EstimateForm.astro";
+import { pages } from "../lib/pages.js";
+const { page } = Astro.props;
+const children = pages
+  .filter((p) => p.url !== page.url && p.url.startsWith(page.url) && p.url.split("/").length === page.url.split("/").length + 1 && !p.noindex)
+  .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+---
+<Breadcrumbs page={page} />
+<PageHero page={page} />
+<section class="bg-paper">
+  <div class="mx-auto grid max-w-page gap-6 px-5 pb-14 sm:px-8 md:grid-cols-2 lg:grid-cols-3">
+    {children.map((c) => (
+      <a href={c.url} class="group flex flex-col overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep">
+        {c.image && <Illustration src={c.image.src} alt="" class="rounded-none" />}
+        <div class="p-5">
+          <h2 class="!m-0 text-h3 group-hover:underline">{c.page_name}</h2>
+          <p class="mt-2 text-ink/90">{c.summary}</p>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+{page.sections && (
+  <div class="bg-sand">
+    <div class="mx-auto max-w-page px-5 py-14 sm:px-8"><Sections sections={page.sections} /></div>
+  </div>
+)}
+<EstimateForm page={page} />

@@ -1,0 +1,71 @@
+{
+  "url": "/blog/how-to-get-more-google-reviews/",
+  "type": "blog",
+  "page_name": "How to get more Google reviews",
+  "order": 5,
+  "date": "2026-11-28",
+  "title": "How to Get More Google Reviews (No Tricks) | Local SEO Pros",
+  "description": "How to get more Google reviews the right way: when to ask, how to make it easy, and what Google bans. A plain guide for local businesses. Get a free audit.",
+  "target_keyword": "how to get more google reviews",
+  "h1": "How to get more Google reviews, without breaking the rules",
+  "summary": "When to ask, how to make it easy, and what Google does not allow.",
+  "image": {
+    "src": "/illustrations/blog-google-reviews.svg",
+    "alt": "Illustration of a stack of five-star review cards"
+  },
+  "serviceUrl": "/services/local-seo/",
+  "answer": "<p>To get more Google reviews, ask every customer, at the moment they are happiest, with a direct link that takes them straight to the review box. Then reply to every review you get. Never offer a discount, gift or anything else in return: <a href=\"https://support.google.com/contributionpolicy/answer/7400114\" rel=\"noopener\">Google's review policy</a> removes reviews given for an incentive. Review requests are part of my <a href=\"/services/local-seo/\">local SEO</a> plan.</p>",
+  "sections": [
+    {
+      "h2": "When to ask",
+      "paragraphs": [
+        "Timing matters more than wording. Ask right after a job is finished and the customer is pleased, or when they thank you. A message the same day gets far more replies than one a month later."
+      ]
+    },
+    {
+      "h2": "Make it easy",
+      "list": [
+        "<strong>Use your review link.</strong> Your Google Business Profile can give you a link that opens the review box directly. Save it on your phone.",
+        "<strong>Send it by text or email</strong> with one short line, such as \"Thanks for choosing us. If you have a minute, a Google review would really help.\"",
+        "<strong>Put it where customers already look:</strong> your invoice, email signature or the thank-you page on your website.",
+        "<strong>Ask everyone.</strong> Make asking part of finishing every job."
+      ]
+    },
+    {
+      "h2": "What Google does not allow",
+      "paragraphs": [
+        "These can get reviews removed and put your profile at risk (<a href=\"https://support.google.com/contributionpolicy/answer/7400114\" rel=\"noopener\">Google's review policy</a>):"
+      ],
+      "list": [
+        "Offering money, discounts, free goods or services in exchange for a review.",
+        "Asking only happy customers for reviews, or discouraging negative ones.",
+        "Reviews from yourself, your staff, or people with a conflict of interest, such as family members.",
+        "Offering anything to get a negative review changed or removed."
+      ]
+    },
+    {
+      "h2": "Reply to every review",
+      "paragraphs": [
+        "A short, genuine reply to every review shows future customers that a real person is listening. Thank people for good reviews. For bad ones, stay calm, keep it brief and offer to sort it out offline. Do not argue in public; the reply is really written for the next customer reading it."
+      ]
+    },
+    {
+      "h2": "Why reviews matter for local search",
+      "paragraphs": [
+        "Google says local results are based mainly on relevance, distance and prominence, and that reviews and ratings are part of prominence (<a href=\"https://support.google.com/business/answer/7091\" rel=\"noopener\">Google Business Profile Help</a>). More honest reviews, collected steadily, help both customers and Google trust you."
+      ]
+    }
+  ],
+  "ctaText": "Want a simple review routine set up for you?",
+  "ctaLink": "See what local SEO with me includes",
+  "faqs": [
+    {
+      "q": "Can I offer a discount for a Google review?",
+      "a": "No. Google does not allow any incentive in exchange for a review, including discounts, gifts or free services."
+    },
+    {
+      "q": "Can my family or staff leave reviews?",
+      "a": "They should not. Reviews based on a conflict of interest break Google's policy and can be removed."
+    }
+  ]
+}

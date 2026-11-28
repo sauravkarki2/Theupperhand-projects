@@ -1,0 +1,82 @@
+{
+  "url": "/blog/what-is-generative-engine-optimisation/",
+  "type": "blog",
+  "page_name": "What is generative engine optimisation (GEO)?",
+  "order": 3,
+  "date": "2026-11-28",
+  "title": "Generative Engine Optimisation, Explained | Local SEO Pros",
+  "description": "Generative engine optimisation (GEO) explained for local businesses: what it is, how it differs from SEO, and six steps to start. Then get a free audit.",
+  "target_keyword": "generative engine optimisation",
+  "h1": "Generative engine optimisation (GEO), explained for local businesses",
+  "summary": "What GEO is, how it differs from SEO and AEO, and how a local business can start.",
+  "image": {
+    "src": "/illustrations/blog-geo.svg",
+    "alt": "Illustration of an AI answer drawing on several sources, with one local business highlighted"
+  },
+  "serviceUrl": "/services/ai-seo/",
+  "answer": "<p><strong>Generative engine optimisation (GEO)</strong> is the work of making your business easy for AI tools such as ChatGPT, Claude and Google's AI answers to find, understand and recommend. For a local business it mostly comes down to four things: consistent business details everywhere, a strong Google Business Profile, real reviews, and web pages that answer customer questions clearly. It is part of my <a href=\"/services/ai-seo/\">AI SEO</a> work.</p>",
+  "sections": [
+    {
+      "h2": "GEO, AEO and SEO: what is the difference?",
+      "table": {
+        "head": [
+          "Term",
+          "What it aims for"
+        ],
+        "rows": [
+          [
+            "SEO (search engine optimisation)",
+            "Showing up in Google's map pack and normal search results"
+          ],
+          [
+            "AEO (answer engine optimisation)",
+            "Being the answer when a search tool or assistant replies to a question directly"
+          ],
+          [
+            "GEO (generative engine optimisation)",
+            "Being mentioned or recommended in answers written by AI tools"
+          ]
+        ]
+      },
+      "after": [
+        "In practice the three overlap heavily. The same facts, reviews and clear pages feed all of them, which is why I treat them as one job rather than three products."
+      ]
+    },
+    {
+      "h2": "How AI tools seem to choose local businesses",
+      "paragraphs": [
+        "Nobody outside these companies knows exactly how each tool decides. What is clear is that, for local questions, they draw on what is published on the open web: business websites, Google Business Profiles, reviews, directories and articles. A business with clear, consistent and well-reviewed information gives a tool far more to work with than one with a thin website and conflicting details.",
+        "That is good news for small businesses. You do not need a big budget to be clear and consistent."
+      ]
+    },
+    {
+      "h2": "Six steps to start",
+      "list": [
+        "<strong>Make your details match everywhere.</strong> Same business name, phone, suburb and hours on your website, Business Profile and directories.",
+        "<strong>Complete your Google Business Profile.</strong> Correct categories, services, hours and real photos.",
+        "<strong>Collect honest reviews.</strong> Ask every customer, reply to every review, and never offer anything in return.",
+        "<strong>Give each service its own page</strong> that says what you do, where, and roughly what it costs.",
+        "<strong>Answer real questions</strong> on your site in plain language, the way customers actually ask them.",
+        "<strong>Add structured data</strong> (schema) so machines can read who you are and what you offer."
+      ]
+    },
+    {
+      "h2": "What nobody can promise",
+      "paragraphs": [
+        "AI answers change from person to person and from week to week. Nobody can guarantee that ChatGPT or Google's AI will recommend your business, and you should be wary of anyone who says they can. What you can do is measure: ask the same questions every month and track whether you are mentioned more often and described accurately. That is how I report on it."
+      ]
+    }
+  ],
+  "ctaText": "Curious what AI tools say about your business right now?",
+  "ctaLink": "See how my AI SEO work helps",
+  "faqs": [
+    {
+      "q": "Is GEO replacing SEO?",
+      "a": "No. AI tools lean on much of the same information that search engines use, so good local SEO is the foundation for GEO."
+    },
+    {
+      "q": "Can I do GEO myself?",
+      "a": "Yes, the six steps above are a good start. The harder part is keeping details consistent everywhere and checking the results every month."
+    }
+  ]
+}

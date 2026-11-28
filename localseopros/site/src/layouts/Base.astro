@@ -1,37 +1,45 @@
 ---
 import "../styles/global.css";
 import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { buildGraph } from "../lib/schema.js";
 
 interface Props {
-  title: string;
-  description: string;
+  page: any;
 }
-const { title, description } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const { page } = Astro.props;
+const canonical = new URL(page.url, Astro.site).href;
+const graph = JSON.stringify(buildGraph(page));
+const ogImage = page.image?.src ?? "/img/band-home-1600.webp";
 ---
 <!doctype html>
 <html lang="en-AU">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
+    <title>{page.title}</title>
+    <meta name="description" content={page.description} />
     <link rel="canonical" href={canonical} />
+    {page.noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#14213d" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:type" content={page.type === "blog" ? "article" : "website"} />
+    <meta property="og:site_name" content="Local SEO Pros" />
+    <meta property="og:title" content={page.title} />
+    <meta property="og:description" content={page.description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
     <meta property="og:locale" content="en_AU" />
+    <script type="application/ld+json" set:html={graph} />
   </head>
   <body>
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-10 focus:bg-paper focus:px-4 focus:py-2">Skip to content</a>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-30 focus:bg-paper focus:px-4 focus:py-2">Skip to content</a>
     <Header />
     <main id="main">
       <slot />
     </main>
+    <Footer />
   </body>
 </html>
