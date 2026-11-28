@@ -23,3 +23,14 @@ Every prompt = scene + the style block from design/style.md section 6 + extra ne
 > Natural late-afternoon light in early autumn in suburban Melbourne, low warm sun from the side with soft long shadows and a clear pale sky. Shot on a 35mm lens at eye level, shallow depth of field, slightly muted true-to-life colour with warm highlights and deep navy shadows, fine film grain. Calm, grounded, quietly optimistic mood. Real places, unstaged and uncluttered. No people, no text, no logos, no signage, no screens showing words. No hands, no lettering, no numbers, no labels, no packaging.
 
 Generated slots: 11. Real photo slots: 1.
+
+## Decision, 28 Nov 2026 (owner)
+
+The generated photos were too loosely related to their pages (rooftops for local SEO, a house at dusk for GEO). Owner chose:
+
+- `band-home` stays a photo (16:9, WebP in `site/public/img/`).
+- `home-hero` stays the real portrait.
+- All other slots are flat SVG illustrations in the brand palette, built by `design/build_illustrations.py` into `site/public/illustrations/` (0.8 to 5 KB each, no text, no numbers, no people, no logos).
+- Website design page uses an illustration until the owner has client permission for real screenshots; the 8 web design reviews are its proof.
+- Process photos dropped; process shown as an HTML numbered list.
+- Generated photos for the replaced slots remain in `design/results/` (records) only; 22.5 Higgsfield credits were spent on the run.
