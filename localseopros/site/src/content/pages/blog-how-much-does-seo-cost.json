@@ -14,12 +14,12 @@
     "alt": "Illustration of a price tag beside columns rising over time"
   },
   "serviceUrl": "/services/local-seo/",
-  "answer": "<p>Most Australian small businesses pay about <strong>$1,500 to $3,000 a month</strong> for SEO in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Local campaigns aimed at one suburb cost less: in Melbourne they run at about $800 to $1,500 a month. My <a href=\"/services/local-seo/\">local SEO</a> starts at $495 a month at the founding rate, with AI visibility included and no lock-in.</p>",
+  "answer": "<p>Most Australian small businesses pay about <strong>$1,500 to $3,000 a month</strong> for SEO in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Campaigns aimed at a single suburb can cost less: the same guide puts them at about $499 to $2,500 a month in Melbourne (<a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">November 2026</a>). My <a href=\"/services/local-seo/\">local SEO</a> starts at $495 a month at the founding rate, with AI visibility included and no lock-in.</p>",
   "sections": [
     {
       "h2": "Typical SEO prices in 2026",
       "paragraphs": [
-        "The same guide breaks prices down by city and type of campaign. These are monthly figures in Australian dollars:"
+        "The same guides break prices down by city and type of campaign. These are monthly figures in Australian dollars:"
       ],
       "table": {
         "head": [
@@ -29,7 +29,7 @@
         "rows": [
           [
             "Single-suburb local SEO, Melbourne",
-            "$800 to $1,500"
+            "$499 to $2,500"
           ],
           [
             "Small business SEO, Australia-wide",
@@ -42,7 +42,7 @@
         ]
       },
       "after": [
-        "Source: <a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au</a>, July 2026. Your quote may sit outside these ranges, but they are a fair reality check."
+        "Sources: whatsthedamage.com.au <a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">Australia guide</a> (updated July 2026) and <a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">Melbourne guide</a> (verified November 2026). Your quote may sit outside these ranges, but they are a fair reality check."
       ]
     },
     {

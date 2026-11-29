@@ -45,7 +45,7 @@
     {
       "h2": "How AI tools seem to choose local businesses",
       "paragraphs": [
-        "Nobody outside these companies knows exactly how each tool decides. What is clear is that, for local questions, they draw on what is published on the open web: business websites, Google Business Profiles, reviews, directories and articles. A business with clear, consistent and well-reviewed information gives a tool far more to work with than one with a thin website and conflicting details.",
+        "Nobody outside these companies knows exactly how each tool decides. What is clear is that, for local questions, they draw on what is published on the open web: business websites, Google Business Profiles, reviews, directories and articles. In a study of 6.8 million AI citations, 44% came from business websites, 42% from listings and directories, and 8% from reviews and social media (<a href=\"https://www.yext.com/research/article/ai-citations-user-locations-query-context\" rel=\"noopener\">Yext, 2025</a>). In Google's AI answers in Australia, review and directory sites are mentioned tens of thousands of times: Product Review about 52,900 times, Yellow Pages about 24,700 and hipages about 15,000 (DataWise AI mentions data, November 2026). A business with clear, consistent and well-reviewed information gives a tool far more to work with than one with a thin website and conflicting details.",
         "That is good news for small businesses. You do not need a big budget to be clear and consistent."
       ]
     },
@@ -63,7 +63,7 @@
     {
       "h2": "What nobody can promise",
       "paragraphs": [
-        "AI answers change from person to person and from week to week. Nobody can guarantee that ChatGPT or Google's AI will recommend your business, and you should be wary of anyone who says they can. What you can do is measure: ask the same questions every month and track whether you are mentioned more often and described accurately. That is how I report on it."
+        "AI answers change from person to person and from week to week. In one study, ChatGPT and Google's AI gave the same list of brands for the same question less than once in 100 tries (<a href=\"https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/\" rel=\"noopener\">SparkToro, 2026</a>). Nobody can guarantee that ChatGPT or Google's AI will recommend your business, and you should be wary of anyone who says they can. What you can do is measure: ask the same questions every month and track whether you are mentioned more often and described accurately. That is how I report on it."
       ]
     }
   ],
@@ -72,7 +72,7 @@
   "faqs": [
     {
       "q": "Is GEO replacing SEO?",
-      "a": "No. AI tools lean on much of the same information that search engines use, so good local SEO is the foundation for GEO."
+      "a": "No. Google says its AI Overviews and AI Mode need nothing beyond normal SEO good practice (<a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\">Google Search Central</a>), so good local SEO is the foundation for GEO."
     },
     {
       "q": "Can I do GEO myself?",

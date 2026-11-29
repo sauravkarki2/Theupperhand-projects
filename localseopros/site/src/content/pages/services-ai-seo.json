@@ -8,7 +8,7 @@
   "description": "AI SEO services that help ChatGPT and Google's AI find and recommend your local business. Included in local SEO from $495 a month. Get your free audit.",
   "target_keyword": "ai seo services",
   "h1": "AI SEO services to help ChatGPT recommend your business",
-  "lead": "More customers now ask ChatGPT, Claude or Google's AI before they search. I make your business easy for those tools to find, understand and suggest. Included in local SEO from <strong>$495 a month</strong>.",
+  "lead": "Three in four Australians now use AI search to help make buying decisions (<a href=\"https://www.bandt.com.au/wpp-media-reveals-75-of-aussies-are-using-ai-search-to-help-make-purchase-decisions/\" rel=\"noopener\">WPP Media, 2026</a>). I make your business easy for those tools to find, understand and suggest. Included in local SEO from <strong>$495 a month</strong>.",
   "trust": "No account managers. You talk to me, the person doing the work.",
   "summary": "Help ChatGPT, Claude and Google's AI answers find and suggest your business. Included in the local SEO plan.",
   "image": {
@@ -26,7 +26,7 @@
       "h2": "What the AI SEO work covers",
       "paragraphs": [
         "You may see this called AEO (answer engine optimisation) or GEO (generative engine optimisation). The names are new, but the goal is simple: when someone asks an AI tool for a business like yours, your business should be one it knows about, understands and trusts enough to mention.",
-        "The way people ask has changed. Instead of typing two or three words, they type or say a full question, such as \"who is a reliable electrician near Preston who can come this week?\", and read one written answer. If that answer does not include you, the customer may never see a list of results at all.",
+        "People often ask AI tools longer questions than they type into Google. One study found ChatGPT prompts averaged 23 words, against about 4 words for a typical search (<a href=\"https://searchengineland.com/chatgpt-growing-traffic-referrer-changing-search-behavior-451525\" rel=\"noopener\">Semrush, 2025</a>). Someone might ask \"who is a reliable electrician near Preston who can come this week?\" and read one written answer. When Google shows an AI summary, people click a normal result less often: in 8% of visits, against 15% without one, in a US study (<a href=\"https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/\" rel=\"noopener\">Pew Research Center, 2025</a>). If that answer does not include you, the customer may never look further.",
         "This work is part of my local SEO plan, not a separate product. Each month it covers:"
       ],
       "list": [
@@ -67,7 +67,7 @@
         ]
       },
       "after": [
-        "Doing AI SEO without the basics rarely works, because AI tools lean on the same signals that search engines use. That is why I do not sell it on its own.",
+        "Google says there are no extra requirements or special tricks to appear in its AI Overviews or AI Mode, beyond normal SEO good practice (<a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\">Google Search Central</a>). That is why I do not sell AI SEO on its own: the basics come first.",
         "Think of it this way: classic local SEO earns you a place in the list, and AI SEO helps make sure the summary written about that list gets your business right."
       ]
     },
@@ -87,16 +87,16 @@
     {
       "h2": "How AI tools treat local Australian businesses",
       "paragraphs": [
-        "When someone asks an AI tool for a local business, it usually draws on the open web: business websites, Google Business Profiles, reviews, directories and articles. Nobody outside those companies knows exactly how each one chooses, so I focus on the signals that keep showing up in their answers and that also help in Google.",
+        "When someone asks an AI tool for a local business, it usually draws on the open web: business websites, Google Business Profiles, reviews, directories and articles. In a study of 6.8 million AI citations, 44% came from business websites, 42% from listings and directories, and 8% from reviews and social media (<a href=\"https://www.yext.com/research/article/ai-citations-user-locations-query-context\" rel=\"noopener\">Yext, 2025</a>). In Google's AI answers in Australia, review and directory sites are mentioned tens of thousands of times: Product Review about 52,900 times, Yellow Pages about 24,700 and hipages about 15,000 (DataWise AI mentions data, November 2026). Nobody outside those companies knows exactly how each one chooses, so I focus on the signals that keep showing up in their answers and that also help in Google.",
         "For a Melbourne business, that means being specific. Name the suburbs you really serve, use Australian spelling and prices in Australian dollars, and say plainly who you help. A page that says \"plumbing services\" tells an AI tool far less than one that explains what you do, where and roughly what it costs.",
         "It also means being consistent. If your website says Craigieburn, your profile says Roxburgh Park and an old directory listing has a different phone number, a tool has to guess. Clean, matching details remove that guess.",
-        "Reviews deserve a special mention. AI answers often repeat what customers say in reviews, such as \"turned up on time\" or \"fair price\". Reviews that describe the actual job, in the customer's own words, give a tool better material than a short \"great service\". You cannot write them for customers, but you can ask for honest detail."
+        "Reviews deserve a special mention. They make up a smaller share of what AI tools cite than websites and listings, but customers check them: in one US survey, 88% of people who used AI to find a local business said they fact-check the reviews it cites (<a href=\"https://www.brightlocal.com/?p=132601\" rel=\"noopener\">BrightLocal, 2026</a>). Reviews that describe the actual job, in the customer's own words, give customers and tools better material than a short \"great service\". You cannot write them for customers, but you can ask for honest detail."
       ]
     },
     {
       "h2": "What to expect from AI SEO",
       "paragraphs": [
-        "I will be straight with you: nobody can make ChatGPT or Google's AI recommend a business. The answers change between people, between days and between versions of the tools. Anyone promising a guaranteed AI recommendation is guessing.",
+        "I will be straight with you: nobody can make ChatGPT or Google's AI recommend a business. The answers change between people, between days and between versions of the tools. In one study, ChatGPT and Google's AI gave the same list of brands for the same question less than once in 100 tries (<a href=\"https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/\" rel=\"noopener\">SparkToro, 2026</a>). Anyone promising a guaranteed AI recommendation is guessing.",
         "What you can expect from me is a fixed set of questions, checked every month, so you can see whether you are being mentioned more often and whether what is said about you is accurate. You get this in the same monthly report as your local SEO results, with a screen recording when that is easier to follow. It is month to month, so you are never locked in.",
         "The report shows the questions I asked, which tools mentioned you, and anything said about you that is wrong, such as old hours or a service you no longer offer. Wrong details get fixed at the source, because that is where the tools pick them up."
       ]
@@ -104,11 +104,11 @@
     {
       "h2": "Looking after your AI visibility",
       "paragraphs": [
-        "AI tools keep learning from what is published about you. A few habits keep that picture accurate:"
+        "AI tools keep drawing on what is published about you. A few habits keep that picture accurate:"
       ],
       "list": [
         "Tell me as soon as your hours, phone, services or areas change, so they update everywhere together.",
-        "Keep asking customers for honest reviews and reply to them. Reviews are some of the most quoted material about local businesses.",
+        "Keep asking customers for honest reviews and reply to them. Customers read them, and AI tools can draw on them too.",
         "When customers keep asking the same question, let me know. It usually deserves a clear answer on your website.",
         "Check that anything new published about you, such as a directory listing, uses the same details."
       ],
