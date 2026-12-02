@@ -21,17 +21,6 @@ const { sections } = Astro.props;
         </div>
       )}
       {s.after?.map((p) => <p set:html={p} />)}
-      {s.subsections?.map((sub) => (
-        <div class="sub">
-          <h3>{sub.h3}</h3>
-          {sub.paragraphs?.map((p) => <p set:html={p} />)}
-          {sub.list && (
-            <ul class="ticks">
-              {sub.list.map((li) => <li set:html={li} />)}
-            </ul>
-          )}
-        </div>
-      ))}
     </section>
   ))}
 </div>
@@ -41,7 +30,6 @@ const { sections } = Astro.props;
   .prose-body :global(h2) { margin-top: 2.2em; }
   .prose-body > section:first-child :global(h2) { margin-top: 0; }
   .prose-body :global(p) { margin-top: 1em; }
-  .prose-body :global(h3) { margin-top: 1.6em; }
   .prose-body :global(.ticks) { margin-top: 1em; display: grid; gap: 0.6em; }
   .prose-body :global(.ticks li) { position: relative; padding-left: 1.75em; }
   .prose-body :global(.ticks li)::before {

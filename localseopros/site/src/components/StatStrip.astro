@@ -1,0 +1,20 @@
+---
+// Row of big figures under the hero. Only facts from business/ go in page.stats.
+const { stats } = Astro.props;
+---
+{stats?.length > 0 && (
+  <div class="bg-paper">
+    <ul class="mx-auto grid max-w-page gap-4 px-5 pt-12 sm:px-8 sm:grid-cols-2 lg:grid-cols-4 md:pt-16" aria-label="Key facts">
+      {stats.map((s) => (
+        <li class="rounded-card border border-ink/10 bg-white px-5 py-6 text-center">
+          <p class="stat-figure">{s.figure}</p>
+          <p class="mt-2 text-small text-slate">{s.label}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
+<style>
+  .stat-figure { font-family: var(--font-display); font-weight: 600; font-size: var(--text-h2); line-height: 1; color: var(--color-ink); }
+</style>

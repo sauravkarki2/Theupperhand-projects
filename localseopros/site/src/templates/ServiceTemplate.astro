@@ -2,8 +2,8 @@
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
 import TrustStrip from "../components/TrustStrip.astro";
-import Sections from "../components/Sections.astro";
-import ServiceAside from "../components/ServiceAside.astro";
+import ServiceSections from "../components/ServiceSections.astro";
+import StatStrip from "../components/StatStrip.astro";
 import Steps from "../components/Steps.astro";
 import Testimonials from "../components/Testimonials.astro";
 import Related from "../components/Related.astro";
@@ -15,20 +15,19 @@ const [first, ...more] = page.sections;
 <Breadcrumbs page={page} />
 <PageHero page={page} />
 <TrustStrip items={page.trustItems} />
+<StatStrip stats={page.stats} />
 
 <div class="bg-paper">
-  <div class="mx-auto grid max-w-page gap-12 px-5 py-14 sm:px-8 md:py-20 lg:grid-cols-[minmax(0,65ch)_20rem] lg:justify-between">
-    <Sections sections={[first, ...more.slice(0, 2)]} />
-    <ServiceAside aside={page.aside} />
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <ServiceSections sections={[first, ...more.slice(0, 2)]} />
   </div>
 </div>
 
 <Steps steps={page.steps} heading={page.stepsHeading} />
 
 <div class="bg-paper">
-  <div class="mx-auto grid max-w-page gap-12 px-5 py-14 sm:px-8 md:py-20 lg:grid-cols-[minmax(0,65ch)_20rem] lg:justify-between">
-    <Sections sections={more.slice(2)} />
-    <ServiceAside aside={page.aside} />
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <ServiceSections sections={more.slice(2)} />
   </div>
 </div>
 

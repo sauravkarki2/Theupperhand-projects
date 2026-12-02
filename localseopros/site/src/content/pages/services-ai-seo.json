@@ -54,17 +54,37 @@
       "paragraphs": [
         "Each month I do the same core work, and you see the results in your report:"
       ],
-      "list": [
-        "A monthly AI visibility check. I ask ChatGPT, Claude and Google's AI the questions your customers ask, and record whether you appear and what is said about you.",
-        "Clear, consistent business facts. Your name, phone, suburb, services and hours match across your website, Google Business Profile and directories, so AI tools are not working from conflicting details.",
-        "Structured data on your website. Code in the background (schema) that spells out who you are, what you do and where, in a form machines read easily.",
-        "Pages that answer real questions. Plain answers to what people ask about your service, price and area, written so a tool can quote them accurately.",
-        "Reviews and mentions. Real reviews and listings on trusted Australian sites give AI tools more to go on."
-      ],
       "after": [
         "The questions I check are the ones your customers really ask, such as \"who is a reliable electrician near Preston?\", \"how much does a new website cost in Melbourne?\" or \"best plumber in Coburg\", swapped for your trade and suburbs. You and I agree the list in your plan. Each month I ask the same questions again and show you the exact wording the tools used, so you can see for yourself what changed.",
         "It is month to month with no lock-in, and you deal with me directly, not an account manager."
-      ]
+      ],
+      "cards": [
+        {
+          "title": "A monthly AI visibility check",
+          "text": "I ask ChatGPT, Claude and Google's AI the questions your customers ask, and record whether you appear and what is said about you."
+        },
+        {
+          "title": "Clear, consistent business facts",
+          "text": "Your name, phone, suburb, services and hours match across your website, Google Business Profile and directories, so AI tools are not working from conflicting details."
+        },
+        {
+          "title": "Structured data on your website",
+          "text": "Code in the background (schema) that spells out who you are, what you do and where, in a form machines read easily."
+        },
+        {
+          "title": "Pages that answer real questions",
+          "text": "Plain answers to what people ask about your service, price and area, written so a tool can quote them accurately."
+        },
+        {
+          "title": "Reviews and mentions",
+          "text": "Real reviews and listings on trusted Australian sites give AI tools more to go on."
+        },
+        {
+          "title": "A monthly report",
+          "text": "The questions I asked, which tools mentioned you, and anything said about you that is wrong, in plain English."
+        }
+      ],
+      "cols": 3
     },
     {
       "h2": "AI SEO, classic SEO, or both",
@@ -105,15 +125,28 @@
         "AI SEO is included in the local SEO plan, from $495 a month at the founding rate, with no lock-in. There is no extra charge for it.",
         "The amount of work in the first months depends on where you start:"
       ],
-      "list": [
-        "How scattered your details are. Old phone numbers, a previous business name or different suburbs on different sites all need cleaning up.",
-        "Whether your website explains each service. One vague page about everything gives an AI tool little to quote.",
-        "How much others say about you. Businesses with few reviews or listings take longer to become a confident recommendation.",
-        "Your trade. Some questions already have well-known answers in AI tools, and changing them takes longer."
-      ],
       "after": [
         "The free audit shows which of these apply to you before you spend anything, so you know what the first months would focus on."
-      ]
+      ],
+      "cards": [
+        {
+          "title": "How scattered your details are",
+          "text": "Old phone numbers, a previous business name or different suburbs on different sites all need cleaning up."
+        },
+        {
+          "title": "Whether your website explains each service",
+          "text": "One vague page about everything gives an AI tool little to quote."
+        },
+        {
+          "title": "How much others say about you",
+          "text": "Businesses with few reviews or listings take longer to become a confident recommendation."
+        },
+        {
+          "title": "Your trade",
+          "text": "Some questions already have well-known answers in AI tools, and changing them takes longer."
+        }
+      ],
+      "cols": 2
     },
     {
       "h2": "What to expect from AI SEO",
@@ -182,14 +215,22 @@
       "a": "Just tell me when your details change, keep asking customers for reviews, and pass on the questions customers ask you most."
     }
   ],
-  "aside": {
-    "label": "At a glance",
-    "title": "Included from $495 a month",
-    "points": [
-      "Part of my local SEO plan, no extra charge",
-      "Monthly check across ChatGPT, Claude and Google's AI",
-      "Month to month, no lock-in",
-      "Done by me, no account managers"
-    ]
-  }
+  "stats": [
+    {
+      "figure": "3",
+      "label": "AI tools checked every month: ChatGPT, Claude and Google's AI"
+    },
+    {
+      "figure": "$0",
+      "label": "extra on top of the local SEO plan"
+    },
+    {
+      "figure": "1",
+      "label": "plain-English report every month"
+    },
+    {
+      "figure": "0",
+      "label": "lock-in contracts"
+    }
+  ]
 }
