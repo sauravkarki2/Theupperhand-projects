@@ -41,6 +41,32 @@
       ]
     },
     {
+      "h2": "The work behind the map pack",
+      "paragraphs": [
+        "Three parts of the monthly work do most of the lifting. Here is what each one involves."
+      ],
+      "subsections": [
+        {
+          "h3": "Google Business Profile optimisation",
+          "paragraphs": [
+            "Your profile is what appears in the map pack. I check your categories, services, hours, photos and description, fix what is missing or wrong, and publish 4 posts a month so it stays active. If customers do not visit your premises, your street address should be hidden and replaced with a service area, which I set up for you. More in <a href=\"/blog/how-to-optimise-google-business-profile/\">how to optimise your Google Business Profile</a>."
+          ]
+        },
+        {
+          "h3": "Review management",
+          "paragraphs": [
+            "Reviews are a big part of how Google and customers judge you. I set up a simple way to ask real customers for honest reviews, never with discounts or gifts, because Google's rules ban them. Your monthly report shows how your review count and rating compare with nearby competitors. See <a href=\"/blog/how-to-get-more-google-reviews/\">how to get more Google reviews</a>."
+          ]
+        },
+        {
+          "h3": "Local citations",
+          "paragraphs": [
+            "Citations are your business name, phone number and suburb listed on Australian directories. I fix any that are wrong or out of date first, so they all match, then add new listings. Matching details everywhere mean Google and AI tools do not have to guess which one is right."
+          ]
+        }
+      ]
+    },
+    {
       "h2": "Local SEO, Google Ads or doing it yourself",
       "paragraphs": [
         "All three can bring in customers. They suit different budgets and different amounts of patience, so here they are side by side."
@@ -95,35 +121,18 @@
       ]
     },
     {
-      "h2": "How local search works in Melbourne",
-      "paragraphs": [
-        "Distance matters a lot in the map pack. Google names it as one of three main local ranking factors, with relevance and prominence (<a href=\"https://support.google.com/business/answer/7091\" rel=\"noopener\">Google Business Profile Help</a>), and local SEO specialists rank it second only to the primary category (<a href=\"https://whitespark.ca/local-search-ranking-factors/\" rel=\"noopener\">Whitespark, 2026</a>). Someone searching in Epping is more likely to see businesses close to Epping than ones in Frankston, however good those are. That is why local SEO starts from where you are based and works outward over time.",
-        "If customers do not visit your premises, Google's rules say your street address should be hidden and replaced with a service area. You can list up to 20 service areas, and Google asks that the whole area stays within about two hours' drive of your base (<a href=\"https://support.google.com/business/answer/9157481\" rel=\"noopener\">Google Business Profile Help</a>). Getting this right keeps your profile within <a href=\"https://support.google.com/business/answer/3038177\" rel=\"noopener\">Google's guidelines</a>, and Google can suspend profiles that break them.",
-        "Search habits matter too. People often search for the city or for \"near me\" rather than a single suburb. In my own trade, \"seo melbourne\" gets about 1,000 searches a month and \"seo craigieburn\" about 10 (DataWise keyword data, November 2026). Forty near-identical suburb pages with only the name swapped rarely help, and Google's spam policies count pages aimed at specific cities that funnel people to one place as doorway abuse (<a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"noopener\">Google Search Central</a>). One strong page per service, plus genuinely useful pages for the places you really serve, usually works better."
-      ]
-    },
-    {
       "h2": "What to expect, and what I will not promise",
       "paragraphs": [
         "Nobody controls Google, so nobody can honestly promise you top spot. What I can promise is clear work every month, a plain report on what changed, and straight answers when something is not moving.",
-        "Local SEO builds over months. The first month is mostly fixing: your profile, your listings and your website basics. After that the monthly work adds pages, reviews and activity that Google can see. Every month you can see your rankings and the enquiries that came from them.",
+        "Local SEO builds over months. The first month is mostly fixing: your profile, your listings and your website basics. After that the monthly work adds pages, reviews and activity that Google can see.",
         "Success is measured in things you can check: where you appear in the map pack for the searches you and I picked in the plan, how many people call or fill in your form from Google, and whether your profile is getting more views and reviews over time. If a number is going the wrong way, the report says so and explains what I am changing.",
-        "There is no lock-in. You pay month to month, so if it is not worth it to you, you can stop. If something is not right, you raise it with me directly, because I am the person doing the work."
+        "There is no lock-in. You pay month to month, so if it is not worth it to you, you can stop. Rankings are not a one-off job, though. Tell me when your hours, phone number or services change, send me photos of real work, and keep asking customers for honest reviews, so the ground you gain stays gained."
       ]
     },
     {
-      "h2": "Keeping your rankings once you have them",
+      "h2": "Where I work",
       "paragraphs": [
-        "Rankings are not a one-off job. Competitors keep improving, and Google keeps checking whether your details are current. A few habits protect the ground you gain:"
-      ],
-      "list": [
-        "Keep asking happy and unhappy customers alike for honest reviews, and reply to every one.",
-        "Tell me when your hours, phone number or services change, so I can update them everywhere at once.",
-        "Send me photos of real work as it happens. Fresh, real photos keep your profile alive.",
-        "Let me know about new services early, so they get a page before you need the calls."
-      ],
-      "after": [
-        "If you ever stop the monthly plan, these habits are the ones worth keeping."
+        "I meet clients face to face anywhere in Melbourne and work online with local businesses across Australia. I also build the pages that matter: one strong page for each service, plus useful pages for the places you really serve, rather than dozens of near-identical suburb pages."
       ]
     }
   ],
@@ -176,5 +185,15 @@
       "q": "Do you work with businesses outside Melbourne?",
       "a": "Yes. I meet clients in person anywhere in Melbourne and work online with local businesses anywhere in Australia."
     }
-  ]
+  ],
+  "aside": {
+    "label": "At a glance",
+    "title": "From $495 a month",
+    "points": [
+      "Founding rate for the first 5 clients",
+      "AI visibility included",
+      "Month to month, no lock-in",
+      "Done by me, no account managers"
+    ]
+  }
 }

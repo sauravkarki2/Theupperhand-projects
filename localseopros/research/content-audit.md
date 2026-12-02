@@ -63,3 +63,11 @@ Used on the pages as: review and directory sites are mentioned tens of thousands
 - Map pack shows three businesses.
 - Local SEO builds over months; nobody can guarantee rankings (Google itself says there is no way to pay for better local ranking).
 - Categories and hours fixes "can matter quickly" (worded as "can").
+
+## Update 2 Dec 2026: evidence moved off the service pages
+
+After Nicolas's review (service pages should sell; sources belong on informational pages), the statistics and citations were taken off the AI SEO service page and the Local SEO page's "how local search works" section. Nothing was removed because it was wrong.
+
+- Now in the GEO blog post: WPP Media (three in four Australians use AI search), Semrush (23-word prompts vs about 4), Pew (8% vs 15% clicks), plus the Yext, SparkToro and DataWise figures it already held.
+- Kept on the Local SEO page: the single cost source (whatsthedamage.com.au, November 2026), because it is a price comparison.
+- Dropped from the service pages and not re-homed: Whitespark (distance second after primary category), Google service-area limits (20 areas, 2 hours; already in the Business Profile blog post), the "seo melbourne" 1,000 vs "seo craigieburn" 10 search figures, and the doorway-pages note. All are listed in the tables above for reuse.

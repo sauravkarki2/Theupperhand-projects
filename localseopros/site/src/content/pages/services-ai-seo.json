@@ -8,7 +8,7 @@
   "description": "AI SEO services that help ChatGPT and Google's AI find and recommend your local business. Included in local SEO from $495 a month. Get your free audit.",
   "target_keyword": "ai seo services",
   "h1": "AI SEO services to help ChatGPT recommend your business",
-  "lead": "Three in four Australians now use AI search to help make buying decisions (<a href=\"https://www.bandt.com.au/wpp-media-reveals-75-of-aussies-are-using-ai-search-to-help-make-purchase-decisions/\" rel=\"noopener\">WPP Media, 2026</a>). I make your business easy for those tools to find, understand and suggest. Included in local SEO from <strong>$495 a month</strong>.",
+  "lead": "I make your business easy for ChatGPT, Claude and Google's AI to find, understand and suggest. Included in my local SEO plan from $495 a month, with no lock-in.",
   "trust": "No account managers. You talk to me, the person doing the work.",
   "summary": "Help ChatGPT, Claude and Google's AI answers find and suggest your business. Included in the local SEO plan.",
   "image": {
@@ -23,18 +23,47 @@
   },
   "sections": [
     {
-      "h2": "What the AI SEO work covers",
+      "h2": "What AI SEO covers",
       "paragraphs": [
-        "You may see this called AEO (answer engine optimisation) or GEO (generative engine optimisation). The names are new, but the goal is simple: when someone asks an AI tool for a business like yours, your business should be one it knows about, understands and trusts enough to mention.",
-        "People often ask AI tools longer questions than they type into Google. One study found ChatGPT prompts averaged 23 words, against about 4 words for a typical search (<a href=\"https://searchengineland.com/chatgpt-growing-traffic-referrer-changing-search-behavior-451525\" rel=\"noopener\">Semrush, 2025</a>). Someone might ask \"who is a reliable electrician near Preston who can come this week?\" and read one written answer. When Google shows an AI summary, people click a normal result less often: in 8% of visits, against 15% without one, in a US study (<a href=\"https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/\" rel=\"noopener\">Pew Research Center, 2025</a>). If that answer does not include you, the customer may never look further.",
-        "This work is part of my local SEO plan, not a separate product. Each month it covers:"
+        "AI SEO is the work of getting ChatGPT, Claude and Google's AI to know your business, describe it correctly and suggest it when someone asks for a business like yours. People also call it AEO, GEO or LLM SEO. The names differ, the job is the same, and all of it is included in my local SEO plan from $495 a month.",
+        "For a Melbourne business, that means being specific. I name the suburbs you really serve, use Australian spelling and prices in Australian dollars, and say plainly who you help. A page that says \"plumbing services\" tells an AI tool far less than one that explains what you do, where and roughly what it costs."
+      ],
+      "subsections": [
+        {
+          "h3": "Answer engine optimisation (AEO)",
+          "paragraphs": [
+            "Clear, plain answers on your website to the questions customers ask about your service, price and area, written so search tools and assistants can quote you accurately."
+          ]
+        },
+        {
+          "h3": "Generative engine optimisation (GEO)",
+          "paragraphs": [
+            "Making your business easy for AI tools to find, understand and mention: matching business details everywhere, structured data on your site, and real reviews and listings on trusted Australian sites."
+          ]
+        },
+        {
+          "h3": "LLM SEO",
+          "paragraphs": [
+            "Checking what the large language models behind ChatGPT, Claude and Google's AI actually say about you, then fixing wrong details at the source, where the tools pick them up."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What you get every month",
+      "paragraphs": [
+        "Each month I do the same core work, and you see the results in your report:"
       ],
       "list": [
-        "<strong>A monthly AI visibility check.</strong> I ask ChatGPT, Claude and Google's AI the questions your customers ask, and record whether you appear and what is said about you.",
-        "<strong>Clear, consistent business facts.</strong> Your name, phone, suburb, services and hours match across your website, Google Business Profile and directories, so AI tools are not working from conflicting details.",
-        "<strong>Structured data on your website.</strong> Code in the background (schema) that spells out who you are, what you do and where, in a form machines read easily.",
-        "<strong>Pages that answer real questions.</strong> Plain answers to what people actually ask about your service, price and area, written so a tool can quote them accurately.",
-        "<strong>Reviews and mentions.</strong> Real reviews and listings on trusted Australian sites give AI tools more to go on."
+        "A monthly AI visibility check. I ask ChatGPT, Claude and Google's AI the questions your customers ask, and record whether you appear and what is said about you.",
+        "Clear, consistent business facts. Your name, phone, suburb, services and hours match across your website, Google Business Profile and directories, so AI tools are not working from conflicting details.",
+        "Structured data on your website. Code in the background (schema) that spells out who you are, what you do and where, in a form machines read easily.",
+        "Pages that answer real questions. Plain answers to what people ask about your service, price and area, written so a tool can quote them accurately.",
+        "Reviews and mentions. Real reviews and listings on trusted Australian sites give AI tools more to go on."
+      ],
+      "after": [
+        "The questions I check are the ones your customers really ask, such as \"who is a reliable electrician near Preston?\", \"how much does a new website cost in Melbourne?\" or \"best plumber in Coburg\", swapped for your trade and suburbs. You and I agree the list in your plan. Each month I ask the same questions again and show you the exact wording the tools used, so you can see for yourself what changed.",
+        "It is month to month with no lock-in, and you deal with me directly, not an account manager."
       ]
     },
     {
@@ -67,8 +96,7 @@
         ]
       },
       "after": [
-        "Google says there are no extra requirements or special tricks to appear in its AI Overviews or AI Mode, beyond normal SEO good practice (<a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\">Google Search Central</a>). That is why I do not sell AI SEO on its own: the basics come first.",
-        "Think of it this way: classic local SEO earns you a place in the list, and AI SEO helps make sure the summary written about that list gets your business right."
+        "That is why I do not sell AI SEO on its own: the same foundations feed both, so one plan covers search results and AI answers. Want the background first? Read <a href=\"/blog/what-is-generative-engine-optimisation/\">what generative engine optimisation is and how it works</a>."
       ]
     },
     {
@@ -78,42 +106,29 @@
         "The amount of work in the first months depends on where you start:"
       ],
       "list": [
-        "<strong>How scattered your details are.</strong> Old phone numbers, a previous business name or different suburbs on different sites all need cleaning up.",
-        "<strong>Whether your website explains each service.</strong> One vague page about everything gives an AI tool little to quote.",
-        "<strong>How much others say about you.</strong> Businesses with few reviews or listings take longer to become a confident recommendation.",
-        "<strong>Your trade.</strong> Some questions already have well-known answers in AI tools, and changing them takes longer."
-      ]
-    },
-    {
-      "h2": "How AI tools treat local Australian businesses",
-      "paragraphs": [
-        "When someone asks an AI tool for a local business, it usually draws on the open web: business websites, Google Business Profiles, reviews, directories and articles. In a study of 6.8 million AI citations, 44% came from business websites, 42% from listings and directories, and 8% from reviews and social media (<a href=\"https://www.yext.com/research/article/ai-citations-user-locations-query-context\" rel=\"noopener\">Yext, 2025</a>). In Google's AI answers in Australia, review and directory sites are mentioned tens of thousands of times: Product Review about 52,900 times, Yellow Pages about 24,700 and hipages about 15,000 (DataWise AI mentions data, November 2026). Nobody outside those companies knows exactly how each one chooses, so I focus on the signals that keep showing up in their answers and that also help in Google.",
-        "For a Melbourne business, that means being specific. Name the suburbs you really serve, use Australian spelling and prices in Australian dollars, and say plainly who you help. A page that says \"plumbing services\" tells an AI tool far less than one that explains what you do, where and roughly what it costs.",
-        "It also means being consistent. If your website says Craigieburn, your profile says Roxburgh Park and an old directory listing has a different phone number, a tool has to guess. Clean, matching details remove that guess.",
-        "Reviews deserve a special mention. They make up a smaller share of what AI tools cite than websites and listings, but customers check them: in one US survey, 88% of people who used AI to find a local business said they fact-check the reviews it cites (<a href=\"https://www.brightlocal.com/?p=132601\" rel=\"noopener\">BrightLocal, 2026</a>). Reviews that describe the actual job, in the customer's own words, give customers and tools better material than a short \"great service\". You cannot write them for customers, but you can ask for honest detail."
+        "How scattered your details are. Old phone numbers, a previous business name or different suburbs on different sites all need cleaning up.",
+        "Whether your website explains each service. One vague page about everything gives an AI tool little to quote.",
+        "How much others say about you. Businesses with few reviews or listings take longer to become a confident recommendation.",
+        "Your trade. Some questions already have well-known answers in AI tools, and changing them takes longer."
+      ],
+      "after": [
+        "The free audit shows which of these apply to you before you spend anything, so you know what the first months would focus on."
       ]
     },
     {
       "h2": "What to expect from AI SEO",
       "paragraphs": [
-        "I will be straight with you: nobody can make ChatGPT or Google's AI recommend a business. The answers change between people, between days and between versions of the tools. In one study, ChatGPT and Google's AI gave the same list of brands for the same question less than once in 100 tries (<a href=\"https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/\" rel=\"noopener\">SparkToro, 2026</a>). Anyone promising a guaranteed AI recommendation is guessing.",
-        "What you can expect from me is a fixed set of questions, checked every month, so you can see whether you are being mentioned more often and whether what is said about you is accurate. You get this in the same monthly report as your local SEO results, with a screen recording when that is easier to follow. It is month to month, so you are never locked in.",
-        "The report shows the questions I asked, which tools mentioned you, and anything said about you that is wrong, such as old hours or a service you no longer offer. Wrong details get fixed at the source, because that is where the tools pick them up."
+        "Nobody can make ChatGPT or Google's AI recommend a business, and anyone who promises it is guessing. The answers change between people, between days and between versions of the tools.",
+        "What you can expect from me is a fixed set of questions, checked every month, so you can see whether you are mentioned more often and whether what is said about you is accurate. The results arrive in the same monthly report as your local SEO numbers, with a screen recording when that is easier to follow.",
+        "The report shows the questions I asked, which tools mentioned you, and anything said about you that is wrong, such as old hours or a service you no longer offer. Wrong details get fixed at the source, because that is where the tools pick them up.",
+        "You can help by telling me as soon as your hours, phone, services or areas change, and by asking customers for honest reviews. If customers keep asking you the same question, tell me too. It usually deserves a clear answer on your website."
       ]
     },
     {
-      "h2": "Looking after your AI visibility",
+      "h2": "Who AI SEO suits",
       "paragraphs": [
-        "AI tools keep drawing on what is published about you. A few habits keep that picture accurate:"
-      ],
-      "list": [
-        "Tell me as soon as your hours, phone, services or areas change, so they update everywhere together.",
-        "Keep asking customers for honest reviews and reply to them. Customers read them, and AI tools can draw on them too.",
-        "When customers keep asking the same question, let me know. It usually deserves a clear answer on your website.",
-        "Check that anything new published about you, such as a directory listing, uses the same details."
-      ],
-      "after": [
-        "None of this needs technical skills. It mostly needs someone keeping an eye on it every month, which is what the plan is for."
+        "AI SEO suits businesses that customers choose after asking \"who should I call?\", such as trades, clinics and professional services in Melbourne and across Australia. A typical question is \"who is a reliable electrician near Preston who can come this week?\". If your business is not in the answer, the customer may never look further.",
+        "It works best alongside a complete Google Business Profile and a website that explains each service. Not sure where you stand? The free audit includes a check of whether AI tools mention your business today, so you know what the first month would focus on. Ask for the free audit and I will tell you plainly whether AI SEO is worth your time yet."
       ]
     }
   ],
@@ -143,8 +158,8 @@
   "relatedBlog": "/blog/what-is-generative-engine-optimisation/",
   "faqs": [
     {
-      "q": "Is AI SEO different from normal SEO?",
-      "a": "Partly. It uses most of the same foundations, such as your Business Profile, reviews and website, then adds consistent facts, structured data and question-and-answer content that AI tools can quote."
+      "q": "Is AI SEO the same as AEO, GEO or LLM SEO?",
+      "a": "Yes. They are different names for the same work: making your business easy for ChatGPT, Claude and Google's AI to find, understand and recommend. It uses the same foundations as normal SEO, such as your Business Profile, reviews and website, plus consistent facts, structured data and question-and-answer content."
     },
     {
       "q": "Does AI SEO cost extra?",
@@ -166,5 +181,15 @@
       "q": "Do I need to do anything myself?",
       "a": "Just tell me when your details change, keep asking customers for reviews, and pass on the questions customers ask you most."
     }
-  ]
+  ],
+  "aside": {
+    "label": "At a glance",
+    "title": "Included from $495 a month",
+    "points": [
+      "Part of my local SEO plan, no extra charge",
+      "Monthly check across ChatGPT, Claude and Google's AI",
+      "Month to month, no lock-in",
+      "Done by me, no account managers"
+    ]
+  }
 }

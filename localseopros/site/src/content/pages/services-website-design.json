@@ -182,5 +182,15 @@
       "q": "Do you only build websites for Melbourne businesses?",
       "a": "No. I meet clients in person anywhere in Melbourne and build websites online for businesses anywhere in Australia."
     }
-  ]
+  ],
+  "aside": {
+    "label": "At a glance",
+    "title": "Websites from $1,500",
+    "points": [
+      "Hosting and the pages your business needs",
+      "Proper on-site SEO built in",
+      "Some written content for each service page",
+      "Done by me, no account managers"
+    ]
+  }
 }
