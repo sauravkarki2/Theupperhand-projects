@@ -33,33 +33,14 @@
         "A website should do one job well: turn the people who find you into calls and enquiries. Everything I include is aimed at that, and at making sure people can find the site in the first place.",
         "Why does \"SEO-ready\" matter? A website that looks good but is invisible to Google only helps people who already know your name. Setting up the structure, the page titles and the content properly at the start costs far less than fixing it later, and it gives any future SEO work a solid base."
       ],
-      "cards": [
-        {
-          "title": "Hosting",
-          "text": "So there is no separate hosting company to deal with."
-        },
-        {
-          "title": "The pages your business needs",
-          "text": "Home, a page for each service, about and contact, plus area pages where they make sense."
-        },
-        {
-          "title": "On-site SEO",
-          "text": "Page titles, descriptions, headings and structured data set up properly from the start."
-        },
-        {
-          "title": "Sitemap and site structure",
-          "text": "So Google can find every page and understand how they fit together."
-        },
-        {
-          "title": "Written content",
-          "text": "For each service page, so your pages say something useful rather than sitting empty."
-        },
-        {
-          "title": "Contact form and click-to-call",
-          "text": "A contact form that reaches you, plus click-to-call on phones."
-        }
-      ],
-      "cols": 3
+      "list": [
+        "<strong>Hosting</strong>, so there is no separate hosting company to deal with.",
+        "<strong>The pages your business needs</strong>: home, a page for each service, about and contact, plus area pages where they make sense.",
+        "<strong>On-site SEO</strong>: page titles, descriptions, headings and structured data set up properly from the start.",
+        "<strong>A proper sitemap and site structure</strong>, so Google can find every page and understand how they fit together.",
+        "<strong>Written content for each service page</strong>, so your pages say something useful rather than sitting empty.",
+        "<strong>A contact form that reaches you</strong>, plus click-to-call on phones."
+      ]
     },
     {
       "h2": "A website builder, a big agency, or me",
@@ -99,32 +80,16 @@
       "paragraphs": [
         "$1,500 is the starting point. The final quote depends on:"
       ],
+      "list": [
+        "<strong>How many pages you need.</strong> A business with six services needs more pages than one with two.",
+        "<strong>How much writing is involved.</strong> I write content for each service page; very long or technical pages take longer.",
+        "<strong>Extra features</strong> such as online booking or selling products.",
+        "<strong>Moving from an old site</strong>, which means keeping the pages that already rank and redirecting the rest.",
+        "<strong>Photos.</strong> Your own photos of real work are always best. If you have none yet, the design is planned so photos can be added later."
+      ],
       "after": [
         "The free audit is a good first step if you already have a site. It shows whether your current website can be fixed or is worth replacing."
-      ],
-      "cards": [
-        {
-          "title": "How many pages you need",
-          "text": "A business with six services needs more pages than one with two."
-        },
-        {
-          "title": "How much writing is involved",
-          "text": "I write content for each service page; very long or technical pages take longer."
-        },
-        {
-          "title": "Extra features",
-          "text": "Such as online booking or selling products."
-        },
-        {
-          "title": "Moving from an old site",
-          "text": "This means keeping the pages that already rank and redirecting the rest."
-        },
-        {
-          "title": "Photos",
-          "text": "Your own photos of real work are always best. If you have none yet, the design is planned so photos can be added later."
-        }
-      ],
-      "cols": 3
+      ]
     },
     {
       "h2": "Built for the way Melbourne customers search",
@@ -216,24 +181,6 @@
     {
       "q": "Do you only build websites for Melbourne businesses?",
       "a": "No. I meet clients in person anywhere in Melbourne and build websites online for businesses anywhere in Australia."
-    }
-  ],
-  "stats": [
-    {
-      "figure": "$1,500",
-      "label": "starting price, hosting included"
-    },
-    {
-      "figure": "1",
-      "label": "page for each of your services"
-    },
-    {
-      "figure": "0",
-      "label": "account managers between you and me"
-    },
-    {
-      "figure": "2025",
-      "label": "building websites for Melbourne businesses since"
     }
   ]
 }

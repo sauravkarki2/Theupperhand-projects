@@ -27,36 +27,18 @@
         "Local SEO is the work that decides whether your business shows up when someone nearby searches for what you do. On Google that means two places: the map pack, the three businesses Google shows on a map, and the normal results underneath. My monthly plan covers both, plus the AI answers that more people now read first.",
         "Every month you get the same core work, done by me:"
       ],
+      "list": [
+        "<strong>Google Business Profile optimisation</strong> and 4 posts a month, so your profile stays complete, accurate and active.",
+        "<strong>A review request setup</strong> that makes it easy to ask real customers for honest reviews. No incentives, ever.",
+        "<strong>Australian directory listings</strong>, cleaned up first so your name, phone and suburb match everywhere, then new listings added.",
+        "<strong>One new or improved page a month</strong> for a service or area you actually serve.",
+        "<strong>On-page fixes and technical checks</strong> on your website: titles, headings, speed and anything that blocks Google.",
+        "<strong>A monthly AI visibility check</strong> across ChatGPT, Claude and Google's AI answers.",
+        "<strong>Rank tracking and a monthly report</strong>: a PDF, plus a short screen recording of me walking you through it when that helps."
+      ],
       "after": [
         "There are no account managers in between. The person who does the work is the person who answers your call."
-      ],
-      "cards": [
-        {
-          "title": "Google Business Profile",
-          "text": "Optimisation and 4 posts a month, so your profile stays complete, accurate and active."
-        },
-        {
-          "title": "Review requests",
-          "text": "A simple way to ask real customers for honest reviews. No incentives, ever."
-        },
-        {
-          "title": "Directory listings",
-          "text": "Australian listings, cleaned up first so your name, phone and suburb match everywhere, then new listings added."
-        },
-        {
-          "title": "Pages and website fixes",
-          "text": "One new or improved page a month for a service or area you actually serve, plus fixes to titles, headings, speed and anything that blocks Google."
-        },
-        {
-          "title": "AI visibility check",
-          "text": "A monthly check across ChatGPT, Claude and Google's AI answers."
-        },
-        {
-          "title": "Monthly report",
-          "text": "Rank tracking in a PDF, plus a short screen recording of me walking you through it when that helps."
-        }
-      ],
-      "cols": 3
+      ]
     },
     {
       "h2": "The work behind the map pack",
@@ -127,32 +109,16 @@
         "Local SEO is usually priced as a monthly retainer. An independent Australian cost guide puts single-suburb local campaigns in Melbourne at about $499 to $2,500 a month (<a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au, November 2026</a>). My founding rate starts at $495 a month for the first 5 clients, in return for permission to publish a case study of the results.",
         "The effort behind any price comes down to a few things:"
       ],
+      "list": [
+        "<strong>How competitive your trade is</strong> in your part of Melbourne. More businesses chasing the same customers means more work to stand out.",
+        "<strong>How many services and areas</strong> you want to be found for. Each one needs its own page and its own signals.",
+        "<strong>The state of your Google Business Profile.</strong> A neglected profile with wrong categories or old hours takes longer to fix than a tidy one.",
+        "<strong>Your reviews.</strong> If competitors have far more reviews, closing that gap is part of the plan.",
+        "<strong>Your website.</strong> If it is slow or missing service pages, it may need fixing first. If it needs replacing, websites start at $1,500."
+      ],
       "after": [
         "The audit shows which of these apply to you before you spend anything, so you know what the first months will focus on."
-      ],
-      "cards": [
-        {
-          "title": "How competitive your trade is",
-          "text": "In your part of Melbourne. More businesses chasing the same customers means more work to stand out."
-        },
-        {
-          "title": "How many services and areas",
-          "text": "You want to be found for. Each one needs its own page and its own signals."
-        },
-        {
-          "title": "The state of your Google Business Profile",
-          "text": "A neglected profile with wrong categories or old hours takes longer to fix than a tidy one."
-        },
-        {
-          "title": "Your reviews",
-          "text": "If competitors have far more reviews, closing that gap is part of the plan."
-        },
-        {
-          "title": "Your website",
-          "text": "If it is slow or missing service pages, it may need fixing first. If it needs replacing, websites start at $1,500."
-        }
-      ],
-      "cols": 3
+      ]
     },
     {
       "h2": "What to expect, and what I will not promise",
@@ -218,24 +184,6 @@
     {
       "q": "Do you work with businesses outside Melbourne?",
       "a": "Yes. I meet clients in person anywhere in Melbourne and work online with local businesses anywhere in Australia."
-    }
-  ],
-  "stats": [
-    {
-      "figure": "$495",
-      "label": "a month, founding rate for the first 5 clients"
-    },
-    {
-      "figure": "4",
-      "label": "Business Profile posts every month"
-    },
-    {
-      "figure": "1",
-      "label": "new or improved page every month"
-    },
-    {
-      "figure": "0",
-      "label": "lock-in contracts"
     }
   ]
 }

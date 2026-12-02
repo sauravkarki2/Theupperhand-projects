@@ -2,8 +2,7 @@
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
 import TrustStrip from "../components/TrustStrip.astro";
-import ServiceSections from "../components/ServiceSections.astro";
-import StatStrip from "../components/StatStrip.astro";
+import Sections from "../components/Sections.astro";
 import Steps from "../components/Steps.astro";
 import Testimonials from "../components/Testimonials.astro";
 import Related from "../components/Related.astro";
@@ -15,11 +14,10 @@ const [first, ...more] = page.sections;
 <Breadcrumbs page={page} />
 <PageHero page={page} />
 <TrustStrip items={page.trustItems} />
-<StatStrip stats={page.stats} />
 
 <div class="bg-paper">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
-    <ServiceSections sections={[first, ...more.slice(0, 2)]} />
+    <Sections sections={[first, ...more.slice(0, 2)]} />
   </div>
 </div>
 
@@ -27,7 +25,7 @@ const [first, ...more] = page.sections;
 
 <div class="bg-paper">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
-    <ServiceSections sections={more.slice(2)} />
+    <Sections sections={more.slice(2)} />
   </div>
 </div>
 
