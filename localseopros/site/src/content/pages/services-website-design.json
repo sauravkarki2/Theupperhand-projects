@@ -182,5 +182,28 @@
       "q": "Do you only build websites for Melbourne businesses?",
       "a": "No. I meet clients in person anywhere in Melbourne and build websites online for businesses anywhere in Australia."
     }
-  ]
+  ],
+  "sideCard": {
+    "title": "Website design at a glance",
+    "facts": [
+      {
+        "figure": "From $1,500",
+        "label": "Hosting included"
+      },
+      {
+        "figure": "1 page per service",
+        "label": "With written content for each"
+      },
+      {
+        "figure": "SEO-ready",
+        "label": "Titles, headings, schema and sitemap from day one"
+      },
+      {
+        "figure": "Built by me",
+        "label": "No account managers in between"
+      }
+    ],
+    "ctaTitle": "Need a new website?",
+    "ctaText": "Tell me about your business and I will give you a clear quote."
+  }
 }

@@ -181,5 +181,28 @@
       "q": "Do I need to do anything myself?",
       "a": "Just tell me when your details change, keep asking customers for reviews, and pass on the questions customers ask you most."
     }
-  ]
+  ],
+  "sideCard": {
+    "title": "AI SEO at a glance",
+    "facts": [
+      {
+        "figure": "Included",
+        "label": "In the local SEO plan, from $495 a month"
+      },
+      {
+        "figure": "3 AI tools",
+        "label": "ChatGPT, Claude and Google's AI checked monthly"
+      },
+      {
+        "figure": "Plain-English report",
+        "label": "Questions asked and what each tool said"
+      },
+      {
+        "figure": "No lock-in",
+        "label": "Pay month to month"
+      }
+    ],
+    "ctaTitle": "See what AI says about you",
+    "ctaText": "The free audit checks whether ChatGPT, Claude and Google's AI mention your business today."
+  }
 }

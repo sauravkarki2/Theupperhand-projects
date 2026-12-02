@@ -185,5 +185,32 @@
       "q": "Do you work with businesses outside Melbourne?",
       "a": "Yes. I meet clients in person anywhere in Melbourne and work online with local businesses anywhere in Australia."
     }
-  ]
+  ],
+  "sideCard": {
+    "title": "Local SEO at a glance",
+    "facts": [
+      {
+        "figure": "From $495 a month",
+        "label": "Founding rate for the first 5 clients"
+      },
+      {
+        "figure": "4 posts a month",
+        "label": "On your Google Business Profile"
+      },
+      {
+        "figure": "1 page a month",
+        "label": "New or improved, for a service or area you serve"
+      },
+      {
+        "figure": "Monthly report",
+        "label": "PDF, plus a screen recording when it helps"
+      },
+      {
+        "figure": "No lock-in",
+        "label": "Pay month to month"
+      }
+    ],
+    "ctaTitle": "Not sure where you stand?",
+    "ctaText": "The free audit shows your map pack position, reviews compared with nearby competitors, and what AI tools say about you."
+  }
 }
