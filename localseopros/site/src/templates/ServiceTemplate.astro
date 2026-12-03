@@ -3,7 +3,6 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
 import TrustStrip from "../components/TrustStrip.astro";
 import Sections from "../components/Sections.astro";
-import SideCard from "../components/SideCard.astro";
 import Steps from "../components/Steps.astro";
 import Testimonials from "../components/Testimonials.astro";
 import Related from "../components/Related.astro";
@@ -18,10 +17,7 @@ const [first, ...more] = page.sections;
 
 <div class="bg-paper">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
-    <div class="grid gap-10 min-[900px]:grid-cols-[minmax(0,1fr)_20rem] min-[900px]:gap-12">
-      <Sections sections={[first, ...more.slice(0, 2)]} />
-      <div class="hidden min-[900px]:block"><div class="sticky top-24"><SideCard title={page.sideCard.title} facts={page.sideCard.facts} /></div></div>
-    </div>
+    <Sections variant="panels" sections={[first, ...more.slice(0, 2)]} />
   </div>
 </div>
 
@@ -29,10 +25,7 @@ const [first, ...more] = page.sections;
 
 <div class="bg-paper">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
-    <div class="grid gap-10 min-[900px]:grid-cols-[minmax(0,1fr)_20rem] min-[900px]:gap-12">
-      <Sections sections={more.slice(2)} />
-      <div class="hidden min-[900px]:block"><div class="sticky top-24"><SideCard title={page.sideCard.ctaTitle} text={page.sideCard.ctaText} /></div></div>
-    </div>
+    <Sections variant="panels" sections={more.slice(2)} />
   </div>
 </div>
 

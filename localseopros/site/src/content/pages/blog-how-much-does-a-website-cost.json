@@ -41,6 +41,44 @@
             "The highest cost and the longest timeline"
           ]
         ]
+      },
+      "visual": {
+        "type": "range",
+        "title": "Typical cost of a small business website in Australia",
+        "axisMax": 6000,
+        "rows": [
+          {
+            "label": "Professionally designed, typical",
+            "min": 2000,
+            "max": 6000,
+            "display": "$2,000 to $6,000"
+          },
+          {
+            "label": "Local SEO Pros",
+            "min": 1500,
+            "display": "From $1,500, hosting included",
+            "highlight": true
+          }
+        ],
+        "ticks": [
+          {
+            "at": 0,
+            "label": "$0"
+          },
+          {
+            "at": 2000,
+            "label": "$2,000"
+          },
+          {
+            "at": 4000,
+            "label": "$4,000"
+          },
+          {
+            "at": 6000,
+            "label": "$6,000"
+          }
+        ],
+        "source": "Source: whatsthedamage.com.au, 2026 small business website cost guide."
       }
     },
     {

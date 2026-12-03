@@ -38,7 +38,23 @@
       ],
       "after": [
         "There are no account managers in between. The person who does the work is the person who answers your call."
-      ]
+      ],
+      "visual": {
+        "type": "hub",
+        "title": "What the monthly work covers",
+        "center": [
+          "Your",
+          "business"
+        ],
+        "nodes": [
+          "Google Business|Profile",
+          "Review|requests",
+          "Directory|listings",
+          "Pages and|site fixes",
+          "AI visibility|check",
+          "Monthly|report"
+        ]
+      }
     },
     {
       "h2": "The work behind the map pack",
@@ -118,7 +134,57 @@
       ],
       "after": [
         "The audit shows which of these apply to you before you spend anything, so you know what the first months will focus on."
-      ]
+      ],
+      "visual": {
+        "type": "range",
+        "title": "Typical monthly cost of local SEO in Australia",
+        "axisMax": 3500,
+        "rows": [
+          {
+            "label": "Single suburb, Melbourne",
+            "min": 499,
+            "max": 2500,
+            "display": "$499 to $2,500"
+          },
+          {
+            "label": "Small business, Australia-wide",
+            "min": 1500,
+            "max": 3000,
+            "display": "$1,500 to $3,000"
+          },
+          {
+            "label": "Small business, Melbourne",
+            "min": 1500,
+            "max": 3500,
+            "display": "$1,500 to $3,500"
+          },
+          {
+            "label": "Local SEO Pros",
+            "min": 495,
+            "display": "From $495 a month (founding rate)",
+            "highlight": true
+          }
+        ],
+        "ticks": [
+          {
+            "at": 0,
+            "label": "$0"
+          },
+          {
+            "at": 1000,
+            "label": "$1,000"
+          },
+          {
+            "at": 2000,
+            "label": "$2,000"
+          },
+          {
+            "at": 3000,
+            "label": "$3,000"
+          }
+        ],
+        "source": "Source: whatsthedamage.com.au Australia guide (updated July 2026) and Melbourne guide (verified November 2026)."
+      }
     },
     {
       "h2": "What to expect, and what I will not promise",

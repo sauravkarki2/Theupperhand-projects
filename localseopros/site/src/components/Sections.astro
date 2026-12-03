@@ -1,43 +1,62 @@
 ---
-// Long-form body: each section has an h2, paragraphs (may hold simple inline HTML), and optional list or table.
-const { sections } = Astro.props;
+// Long-form body. variant="prose" (default): readable single column, visuals sit under their section.
+// variant="panels": boxed cards with gutters; text beside a visual, tables full width, short text sections paired.
+import SectionBody from "./SectionBody.astro";
+import Visual from "./Visual.astro";
+const { sections, wide = false, variant = "prose" } = Astro.props;
+const kindOf = (s) => (s.visual ? "visual" : s.table ? "table" : s.subsections ? "subs" : s.list ? "list" : "plain");
+const blocks = [];
+if (variant === "panels") {
+  let flip = false;
+  for (let i = 0; i < sections.length; i++) {
+    const s = sections[i];
+    const k = kindOf(s);
+    if (k === "plain" && i + 1 < sections.length && kindOf(sections[i + 1]) === "plain") {
+      blocks.push({ kind: "pair", items: [s, sections[i + 1]] }); i++;
+    } else if (k === "visual") {
+      blocks.push({ kind: "visual", s, flip }); flip = !flip;
+    } else blocks.push({ kind: k, s });
+  }
+}
 ---
-<div class="prose-body">
-  {sections.map((s) => (
-    <section>
-      <h2>{s.h2}</h2>
-      {s.paragraphs?.map((p) => <p set:html={p} />)}
-      {s.list && (
-        <ul class="ticks">
-          {s.list.map((li) => <li set:html={li} />)}
-        </ul>
-      )}
-      {s.table && (
-        <div class="table-wrap">
-          <table>
-            <thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
-            <tbody>{s.table.rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row" set:html={c} /> : <td data-label={s.table.head[i]} set:html={c} />))}</tr>)}</tbody>
-          </table>
-        </div>
-      )}
-      {s.after?.map((p) => <p set:html={p} />)}
-      {s.subsections?.map((sub) => (
-        <div class="sub">
-          <h3>{sub.h3}</h3>
-          {sub.paragraphs?.map((p) => <p set:html={p} />)}
-          {sub.list && (
-            <ul class="ticks">
-              {sub.list.map((li) => <li set:html={li} />)}
-            </ul>
+{variant === "prose" ? (
+  <div class:list={["prose-body", { wide }]}>
+    {sections.map((s) => (
+      <section>
+        <SectionBody s={s} />
+        {s.visual && <div class="inline-visual"><Visual visual={s.visual} /></div>}
+      </section>
+    ))}
+  </div>
+) : (
+  <div class="panels prose-body wide">
+    {blocks.map((b) => (
+      b.kind === "pair" ? (
+        <div class="pair">{b.items.map((s) => <section class="panel"><SectionBody s={s} /></section>)}</div>
+      ) : b.kind === "visual" ? (
+        <section class:list={["panel", "k-visual"]}>
+          <div class:list={["split", { flip: b.flip }]}>
+            <div class="split-text"><SectionBody s={{ ...b.s, subsections: undefined }} /></div>
+            <div class="split-visual"><Visual visual={b.s.visual} /></div>
+          </div>
+          {b.s.subsections && (
+            <div class="subs">
+              {b.s.subsections.map((sub) => (
+                <div class="sub"><h3>{sub.h3}</h3>{sub.paragraphs?.map((p) => <p set:html={p} />)}</div>
+              ))}
+            </div>
           )}
-        </div>
-      ))}
-    </section>
-  ))}
-</div>
+        </section>
+      ) : (
+        <section class:list={["panel", `k-${b.kind}`]}><SectionBody s={b.s} cols={b.kind === "plain"} /></section>
+      )
+    ))}
+  </div>
+)}
 
 <style>
   .prose-body { max-width: 65ch; }
+  .prose-body.wide { max-width: none; }
   .prose-body :global(h2) { margin-top: 2.2em; }
   .prose-body > section:first-child :global(h2) { margin-top: 0; }
   .prose-body :global(p) { margin-top: 1em; }
@@ -60,5 +79,26 @@ const { sections } = Astro.props;
     .prose-body :global(tbody th) { background: var(--color-sand); border-bottom: none; }
     .prose-body :global(td) { border-bottom: none; padding-top: 0.35em; }
     .prose-body :global(td)::before { content: attr(data-label); display: block; font-size: 0.8125rem; font-weight: 600; color: var(--color-slate); }
+  }
+
+  .inline-visual { margin-top: 1.75em; border: 1px solid rgb(20 33 61 / 0.12); border-radius: 1rem; background: #fff; padding: 1.5rem; }
+  .panels { display: grid; gap: 1.5rem; }
+  .panels :global(.panel) { border: 1px solid rgb(20 33 61 / 0.12); border-radius: 1rem; background: #fff; padding: 1.75rem; }
+  .panels :global(.panel h2) { margin-top: 0; }
+  .panels :global(.panel p:first-of-type) { margin-top: 0.75em; }
+  .panels :global(.pair) { display: grid; gap: 1.5rem; }
+  .panels :global(.split) { display: grid; gap: 1.75rem; align-items: start; }
+  .panels :global(.split-visual) { align-self: start; border-radius: 0.75rem; background: var(--color-paper); border: 1px solid rgb(20 33 61 / 0.08); padding: 1.5rem; }
+    .panels :global(.subs) { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+  .panels :global(.sub) { border-radius: 0.75rem; background: var(--color-paper); padding: 1.25rem; }
+  .panels :global(.sub h3) { margin-top: 0; }
+  @media (min-width: 900px) {
+    .panels :global(.panel) { padding: 2.5rem; }
+    .panels :global(.pair) { grid-template-columns: 1fr 1fr; align-items: start; }
+    .panels :global(.split) { grid-template-columns: 1.1fr 1fr; gap: 3rem; }
+    .panels :global(.split-visual) { position: sticky; top: 6rem; }
+    .panels :global(.split.flip .split-text) { order: 2; }
+    .panels :global(.k-list .ticks) { grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+    .panels :global(.subs) { grid-template-columns: repeat(3, 1fr); }
   }
 </style>

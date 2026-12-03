@@ -25,9 +25,9 @@ const date = new Date(page.date).toLocaleDateString("en-AU", { day: "numeric", m
     <div class="mx-auto max-w-page px-5 pb-14 sm:px-8 md:pb-20">
       <div class="grid gap-10 min-[900px]:grid-cols-[minmax(0,1fr)_20rem] min-[900px]:gap-12">
         <div>
-          <div class="prose-measure text-lead" set:html={page.answer} />
-          <div class="mt-10"><Sections sections={page.sections} /></div>
-          <aside class="prose-measure mt-12 rounded-card border-l-4 border-coral bg-sand p-6" style="border-radius:0 0.75rem 0.75rem 0">
+          <div class="text-lead" set:html={page.answer} />
+          <div class="mt-10"><Sections wide sections={page.sections} /></div>
+          <aside class="mt-12 rounded-card border-l-4 border-coral bg-sand p-6" style="border-radius:0 0.75rem 0.75rem 0">
             <p class="font-semibold">{page.ctaText}</p>
             <p class="mt-2"><a href={service.url} class="font-semibold">{page.ctaLink ?? `See ${service.page_name.toLowerCase()}`}</a></p>
           </aside>

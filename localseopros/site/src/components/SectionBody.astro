@@ -1,0 +1,32 @@
+---
+const { s, cols = false } = Astro.props;
+---
+<h2>{s.h2}</h2>
+{cols ? <div class="cols">{s.paragraphs?.map((p) => <p set:html={p} />)}</div> : s.paragraphs?.map((p) => <p set:html={p} />)}
+{s.list && (<ul class="ticks">{s.list.map((li) => <li set:html={li} />)}</ul>)}
+{s.table && (
+  <div class="table-wrap">
+    <table>
+      <thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+      <tbody>{s.table.rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row" set:html={c} /> : <td data-label={s.table.head[i]} set:html={c} />))}</tr>)}</tbody>
+    </table>
+  </div>
+)}
+{s.after?.map((p) => <p set:html={p} />)}
+{s.subsections && (
+  <div class="subs">
+    {s.subsections.map((sub) => (
+      <div class="sub">
+        <h3>{sub.h3}</h3>
+        {sub.paragraphs?.map((p) => <p set:html={p} />)}
+        {sub.list && (<ul class="ticks">{sub.list.map((li) => <li set:html={li} />)}</ul>)}
+      </div>
+    ))}
+  </div>
+)}
+
+<style>
+  .cols { column-gap: 2.5rem; }
+  .cols :global(p) { margin-top: 0 !important; margin-bottom: 1em; break-inside: avoid; }
+  @media (min-width: 900px) { .cols { columns: 2; margin-top: 1rem; } }
+</style>

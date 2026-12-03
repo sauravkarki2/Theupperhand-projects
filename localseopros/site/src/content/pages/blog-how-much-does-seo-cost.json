@@ -43,7 +43,57 @@
       },
       "after": [
         "Sources: whatsthedamage.com.au <a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">Australia guide</a> (updated July 2026) and <a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">Melbourne guide</a> (verified November 2026). Your quote may sit outside these ranges, but they are a fair reality check."
-      ]
+      ],
+      "visual": {
+        "type": "range",
+        "title": "Typical monthly cost of local SEO in Australia",
+        "axisMax": 3500,
+        "rows": [
+          {
+            "label": "Single suburb, Melbourne",
+            "min": 499,
+            "max": 2500,
+            "display": "$499 to $2,500"
+          },
+          {
+            "label": "Small business, Australia-wide",
+            "min": 1500,
+            "max": 3000,
+            "display": "$1,500 to $3,000"
+          },
+          {
+            "label": "Small business, Melbourne",
+            "min": 1500,
+            "max": 3500,
+            "display": "$1,500 to $3,500"
+          },
+          {
+            "label": "Local SEO Pros",
+            "min": 495,
+            "display": "From $495 a month (founding rate)",
+            "highlight": true
+          }
+        ],
+        "ticks": [
+          {
+            "at": 0,
+            "label": "$0"
+          },
+          {
+            "at": 1000,
+            "label": "$1,000"
+          },
+          {
+            "at": 2000,
+            "label": "$2,000"
+          },
+          {
+            "at": 3000,
+            "label": "$3,000"
+          }
+        ],
+        "source": "Source: whatsthedamage.com.au Australia guide (updated July 2026) and Melbourne guide (verified November 2026)."
+      }
     },
     {
       "h2": "What changes the price",

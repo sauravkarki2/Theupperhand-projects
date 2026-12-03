@@ -47,7 +47,32 @@
             "Checking what the large language models behind ChatGPT, Claude and Google's AI actually say about you, then fixing wrong details at the source, where the tools pick them up."
           ]
         }
-      ]
+      ],
+      "visual": {
+        "type": "donut",
+        "title": "Where AI tools take local information from",
+        "centre": "6.8M",
+        "centreLabel": "AI citations studied",
+        "slices": [
+          {
+            "label": "Business websites",
+            "value": 44
+          },
+          {
+            "label": "Listings and directories",
+            "value": 42
+          },
+          {
+            "label": "Reviews and social media",
+            "value": 8
+          },
+          {
+            "label": "Everything else",
+            "value": 6
+          }
+        ],
+        "source": "Source: Yext, 2025 study of 6.8 million AI citations."
+      }
     },
     {
       "h2": "What you get every month",
@@ -64,7 +89,23 @@
       "after": [
         "The questions I check are the ones your customers really ask, such as \"who is a reliable electrician near Preston?\", \"how much does a new website cost in Melbourne?\" or \"best plumber in Coburg\", swapped for your trade and suburbs. You and I agree the list in your plan. Each month I ask the same questions again and show you the exact wording the tools used, so you can see for yourself what changed.",
         "It is month to month with no lock-in, and you deal with me directly, not an account manager."
-      ]
+      ],
+      "visual": {
+        "type": "hub",
+        "title": "What the monthly AI work covers",
+        "center": [
+          "Your AI",
+          "visibility"
+        ],
+        "nodes": [
+          "Monthly AI|check",
+          "Consistent|business facts",
+          "Structured|data (schema)",
+          "Pages that|answer questions",
+          "Reviews and|mentions",
+          "Monthly|report"
+        ]
+      }
     },
     {
       "h2": "AI SEO, classic SEO, or both",
@@ -122,7 +163,40 @@
         "What you can expect from me is a fixed set of questions, checked every month, so you can see whether you are mentioned more often and whether what is said about you is accurate. The results arrive in the same monthly report as your local SEO numbers, with a screen recording when that is easier to follow.",
         "The report shows the questions I asked, which tools mentioned you, and anything said about you that is wrong, such as old hours or a service you no longer offer. Wrong details get fixed at the source, because that is where the tools pick them up.",
         "You can help by telling me as soon as your hours, phone, services or areas change, and by asking customers for honest reviews. If customers keep asking you the same question, tell me too. It usually deserves a clear answer on your website."
-      ]
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "Mentions in Google's AI answers, Australia",
+        "items": [
+          {
+            "label": "productreview.com.au",
+            "value": 52900,
+            "display": "~52,900"
+          },
+          {
+            "label": "yellowpages.com.au",
+            "value": 24700,
+            "display": "~24,700"
+          },
+          {
+            "label": "hipages.com.au",
+            "value": 15000,
+            "display": "~15,000"
+          },
+          {
+            "label": "oneflare.com.au",
+            "value": 1000,
+            "display": "~1,000"
+          },
+          {
+            "label": "localseopros.com.au",
+            "value": 0,
+            "display": "0",
+            "highlight": true
+          }
+        ],
+        "source": "Source: DataWise AI mentions data, 30 November 2026. The 0 is the starting point to improve."
+      }
     },
     {
       "h2": "Who AI SEO suits",

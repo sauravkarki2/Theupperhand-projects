@@ -1,0 +1,124 @@
+---
+// Simple, sourced visuals for the page body. Types: hub, bars, range, donut.
+const { visual } = Astro.props;
+const v = visual;
+const colours = ["var(--color-teal)", "var(--color-coral-deep)", "var(--color-ink)", "var(--color-slate)"];
+let gradient = "";
+let slices = [];
+if (v.type === "donut") {
+  const total = v.slices.reduce((a, s) => a + s.value, 0);
+  let acc = 0;
+  slices = v.slices.map((s, i) => ({ ...s, colour: colours[i % colours.length], pct: Math.round((s.value / total) * 100) }));
+  gradient = "conic-gradient(" + v.slices.map((s, i) => {
+    const from = (acc / total) * 100; acc += s.value; const to = (acc / total) * 100;
+    return `${colours[i % colours.length]} ${from}% ${to}%`;
+  }).join(", ") + ")";
+}
+const barMax = v.type === "bars" ? Math.max(...v.items.map((i) => i.value)) : 1;
+const hubNodes = v.type === "hub" ? v.nodes.map((label, i) => {
+  const a = (-90 + (360 / v.nodes.length) * i) * (Math.PI / 180);
+  return { label, x: 260 + 175 * Math.cos(a), y: 190 + 135 * Math.sin(a) };
+}) : [];
+---
+<figure class="visual" aria-label={v.title}>
+  {v.title && <figcaption class="v-title">{v.title}</figcaption>}
+
+  {v.type === "hub" && (
+    <svg viewBox="0 0 520 380" role="img" aria-label={v.title} class="hub">
+      {hubNodes.map((n) => <line x1="260" y1="190" x2={n.x} y2={n.y} class="spoke" />)}
+      <circle cx="260" cy="190" r="58" class="centre" />
+      <text x="260" y="186" text-anchor="middle" class="centre-text">{v.center[0]}</text>
+      <text x="260" y="206" text-anchor="middle" class="centre-text">{v.center[1]}</text>
+      {hubNodes.map((n) => (
+        <g>
+          <rect x={n.x - 84} y={n.y - 25} width="168" height="50" rx="25" class="node" />
+          {n.label.split("|").map((line, li, arr) => (
+            <text x={n.x} y={n.y + (arr.length === 1 ? 6 : li === 0 ? -4 : 14)} text-anchor="middle" class="node-text">{line}</text>
+          ))}
+        </g>
+      ))}
+    </svg>
+  )}
+
+  {v.type === "bars" && (
+    <ul class="bars">
+      {v.items.map((it) => (
+        <li class:list={[{ hl: it.highlight }]}>
+          <span class="b-label">{it.label}</span>
+          <span class="b-track"><span class="b-fill" style={`width:${Math.max((it.value / barMax) * 100, it.value === 0 ? 0 : 2)}%`}></span></span>
+          <span class="b-val">{it.display}</span>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {v.type === "range" && (
+    <div class="range">
+      <ul>
+        {v.rows.map((r) => (
+          <li class:list={[{ hl: r.highlight }]}>
+            <span class="r-label">{r.label}</span>
+            <span class="r-track">
+              {r.max
+                ? <span class="r-bar" style={`left:${(r.min / v.axisMax) * 100}%;width:${((r.max - r.min) / v.axisMax) * 100}%`}></span>
+                : <span class="r-dot" style={`left:${(r.min / v.axisMax) * 100}%`}></span>}
+            </span>
+            <span class="r-val">{r.display}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="r-axis" aria-hidden="true">{v.ticks.map((t) => <span style={`left:${(t.at / v.axisMax) * 100}%`}>{t.label}</span>)}</div>
+    </div>
+  )}
+
+  {v.type === "donut" && (
+    <div class="donut-wrap">
+      <div class="donut" style={`background:${gradient}`} role="img" aria-label={v.title}><div class="hole"><strong>{v.centre}</strong><span>{v.centreLabel}</span></div></div>
+      <ul class="legend">
+        {slices.map((s) => <li><span class="dot" style={`background:${s.colour}`}></span><span><strong>{s.pct}%</strong> {s.label}</span></li>)}
+      </ul>
+    </div>
+  )}
+
+  {v.source && <p class="v-source">{v.source}</p>}
+</figure>
+
+<style>
+  .visual { margin: 0; }
+  .v-title { font-family: var(--font-display); font-weight: 600; font-size: 1.125rem; line-height: 1.3; color: var(--color-ink); margin-bottom: 1rem; }
+  .v-source { margin-top: 1rem; font-size: var(--text-small); color: var(--color-slate); }
+  .hub { width: 100%; height: auto; }
+  .hub .spoke { stroke: var(--color-ink); stroke-opacity: 0.25; stroke-width: 2; stroke-dasharray: 5 5; }
+  .hub .centre { fill: var(--color-ink); }
+  .hub .centre-text { fill: var(--color-paper); font-family: var(--font-display); font-weight: 600; font-size: 17px; }
+  .hub .node { fill: #fff; stroke: var(--color-teal); stroke-width: 2; }
+  .hub .node-text { fill: var(--color-ink); font-size: 15px; font-weight: 600; }
+  .bars { display: grid; gap: 0.9rem; }
+  .bars li { display: grid; grid-template-columns: 8.5rem 1fr 4.5rem; gap: 0.75rem; align-items: center; }
+  .b-label { font-size: var(--text-small); font-weight: 600; color: var(--color-ink); }
+  .b-track { height: 1.25rem; background: var(--color-sand); border-radius: 0.4rem; overflow: hidden; }
+  .b-fill { display: block; height: 100%; background: var(--color-teal); border-radius: 0.4rem; }
+  .bars li.hl .b-fill { background: var(--color-coral-deep); }
+  .b-val { font-size: var(--text-small); font-weight: 700; color: var(--color-ink); text-align: right; }
+  .bars li.hl .b-val { color: var(--color-coral-deep); }
+  .range ul { display: grid; gap: 1.1rem; }
+  .range li { display: grid; gap: 0.35rem; }
+  .r-label { font-size: var(--text-small); font-weight: 600; color: var(--color-ink); }
+  .r-track { position: relative; display: block; height: 1.25rem; background: var(--color-sand); border-radius: 0.4rem; }
+  .r-bar { position: absolute; top: 0; bottom: 0; background: var(--color-teal); border-radius: 0.4rem; }
+  .r-dot { position: absolute; top: 50%; width: 1.4rem; height: 1.4rem; border-radius: 9999px; background: var(--color-coral-deep); transform: translate(-50%, -50%); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--color-coral-deep); }
+  .r-val { font-size: var(--text-small); font-weight: 700; color: var(--color-ink); }
+  .range li.hl .r-val { color: var(--color-coral-deep); }
+  .r-axis { position: relative; height: 1.25rem; margin-top: 0.5rem; font-size: 0.75rem; color: var(--color-slate); }
+  .r-axis span { position: absolute; transform: translateX(-50%); }
+  .r-axis span:first-child { transform: none; }
+  .donut-wrap { display: grid; gap: 1.25rem; justify-items: center; }
+  @media (min-width: 480px) { .donut-wrap { grid-template-columns: auto 1fr; justify-items: start; align-items: center; } }
+  .donut { position: relative; width: 12rem; height: 12rem; border-radius: 9999px; flex: none; }
+  .hole { position: absolute; inset: 2.6rem; border-radius: 9999px; background: #fff; display: grid; place-content: center; text-align: center; line-height: 1.15; }
+  .hole strong { font-family: var(--font-display); font-size: 1.6rem; color: var(--color-ink); }
+  .hole span { font-size: 0.7rem; color: var(--color-slate); }
+  .legend { display: grid; gap: 0.6rem; }
+  .legend li { display: flex; gap: 0.6rem; align-items: baseline; font-size: var(--text-small); }
+  .dot { width: 0.8rem; height: 0.8rem; border-radius: 9999px; flex: none; transform: translateY(0.1rem); }
+</style>

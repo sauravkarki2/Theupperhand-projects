@@ -47,14 +47,56 @@
       "paragraphs": [
         "Three in four Australians now use AI search to help make buying decisions (<a href=\"https://www.bandt.com.au/wpp-media-reveals-75-of-aussies-are-using-ai-search-to-help-make-purchase-decisions/\" rel=\"noopener\">WPP Media, 2026</a>). People also ask AI tools longer questions than they type into Google: one study found ChatGPT prompts averaged 23 words, against about 4 words for a typical search (<a href=\"https://searchengineland.com/chatgpt-growing-traffic-referrer-changing-search-behavior-451525\" rel=\"noopener\">Semrush, 2025</a>).",
         "When Google shows an AI summary, people click a normal result less often: in 8% of visits, against 15% without one, in a US study (<a href=\"https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/\" rel=\"noopener\">Pew Research Center, 2025</a>). If the written answer does not include your business, the customer may never look further."
-      ]
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "How often people click a normal result",
+        "items": [
+          {
+            "label": "Google shows an AI summary",
+            "value": 8,
+            "display": "8%"
+          },
+          {
+            "label": "No AI summary",
+            "value": 15,
+            "display": "15%"
+          }
+        ],
+        "source": "Source: Pew Research Center, US study of Google users."
+      }
     },
     {
       "h2": "How AI tools seem to choose local businesses",
       "paragraphs": [
         "Nobody outside these companies knows exactly how each tool decides. What is clear is that, for local questions, they draw on what is published on the open web: business websites, Google Business Profiles, reviews, directories and articles. In a study of 6.8 million AI citations, 44% came from business websites, 42% from listings and directories, and 8% from reviews and social media (<a href=\"https://www.yext.com/research/article/ai-citations-user-locations-query-context\" rel=\"noopener\">Yext, 2025</a>). In Google's AI answers in Australia, review and directory sites are mentioned tens of thousands of times: Product Review about 52,900 times, Yellow Pages about 24,700 and hipages about 15,000 (DataWise AI mentions data, November 2026). A business with clear, consistent and well-reviewed information gives a tool far more to work with than one with a thin website and conflicting details.",
         "That is good news for small businesses. You do not need a big budget to be clear and consistent."
-      ]
+      ],
+      "visual": {
+        "type": "donut",
+        "title": "Where AI tools take local information from",
+        "centre": "6.8M",
+        "centreLabel": "AI citations studied",
+        "slices": [
+          {
+            "label": "Business websites",
+            "value": 44
+          },
+          {
+            "label": "Listings and directories",
+            "value": 42
+          },
+          {
+            "label": "Reviews and social media",
+            "value": 8
+          },
+          {
+            "label": "Everything else",
+            "value": 6
+          }
+        ],
+        "source": "Source: Yext, 2025 study of 6.8 million AI citations."
+      }
     },
     {
       "h2": "Six steps to start",
