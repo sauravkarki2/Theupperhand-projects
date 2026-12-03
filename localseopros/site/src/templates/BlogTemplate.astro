@@ -2,9 +2,9 @@
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Illustration from "../components/Illustration.astro";
 import Sections from "../components/Sections.astro";
-import SideCard from "../components/SideCard.astro";
 import Faq from "../components/Faq.astro";
 import EstimateForm from "../components/EstimateForm.astro";
+import { site } from "../data/site.js";
 import { linkTo } from "../lib/pages.js";
 const { page } = Astro.props;
 const service = linkTo(page.serviceUrl);
@@ -23,17 +23,18 @@ const date = new Date(page.date).toLocaleDateString("en-AU", { day: "numeric", m
   </header>
   <div class="bg-paper">
     <div class="mx-auto max-w-page px-5 pb-14 sm:px-8 md:pb-20">
-      <div class="grid gap-10 min-[900px]:grid-cols-[minmax(0,1fr)_20rem] min-[900px]:gap-12">
+      <div class="rounded-card border border-ink/12 border-l-4 border-l-teal bg-white p-6 text-lead sm:p-8" set:html={page.answer} />
+      <div class="mt-6"><Sections variant="panels" sections={page.sections} /></div>
+      <aside class="mt-6 grid gap-5 rounded-card border border-ink/12 bg-sand p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-center">
         <div>
-          <div class="text-lead" set:html={page.answer} />
-          <div class="mt-10"><Sections wide sections={page.sections} /></div>
-          <aside class="mt-12 rounded-card border-l-4 border-coral bg-sand p-6" style="border-radius:0 0.75rem 0.75rem 0">
-            <p class="font-semibold">{page.ctaText}</p>
-            <p class="mt-2"><a href={service.url} class="font-semibold">{page.ctaLink ?? `See ${service.page_name.toLowerCase()}`}</a></p>
-          </aside>
+          <p class="font-semibold">{page.ctaText}</p>
+          <p class="mt-2"><a href={service.url} class="font-semibold">{page.ctaLink ?? `See ${service.page_name.toLowerCase()}`}</a></p>
         </div>
-        <div class="hidden min-[900px]:block"><div class="sticky top-24"><SideCard title="Want this done for you?" text="Start with a free audit. I check where you stand and tell you what to fix first, with no lock-in." /></div></div>
-      </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="#estimate" class="btn btn-primary">Get your free SEO audit</a>
+          <a href={site.phoneHref} class="btn btn-secondary">Or call {site.phone}</a>
+        </div>
+      </aside>
     </div>
   </div>
 </article>
