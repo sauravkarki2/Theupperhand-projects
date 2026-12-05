@@ -13,8 +13,8 @@
     "src": "/illustrations/blog-website-cost-800.webp",
     "alt": "Illustration of a website window with a price tag hanging from its corner"
   },
-  "serviceUrl": "/services/website-design/",
-  "answer": "<p>Most Australian small businesses pay about <strong>$2,000 to $6,000</strong> for a professionally designed website in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/web-design-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Doing it yourself on a builder costs less money and more time; custom builds cost more. My <a href=\"/services/website-design/\">websites</a> start at $1,500, with hosting, on-site SEO and a page for each service included.</p>",
+  "serviceUrl": "/services/websites-for-painters/",
+  "answer": "<p>Most Australian small businesses pay about <strong>$2,000 to $6,000</strong> for a professionally designed website in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/web-design-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Doing it yourself on a builder costs less money and more time; custom builds cost more. My <a href=\"/services/websites-for-painters/\">websites for painters</a> start at $1,500, with hosting, on-site SEO and a page for each service included.</p>",
   "sections": [
     {
       "h2": "Three ways to get a website",
@@ -117,5 +117,5 @@
     }
   ],
   "ctaText": "Thinking about a new website?",
-  "ctaLink": "See what my website design includes"
+  "ctaLink": "See my websites for painters"
 }

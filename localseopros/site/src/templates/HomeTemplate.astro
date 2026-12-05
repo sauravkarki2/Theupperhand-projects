@@ -14,14 +14,14 @@ import portrait from "../assets/saurav-portrait.jpg";
 const { page } = Astro.props;
 const [main, ...rest] = page.tiles;
 ---
-<HomeHero />
+<HomeHero h1={page.h1} />
 <TrustLine />
 
 <section class="bg-paper" aria-labelledby="services-h">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
     <h2 id="services-h" class="!mt-0 max-w-[22ch]">{page.servicesHeading}</h2>
     <p class="prose-measure mt-3 text-slate">{page.servicesIntro}</p>
-    <div class="mt-8 grid gap-6 lg:grid-cols-[1.35fr_1fr]">
+    <div class={`mt-8 grid gap-6 ${rest.length === 1 ? "md:grid-cols-2" : "lg:grid-cols-[1.35fr_1fr]"}`}>
       <a href={main.url} class="group flex flex-col overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep">
         <Illustration src={main.image} alt={main.alt} class="rounded-none" />
         <div class="p-6">
@@ -31,7 +31,16 @@ const [main, ...rest] = page.tiles;
         </div>
       </a>
       <div class="grid gap-6">
-        {rest.map((t) => (
+        {rest.length === 1 ? rest.map((t) => (
+          <a href={t.url} class="group flex flex-col overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep">
+            <Illustration src={t.image} alt={t.alt} class="rounded-none" />
+            <div class="p-6">
+              <h3 class="!mt-0 group-hover:underline">{linkTo(t.url).page_name}</h3>
+              <p class="mt-2 text-ink/90">{t.text}</p>
+              <p class="mt-3 font-semibold text-teal-deep">{t.price}</p>
+            </div>
+          </a>
+        )) : rest.map((t) => (
           <a href={t.url} class="group grid overflow-hidden rounded-card border border-ink/12 bg-white text-ink no-underline hover:border-teal-deep sm:grid-cols-[0.9fr_1fr] lg:grid-cols-1 xl:grid-cols-[0.9fr_1fr]">
             <Illustration src={t.image} alt={t.alt} class="rounded-none" />
             <div class="p-5">
@@ -51,21 +60,32 @@ const [main, ...rest] = page.tiles;
 <Steps steps={page.steps} heading={page.stepsHeading} />
 
 <section class="bg-paper" aria-labelledby="price-h">
-  <div class="mx-auto grid max-w-page gap-8 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1fr] md:py-20">
-    <div>
-      <h2 id="price-h" class="!mt-0">{page.pricing.h2}</h2>
-      {page.pricing.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="price-h" class="!mt-0">{page.pricing.h2}</h2>
+    {page.pricing.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
+    <div class="mt-8 grid gap-6 lg:grid-cols-3">
+      {page.pricing.tiers.map((t) => (
+        <div class={`flex flex-col rounded-card bg-white p-6 sm:p-8 ${t.badge ? "border-2 border-ink" : "border border-ink/15"}`}>
+          {t.badge && <p class="self-start rounded-full bg-ink px-3 py-1 text-small font-semibold text-paper">{t.badge}</p>}
+          <h3 class={t.badge ? "!mt-3" : "!mt-0"}>{t.name}</h3>
+          <p class="text-slate">{t.promise}</p>
+          <p class="mt-3 font-display text-[2.5rem] font-semibold leading-none">${t.price.toLocaleString("en-AU")}<span class="font-sans text-lead font-normal text-slate"> a month</span></p>
+          <ul class="mt-5 space-y-2">
+            {t.includes.map((i) => (
+              <li class="flex gap-2"><svg class="mt-1.5 shrink-0" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1F7A6E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{i}</span></li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
-    <div class="rounded-card border-2 border-ink p-6 sm:p-8">
-      <p class="text-small font-semibold uppercase tracking-wider text-slate">Founding rate, 5 spots</p>
-      <p class="mt-1 font-display text-[2.5rem] font-semibold leading-none">${site.prices.localSeo}<span class="font-sans text-lead font-normal text-slate"> a month</span></p>
-      <ul class="mt-5 space-y-2">
-        {page.pricing.includes.map((i) => (
-          <li class="flex gap-2"><svg class="mt-1.5 shrink-0" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1F7A6E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{i}</span></li>
-        ))}
-      </ul>
-      <a href="#estimate" class="btn btn-primary mt-6 w-full">Get your free SEO audit</a>
-    </div>
+    <p class="mt-6"><a href="#estimate" class="btn btn-primary">Get your free painter audit</a></p>
+  </div>
+</section>
+
+<section class="bg-sand" aria-labelledby="proof-h">
+  <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
+    <h2 id="proof-h" class="!mt-0 max-w-[24ch]">{page.proof.h2}</h2>
+    {page.proof.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
   </div>
 </section>
 

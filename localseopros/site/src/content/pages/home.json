@@ -2,77 +2,100 @@
   "url": "/",
   "type": "home",
   "page_name": "Home",
-  "title": "Local SEO Melbourne: Map Pack & AI Search | Local SEO Pros",
-  "description": "Local SEO in Melbourne: show up in the Google map pack, search and ChatGPT. Free audit first, then from $495 a month, no lock-in. Get your free SEO audit.",
-  "target_keyword": "local seo melbourne",
-  "h1": "I help Melbourne businesses show up on Google and ChatGPT.",
-  "summary": "Local SEO, AI search visibility and SEO-ready websites for Melbourne businesses, done by one person.",
-  "servicesHeading": "Three ways I help local businesses get found",
-  "servicesIntro": "Most clients start with local SEO. AI visibility is included, and a new website is there if yours is holding you back.",
+  "title": "SEO for Painters in Melbourne: Get Found | Local SEO Pros",
+  "description": "SEO for painters in Melbourne: get found in the map pack and on page one for the suburbs you paint in. Plans from $990 a month. Get your free painter audit.",
+  "target_keyword": "seo for painters",
+  "h1": "SEO for painters: I get Melbourne painting businesses found on Google.",
+  "summary": "Local SEO and websites for Melbourne painters, done by one person. Free painter audit first.",
+  "servicesHeading": "Two ways I help painters win more jobs",
+  "servicesIntro": "Most painters start with a marketing plan. If you have no website, or only a Facebook page, a website comes first.",
   "tiles": [
     {
-      "url": "/services/local-seo/",
+      "url": "/services/painter-marketing/",
       "image": "/illustrations/tile-local-seo-800.webp",
       "alt": "Illustration of a neighbourhood map with one business pin standing out",
-      "text": "Get into the Google map pack and higher in local search, with your Business Profile, listings, pages and reviews worked on every month.",
-      "price": "From $495 a month, no lock-in"
+      "text": "Your Business Profile, reviews, listings and a page for each suburb you want work in, worked on every month. AI visibility included.",
+      "price": "Three plans, from $990 a month"
     },
     {
-      "url": "/services/ai-seo/",
-      "image": "/illustrations/tile-ai-seo-800.webp",
-      "alt": "Illustration of an AI chat answer recommending a local business",
-      "text": "Make it easier for ChatGPT, Claude and Google's AI to find and suggest you.",
-      "price": "Included in local SEO"
-    },
-    {
-      "url": "/services/website-design/",
+      "url": "/services/websites-for-painters/",
       "image": "/illustrations/hero-website-design-800.webp",
       "alt": "Illustration of a website layout on a desktop browser and a phone",
-      "text": "A fast, SEO-ready website with a page for every service.",
+      "text": "A fast website with your services, your suburbs and your best jobs, built to be found.",
       "price": "From $1,500, hosting included"
     }
   ],
   "band": {
     "alt": "Melbourne's northern suburbs in late afternoon light, with the city skyline in the distance",
-    "caption": "From Craigieburn to the city, I work with businesses right across Melbourne."
+    "caption": "From Craigieburn to the bayside, I work with painters right across Melbourne."
   },
   "stepsHeading": "How it works",
   "steps": [
     {
-      "title": "Free audit",
-      "text": "I check where you show up on Google Maps, in search and in AI answers, and how your reviews compare with nearby competitors. You get a PDF, plus a short screen recording when it helps."
+      "title": "Free painter audit",
+      "text": "I check where you show up in the map listings for your suburb, which firms hold page one, how your reviews compare and whether you have suburb pages. You get a one-page PDF."
     },
     {
-      "title": "A plan",
-      "text": "You and I agree what matters most for your business and what to fix first. No lock-in contract."
+      "title": "Pick a plan",
+      "text": "You choose the plan that fits the work you want. Month to month, no lock-in."
     },
     {
       "title": "Monthly work",
-      "text": "Business Profile updates and posts, directory listings, a new or improved page and review requests, all done by me."
+      "text": "Business Profile posts with your before and after photos, review requests, listings and new suburb pages, all done by me."
     },
     {
       "title": "Monthly report",
-      "text": "Rankings, enquiries and what I did, in plain English. If it stops being worth it, you can stop."
+      "text": "Calls, quote requests, rankings and what I did, in plain English. If it stops paying for itself, you can stop."
     }
   ],
   "pricing": {
-    "h2": "Simple pricing, no lock-in",
+    "h2": "Three plans, priced in painting jobs",
     "paragraphs": [
-      "Local SEO starts at <strong>$495 a month</strong>. That is a founding rate for my first 5 clients, in return for permission to publish a case study of your results. AI visibility work is included, not sold as an extra.",
-      "Need a new website as well? Websites start at <strong>$1,500</strong>, including hosting. No GST is charged on either."
+      "A whole-house interior repaint on a 3-bedroom home in Melbourne typically costs <strong>$4,000 to $8,000</strong> (<a href=\"https://whatsthedamage.com.au/painter-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au, July 2026</a>). So about one job like that a quarter covers the Growth plan.",
+      "My first <strong>5 painters</strong> get a founding rate of <strong>$495 a month</strong>, in return for permission to publish a case study of their results. No GST is charged and every plan is month to month."
     ],
-    "includes": [
-      "Google Business Profile optimisation and 4 posts a month",
-      "Review request setup, with no incentives",
-      "Australian directory listings cleaned up and added",
-      "One new or improved page a month",
-      "On-page fixes and technical checks",
-      "Monthly AI visibility check",
-      "Monthly report, PDF plus screen recording"
-    ]
+    "tiers": [
+      {
+        "name": "Foundation",
+        "promise": "Get found",
+        "price": 990,
+        "includes": [
+          "Business Profile optimised for painting",
+          "Review requests to real customers",
+          "Directory clean-up",
+          "4 before and after posts a month",
+          "1 suburb page a month"
+        ]
+      },
+      {
+        "name": "Growth",
+        "promise": "Get quote requests",
+        "price": 1490,
+        "badge": "Most popular",
+        "includes": [
+          "Everything in Foundation",
+          "8 to 12 posts a month",
+          "New directory listings",
+          "2 suburb or service pages a month",
+          "Call and quote-form tracking"
+        ]
+      },
+      {
+        "name": "Authority",
+        "promise": "Own your suburbs",
+        "price": 1990,
+        "includes": [
+          "Everything in Growth",
+          "4 suburb or service pages a month",
+          "Tracking against the multi-suburb firms",
+          "Monthly strategy call"
+        ]
+      }
+    ],
+    "includes": []
   },
-  "testimonialsHeading": "What clients say",
-  "testimonialsNote": "These Google reviews are from clients whose websites I built. Local SEO case studies will follow from my founding clients.",
+  "testimonialsHeading": "What website clients say",
+  "testimonialsNote": "These Google reviews are from businesses whose websites I built. None of them are painters yet; painter case studies will come from my founding clients.",
   "testimonials": [
     "Rajiv P.",
     "Prakash S.",
@@ -81,38 +104,46 @@
   "about": {
     "h2": "No account managers. Just me.",
     "paragraphs": [
-      "I'm Saurav, and I run Local SEO Pros from Craigieburn. I have been building websites for Melbourne businesses since 2025, and local SEO is now my main focus.",
+      "I'm Saurav, and I run Local SEO Pros from Craigieburn. I have been building websites for Melbourne businesses since 2025, and I now work with one trade: painters.",
       "When you work with me, the person on the phone is the person doing the work. Nothing is outsourced or handed to someone junior."
     ]
   },
   "areas": {
     "h2": "Where I work",
-    "text": "I'm based in Craigieburn and meet clients anywhere in Melbourne. The work itself is online, so I also help local businesses anywhere in Australia."
+    "text": "I'm based in Craigieburn and meet painters anywhere in Melbourne. The work itself is online, so where you are based in Melbourne makes no difference."
   },
   "faqs": [
     {
-      "q": "What is included in local SEO?",
-      "a": "Google Business Profile optimisation and 4 posts a month, review requests, directory listings, one new or improved page a month, on-page fixes, a monthly AI visibility check and a monthly report. See <a href=\"/services/local-seo/\">local SEO</a> for the details."
+      "q": "How do I get more leads for my painting business?",
+      "a": "Three things do most of the work: a complete Google Business Profile with steady reviews, a page on your website for each suburb and service you want work in, and fast replies to every enquiry. I cover the first two every month. My guide on <a href=\"/blog/how-to-get-painting-leads/\">how to get painting leads</a> goes through all the options."
     },
     {
-      "q": "How much does it cost?",
-      "a": "Local SEO starts at $495 a month at the founding rate for the first 5 clients. Websites start at $1,500 including hosting. No GST is charged."
+      "q": "How much does SEO for painters cost?",
+      "a": "My plans are $990, $1,490 and $1,990 a month, and the first 5 painters pay a founding rate of $495 a month. No GST is charged and there is no lock-in. See <a href=\"/services/painter-marketing/\">marketing for painters</a> for what each plan includes."
     },
     {
-      "q": "Is there a contract?",
-      "a": "No lock-in. Local SEO is month to month."
+      "q": "Is SEO worth it if I already get work from hipages?",
+      "a": "Lead sites charge a monthly plan plus credits for each lead, and the same lead can go to several businesses. SEO builds enquiries that come to you alone. Many painters keep a lead site while SEO builds up, then cut back. More in <a href=\"/blog/hipages-alternatives-for-painters/\">hipages alternatives for painters</a>."
     },
     {
-      "q": "What do I get in the free audit?",
-      "a": "A check of your Google map pack position, Business Profile, reviews compared with nearby competitors, and whether AI tools mention you. It comes as a PDF, plus a short screen recording of me explaining it when that helps."
+      "q": "How long until I get more calls?",
+      "a": "It builds over months, not days. The first month is mostly fixing your profile, listings and website basics. Your monthly report shows what moved, so you are never guessing."
     },
     {
-      "q": "Can you guarantee results?",
-      "a": "Nobody controls Google or AI tools, so I will not promise rankings. I promise honest monthly work and a clear report on what changed."
+      "q": "What is in the free painter audit?",
+      "a": "Where you show in the map listings for your suburb, which firms hold page one, how your reviews compare, whether you have suburb pages and whether AI tools mention you. It is a one-page PDF, with a short screen recording when that helps."
     },
     {
-      "q": "Do you only work in Melbourne?",
-      "a": "I meet clients in person anywhere in Melbourne and work online with local businesses across Australia."
+      "q": "Can you guarantee I will be number one?",
+      "a": "No. Nobody controls Google or AI tools, so I will not promise rankings. I promise honest monthly work and a clear report on what changed."
     }
-  ]
+  ],
+  "proof": {
+    "h2": "I have done this for a painting business before: my own",
+    "paragraphs": [
+      "Between about 2019 and 2021 I ran my own painting lead site, House Painters Brunswick: a basic website, a Facebook page and a Google Business Profile with no reviews. Enquiries kept coming in by form, text and phone, even after I stopped running ads.",
+      "A painter friend took one of those leads, a double-storey whole-house repaint, and paid me $500 for it. On 5 December 2026 the profile still showed first in the Google map listings for a painter search in Brunswick.",
+      "That is the same work I now do for painters under their own name, so the leads are yours and nobody else's."
+    ]
+  }
 }

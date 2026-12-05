@@ -1,45 +1,60 @@
 # Services
 
-Services offered "for now": SEO, website design, AEO and GEO, for local businesses all over Australia. Logos, branding and Shopify builds are NOT offered now. (source: owner)
+Niche (owner, Dec 2026): local SEO and websites for painters in Melbourne. One trade, one city.
 
-Prices approved by owner on 28 Nov 2026 after market research (see competitors.md). No GST charged (owner not registered). No lock-in contracts, month to month. (owner)
+Tier names, inclusions and prices below are PROPOSED by Claude on 5 Dec 2026 and not yet approved by the owner. No GST charged (owner not registered). Month to month. (owner, earlier)
 
-Customer search words below come from DataWise keyword data, Australia (location 2036), pulled 28 Nov 2026.
+> CONFIRM: tier prices $990 / $1,490 / $1,990 a month
+> CONFIRM: founding rate $495 a month for the first 5 painters, in exchange for a case study
+> CONFIRM: month to month, or a setup fee waived on a 6-month term
+
+Customer search words come from DataWise, Australia (location 2036), pulled 5 Dec 2026. Painters rarely add a city to these searches.
 
 ---
 
-## 1. Local SEO (map pack + organic) ★ MONEY-MAKER, main specialty
+## 1. SEO for painters ★ MONEY-MAKER
 
-- What it is: getting a local business into the Google map pack and higher in organic search for the services and suburbs its customers search. (owner: "helping local businesses rank locally in map pack and also in organic search")
-- Price: from $495/month, founding rate. (owner approved)
-- Founding offer: 5 founding spots at the reduced rate, in exchange for permission to publish a case study. Reviews are asked for separately with no incentive. (owner agreed to the approach; owner was unsure on the number, so Claude chose 5)
-- Includes each month (owner: "whatever you think should be", so chosen by Claude; owner can change any time):
-  - Google Business Profile optimisation and 4 posts a month
-  - Review request setup (asking real customers, no incentives)
-  - Australian directory citations: clean-up first, then new listings
-  - 1 new or improved service or area page a month
-  - On-page SEO fixes and technical checks
-  - Monthly AI visibility check (ChatGPT, Claude, Google AI)
-  - Rank tracking and a monthly report: PDF plus a short screen recording when useful
-  - Direct access to Saurav, no account managers
-- Words customers use: "seo melbourne" (1,000/mo), "seo agency melbourne" (1,600/mo), "local seo" (880/mo), "seo near me" (1,000/mo), "local seo melbourne" (390/mo), "seo for small business" (390/mo), "seo for tradies" (260/mo), "google business profile optimisation" (90/mo). (DataWise)
+Getting a painting business into the map pack and page one for the suburbs it wants work in, and recommended by AI answers. Main gap it fixes: a few multi-suburb painting firms rank a page for every suburb, so well-reviewed local painters lose page one (Google results, 5 Dec 2026, see research/serp-notes.md).
 
-## 2. AEO and GEO (getting recommended by AI) ★ MONEY-MAKER, part of the specialty
+### Foundation: "Get found", $990/month (proposed)
+- Google Business Profile optimised for painting services
+- Review requests sent to real customers (no incentives)
+- Directory clean-up
+- 4 before/after posts a month
+- 1 suburb page a month
 
-- What it is: making a business show up and get recommended in AI answers such as ChatGPT, Claude and Google's AI results. (owner: "also get recommended by AI like chatgpt or claude")
-- Price: included in the Local SEO plan, not an add-on. (owner confirmed)
+### Growth: "Get quote requests", $1,490/month (proposed, lead tier, "Most popular")
+- Everything in Foundation, plus
+- 8 to 12 posts a month
+- New directory listings
+- 2 suburb or service pages a month
+- Call and quote-form tracking
 
-## 3. Website design (secondary)
+### Authority: "Own your suburbs", $1,990/month (proposed)
+- Everything in Growth, plus
+- 4 suburb or service pages a month
+- Tracking against the multi-suburb firms
+- Monthly strategy call
 
-- Role: upsell when a client's website is holding their SEO back, or standalone when a client wants a website instead of SEO. Both are fine. (owner)
-- Price: from $1,500. (owner approved)
-- Includes: hosting, the pages the business needs, proper on-site SEO, a proper sitemap and site structure, and some written content for each service page. (owner, 28 Nov 2026)
-- Proof: 8 usable Google reviews, all for websites Saurav built (see testimonials.json).
-- Words customers use: "web design melbourne" (1,900/mo), "web design craigieburn" (10/mo). (DataWise)
+All tiers: AI visibility check (ChatGPT, Claude, Google AI) monthly, monthly report, direct access to Saurav, no account managers. (carried over from the earlier approved plan)
 
-## 4. Free SEO audit (entry offer, not a paid service)
+Pricing logic: a typical Melbourne painting job is about $6,500 (whatsthedamage.com.au), so one job a quarter covers Growth ($4,470 a quarter).
 
-- Main call to action on the site: "Get your free SEO audit". (owner)
-- No strings attached and not tied to any review request. (agreed approach; Google review policy forbids incentives for reviews)
-- Contents: map pack position, Google Business Profile gaps, review comparison with nearby competitors, whether AI assistants mention the business. (suggested by Claude, owner did not object)
-- Delivered as: a PDF, plus a short screen recording of Saurav explaining it when useful. (owner)
+Words painters use: "seo for painters" 30/mo, "seo for painting contractors" 20/mo, "painting leads" 20/mo, "marketing for painters" 10/mo, "painter marketing" 10/mo, "painting business marketing" 10/mo, "how to get painting leads" 10/mo, "google ads for painters" 10/mo. (DataWise)
+
+## 2. Websites for painters (secondary, and the main search opportunity)
+
+- Price: from $1,500. (owner approved, Nov 2026)
+- Includes: hosting, the pages the business needs, on-site SEO, sitemap and structure, written content for each service page. (owner, 28 Nov 2026)
+- Fit: painters with no website or a Facebook page only (4 of the 7 first prospects have no website).
+- Proof: 8 Google reviews for websites Saurav built (testimonials.json). None are painters.
+- Words painters use: "websites for painters" 210/mo, "website for painters" 210/mo (one cluster), "painter website" 260/mo (intent unclear: may be people looking up a painter). (DataWise)
+
+## 3. Free painter audit (entry offer, not a paid service)
+
+- One page: where the painter shows in the map listings for their suburb, which firms hold page one, review count against those firms, whether they have suburb pages, whether AI assistants mention them.
+- Delivered as a PDF, plus a short screen recording when useful. (owner, earlier)
+- No strings attached.
+
+## Not offered now
+General local SEO for other industries is no longer marketed. AI SEO (AEO and GEO) is included in every tier, not sold separately. Logos, branding, Shopify: not offered. (owner)

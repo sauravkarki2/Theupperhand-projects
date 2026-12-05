@@ -12,11 +12,11 @@ export function GET() {
   const lines = [
     `# ${site.name}`,
     "",
-    `> ${site.name} is ${site.owner}'s local SEO business in ${site.locality} ${site.region}, Australia. He helps Melbourne businesses show up in the Google map pack, in search results and in AI answers such as ChatGPT, and builds SEO-ready websites. One person does the work, with no account managers.`,
+    `> ${site.name} is ${site.owner}'s local SEO business in ${site.locality} ${site.region}, Australia. He works with one trade, painters in Melbourne: getting painting businesses into the Google map pack, onto page one for the suburbs they work in and into AI answers such as ChatGPT, and building SEO-ready websites for them. One person does the work, with no account managers.`,
     "",
-    `- Local SEO: from $${site.prices.localSeo} a month (founding rate, 5 spots), AI search visibility included, no lock-in, free audit first.`,
+    `- Marketing for painters: three plans at $${site.prices.foundation}, $${site.prices.growth.toLocaleString("en-AU")} and $${site.prices.authority.toLocaleString("en-AU")} a month, founding rate $${site.prices.founding} a month for the first 5 painters, AI search visibility included, month to month, free painter audit first.`,
     `- Websites: from $${site.prices.website.toLocaleString("en-AU")}, including hosting, the pages the business needs, on-site SEO and a proper sitemap.`,
-    `- Areas: anywhere in Melbourne in person, online Australia-wide.`,
+    `- Areas: painters anywhere in Melbourne.`,
     `- Contact: ${site.phone}, ${site.email}, ${site.hoursText}.`,
     "",
   ];

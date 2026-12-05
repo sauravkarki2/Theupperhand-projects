@@ -24,6 +24,8 @@
 3. "Cheap".
 4. Names of competitors.
 5. The street address.
+6. House Painters Brunswick as a "client" or "client result". It is Saurav's own site.
+7. Names of painting firms or prospects.
 
 ## Visual feel (approved)
 

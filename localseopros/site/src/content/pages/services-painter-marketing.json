@@ -1,0 +1,238 @@
+{
+  "url": "/services/painter-marketing/",
+  "type": "service",
+  "page_name": "Marketing for painters",
+  "order": 1,
+  "title": "Marketing for Painters: Plans That Win Jobs | Local SEO Pros",
+  "description": "Marketing for painters in Melbourne: Business Profile, reviews, suburb pages and AI visibility in three plans from $990 a month. Get your free painter audit.",
+  "target_keyword": "marketing for painters",
+  "h1": "Marketing for painters that brings the calls to you",
+  "lead": "Three monthly plans that get your painting business into the map listings and onto page one for the suburbs you want work in. From <strong>$990 a month</strong>, month to month.",
+  "trust": "No account managers. You talk to me, the person doing the work.",
+  "summary": "Three monthly plans for Melbourne painters: Business Profile, reviews, suburb pages and AI visibility. From $990 a month.",
+  "image": {
+    "src": "/illustrations/hero-local-seo-800.webp",
+    "alt": "Illustration of Google map pack results with one business highlighted at the top"
+  },
+  "service": {
+    "name": "Marketing for painters",
+    "price": 990,
+    "monthly": true,
+    "priceNote": "Three plans: $990, $1,490 and $1,990 a month. Founding rate $495 a month for the first 5 painters. Month to month, AI visibility included."
+  },
+  "sections": [
+    {
+      "h2": "Why good painters lose page one",
+      "paragraphs": [
+        "Search for a painter in most Melbourne suburbs and look below the map. When I checked Brunswick, Essendon, Craigieburn and Glen Waverley on 5 December 2026, the same handful of painting firms held most of the top five spots. They do it with one simple move: a page on their website for every suburb they work in.",
+        "Meanwhile, local painters with real reviews show up in the map listings but go missing underneath. They paint in those suburbs every week; their websites just never say so. That gap is what my plans close.",
+        "It is also why a painter with 30 good reviews can still lose a job to a firm based across town. The homeowner searched for a painter in their suburb, and the firm across town was the one with a page about it."
+      ],
+      "visual": {
+        "type": "hub",
+        "title": "What the monthly work covers",
+        "center": [
+          "Your painting",
+          "business"
+        ],
+        "nodes": [
+          "Business|Profile",
+          "Review|requests",
+          "Directory|listings",
+          "Suburb|pages",
+          "AI visibility|check",
+          "Monthly|report"
+        ]
+      }
+    },
+    {
+      "h2": "Three plans, one system",
+      "paragraphs": [
+        "Every plan is the same system at a different pace. Pick the one that matches how much work you want and how many suburbs you want to own."
+      ],
+      "subsections": [
+        {
+          "h3": "Foundation: get found, $990 a month",
+          "paragraphs": [
+            "Your Google Business Profile set up properly for painting, review requests sent to real customers, your directory listings cleaned up so your details match everywhere, 4 before and after posts a month, and 1 new suburb page a month."
+          ]
+        },
+        {
+          "h3": "Growth: get quote requests, $1,490 a month",
+          "paragraphs": [
+            "Everything in Foundation, plus 8 to 12 posts a month, new directory listings, 2 suburb or service pages a month, and tracking of calls and quote forms so you can see which enquiries came from Google. This is the plan most painters should start with."
+          ]
+        },
+        {
+          "h3": "Authority: own your suburbs, $1,990 a month",
+          "paragraphs": [
+            "Everything in Growth, plus 4 suburb or service pages a month, tracking against the firms that hold page one in your area, and a monthly strategy call."
+          ]
+        }
+      ],
+      "after": [
+        "Every plan includes a monthly AI visibility check across ChatGPT, Claude and Google's AI answers, and a plain monthly report. The first 5 painters pay a founding rate of <strong>$495 a month</strong> on any plan, in return for permission to publish a case study. No GST is charged."
+      ]
+    },
+    {
+      "h2": "The work behind the calls",
+      "paragraphs": [
+        "Three parts of the work do most of the lifting for a painting business."
+      ],
+      "subsections": [
+        {
+          "h3": "Your Google Business Profile",
+          "paragraphs": [
+            "The profile is what appears in the map listings. I set the right categories and services (interior, exterior, residential, commercial, whatever you actually do), hide your home address and set a service area, and post your before and after photos every week. Real job photos are the best content a painter has. More in <a href=\"/blog/how-to-optimise-google-business-profile/\">how to optimise your Google Business Profile</a>."
+          ]
+        },
+        {
+          "h3": "Reviews",
+          "paragraphs": [
+            "I set up a simple text you send when a job is finished, with a link straight to your review box. Never with discounts or gifts, because Google's rules ban them. Your report shows how your review count compares with the painters around you. See <a href=\"/blog/how-to-get-more-google-reviews/\">how to get more Google reviews</a>."
+          ]
+        },
+        {
+          "h3": "Suburb and service pages",
+          "paragraphs": [
+            "One useful page for each suburb you want work in, written with real detail: the homes you paint there, the jobs you do most, your photos from that area. Never a copy-and-paste page with the suburb name swapped, which Google ignores and customers can spot."
+          ]
+        },
+        {
+          "h3": "Photos and posts",
+          "paragraphs": [
+            "Painting is a visual trade, and your Business Profile is one of the few places a homeowner sees your work before they call. Each month I turn the photos you send me into posts, for example a weatherboard repaint, a feature wall or a rental refresh before a new tenant moves in. Each post names the job and the suburb in plain words, which helps homeowners and Google connect you with the places you work. You do not need a good camera; clear phone photos taken before and after the job are enough. If you are short on photos, I will tell you which jobs are worth snapping next."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "SEO, Google Ads or a lead site",
+      "paragraphs": [
+        "All three can bring in painting work. They suit different budgets, so here they are side by side. In Melbourne, a click on a \"painters near me\" ad costs about $13.30 on average (Google Ads keyword data via DataForSEO, December 2026)."
+      ],
+      "table": {
+        "head": [
+          "Option",
+          "What you pay for",
+          "Who else gets the job",
+          "What happens when you stop"
+        ],
+        "rows": [
+          [
+            "Google Ads",
+            "Every click, about $13.30 for \"painters near me\" in Melbourne",
+            "Nobody, but you pay per click, not per job",
+            "The calls stop when the budget stops"
+          ],
+          [
+            "Lead sites like hipages",
+            "A monthly plan plus credits for each lead",
+            "Up to three businesses get the same lead",
+            "You keep nothing you built"
+          ],
+          [
+            "SEO with me",
+            "A monthly plan, from $990",
+            "Nobody: the enquiry comes to you",
+            "Pages and reviews keep working for a while"
+          ]
+        ]
+      },
+      "after": [
+        "Plenty of painters keep ads or a lead site running while SEO builds up, then cut back. More detail in <a href=\"/blog/hipages-alternatives-for-painters/\">hipages alternatives for painters</a>, including what hipages costs in 2026."
+      ]
+    },
+    {
+      "h2": "What to expect, and what I will not promise",
+      "paragraphs": [
+        "Nobody controls Google, so nobody can honestly promise you top spot. What I can promise is clear work every month, a plain report on what changed, and straight answers when something is not moving.",
+        "SEO builds over months. The first month is mostly fixing: your profile, your listings and your website basics. After that the monthly work adds pages, photos and reviews that Google can see.",
+        "Success is measured in things you can check: where you appear in the map listings for the suburbs you and I picked, how many people call or send a quote request from Google, and whether your reviews keep growing. If a number goes the wrong way, the report says so and explains what I am changing.",
+        "Your part is small but it matters: send me photos of finished jobs, tell me when your services or phone number change, and ask every happy customer for a review."
+      ]
+    },
+    {
+      "h2": "Where I work",
+      "paragraphs": [
+        "I'm based in Craigieburn and meet painters face to face anywhere in Melbourne, 9am to 7pm, 7 days. The work itself is online, so where in Melbourne you are based makes no difference."
+      ]
+    }
+  ],
+  "stepsHeading": "How it works",
+  "steps": [
+    {
+      "title": "Free painter audit",
+      "text": "Your map listing position for your suburb, the firms on page one, your reviews against theirs and whether you have suburb pages. A one-page PDF."
+    },
+    {
+      "title": "Pick a plan",
+      "text": "Foundation, Growth or Authority, and the suburbs that matter most to you. No lock-in contract."
+    },
+    {
+      "title": "Monthly work",
+      "text": "Posts with your job photos, review requests, listings and new suburb pages. All done by me."
+    },
+    {
+      "title": "Monthly report",
+      "text": "Calls, quote requests, rankings and what I did, in plain English."
+    }
+  ],
+  "related": [
+    "/services/websites-for-painters/"
+  ],
+  "relatedBlog": "/blog/how-to-get-painting-leads/",
+  "faqs": [
+    {
+      "q": "Which plan should I start with?",
+      "a": "Growth suits most painters: enough pages and posts to move in a few suburbs at once, plus call tracking so you can see what Google brings in. Foundation suits a sole trader who mainly needs a tidy profile and steady reviews."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "$990, $1,490 or $1,990 a month. The first 5 painters pay a founding rate of $495 a month in return for a case study. No GST is charged."
+    },
+    {
+      "q": "Do I have to sign a contract?",
+      "a": "No. Every plan is month to month. If it stops paying for itself, you can stop."
+    },
+    {
+      "q": "Should I use Google Ads instead?",
+      "a": "Ads work from day one but stop when you stop paying, at about $13.30 a click for \"painters near me\" in Melbourne. SEO is slower but keeps working. Many painters run both while SEO builds."
+    },
+    {
+      "q": "Do I need a new website?",
+      "a": "Not always. Many sites only need fixes and suburb pages, which are part of the plans. If you have no site or only a Facebook page, <a href=\"/services/websites-for-painters/\">a website</a> comes first, from $1,500."
+    },
+    {
+      "q": "Can you promise I will be top of Google Maps?",
+      "a": "No, and be careful of anyone who does. Nobody controls Google. I promise honest work every month and a clear report on the results."
+    }
+  ],
+  "sideCard": {
+    "title": "Plans at a glance",
+    "facts": [
+      {
+        "figure": "$990 a month",
+        "label": "Foundation: get found"
+      },
+      {
+        "figure": "$1,490 a month",
+        "label": "Growth: get quote requests"
+      },
+      {
+        "figure": "$1,990 a month",
+        "label": "Authority: own your suburbs"
+      },
+      {
+        "figure": "$495 a month",
+        "label": "Founding rate, first 5 painters"
+      },
+      {
+        "figure": "No lock-in",
+        "label": "Pay month to month"
+      }
+    ],
+    "ctaTitle": "Not sure where you stand?",
+    "ctaText": "The free painter audit shows your map listing position, the firms on page one and how your reviews compare."
+  }
+}

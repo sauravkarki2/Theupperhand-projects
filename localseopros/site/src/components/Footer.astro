@@ -2,9 +2,8 @@
 import { site } from "../data/site.js";
 import Logo from "./Logo.astro";
 const links = [
-  { href: "/services/local-seo/", label: "Local SEO" },
-  { href: "/services/ai-seo/", label: "AI SEO" },
-  { href: "/services/website-design/", label: "Website design" },
+  { href: "/services/painter-marketing/", label: "Marketing for painters" },
+  { href: "/services/websites-for-painters/", label: "Websites for painters" },
   { href: "/about/", label: "About" },
   { href: "/blog/", label: "Blog" },
   { href: "/contact/", label: "Contact" },
@@ -17,7 +16,7 @@ const year = new Date().getFullYear();
     <div>
       <div class="[&_a]:text-paper [&_span.rounded-full]:bg-paper [&_span.rounded-full]:text-ink"><Logo /></div>
       <p class="mt-4 max-w-[34ch] text-small text-mist">
-        Local SEO and websites for Melbourne businesses, from {site.locality} {site.region}. Servicing businesses Australia-wide.
+        Local SEO and websites for Melbourne painters, from {site.locality} {site.region}.
       </p>
       <div class="mt-5 flex gap-3">
         <a href={site.linkedin} class="grid size-11 place-items-center rounded-full bg-ink-2 text-paper hover:bg-teal-deep" aria-label="Saurav Karki on LinkedIn" rel="noopener">

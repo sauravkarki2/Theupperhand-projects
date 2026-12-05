@@ -13,8 +13,8 @@
     "src": "/illustrations/blog-geo-800.webp",
     "alt": "Illustration of an AI answer drawing on several sources, with one local business highlighted"
   },
-  "serviceUrl": "/services/ai-seo/",
-  "answer": "<p><strong>Generative engine optimisation (GEO)</strong> is the work of making your business easy for AI tools such as ChatGPT, Claude and Google's AI answers to find, understand and recommend. For a local business it mostly comes down to four things: consistent business details everywhere, a strong Google Business Profile, real reviews, and web pages that answer customer questions clearly. It is part of my <a href=\"/services/ai-seo/\">AI SEO</a> work.</p>",
+  "serviceUrl": "/services/painter-marketing/",
+  "answer": "<p><strong>Generative engine optimisation (GEO)</strong> is the work of making your business easy for AI tools such as ChatGPT, Claude and Google's AI answers to find, understand and recommend. For a local business it mostly comes down to four things: consistent business details everywhere, a strong Google Business Profile, real reviews, and web pages that answer customer questions clearly. It is included in every one of my <a href=\"/services/painter-marketing/\">marketing plans for painters</a>.</p>",
   "sections": [
     {
       "h2": "GEO, AEO and SEO: what is the difference?",
@@ -117,7 +117,7 @@
     }
   ],
   "ctaText": "Curious what AI tools say about your business right now?",
-  "ctaLink": "See how my AI SEO work helps",
+  "ctaLink": "See my plans for painters (AI included)",
   "faqs": [
     {
       "q": "Is GEO replacing SEO?",

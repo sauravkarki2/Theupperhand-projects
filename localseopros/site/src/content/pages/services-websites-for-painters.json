@@ -1,15 +1,15 @@
 {
-  "url": "/services/website-design/",
+  "url": "/services/websites-for-painters/",
   "type": "service",
-  "page_name": "Website design",
-  "order": 3,
-  "title": "Web Design Melbourne: SEO-Ready From $1,500 | Local SEO Pros",
-  "description": "Web design in Melbourne for small businesses: SEO-ready websites from $1,500, including hosting, on-site SEO and a page for every service. Get your free audit.",
-  "target_keyword": "web design melbourne",
-  "h1": "Web design in Melbourne, SEO-ready from day one",
-  "lead": "I build fast websites for Melbourne businesses with every service on its own page, written to be found. From <strong>$1,500</strong>, hosting included.",
+  "page_name": "Websites for painters",
+  "order": 2,
+  "title": "Painting Company Website Design From $1,500 | Local SEO Pros",
+  "description": "Painting company website design for Melbourne painters: your services, suburbs and job photos on a fast, SEO-ready site from $1,500. Get your free audit.",
+  "target_keyword": "painting company website",
+  "h1": "Painting company website design, built to be found",
+  "lead": "A fast website for your painting business, with a page for every service and the suburbs you work in. From <strong>$1,500</strong>, hosting included.",
   "trust": "Building websites for Melbourne businesses since 2025.",
-  "summary": "Fast, SEO-ready websites with a page for every service. From $1,500, hosting included.",
+  "summary": "Fast, SEO-ready websites for Melbourne painters. From $1,500, hosting included.",
   "image": {
     "src": "/illustrations/hero-website-design-800.webp",
     "alt": "Illustration of the same clean website layout on a desktop browser and a phone"
@@ -21,7 +21,7 @@
     "Building websites for Melbourne businesses since 2025"
   ],
   "service": {
-    "name": "Website design",
+    "name": "Websites for painters",
     "price": 1500,
     "monthly": false,
     "priceNote": "From $1,500, including hosting, on-site SEO and a page for each service."
@@ -30,16 +30,17 @@
     {
       "h2": "What you get from $1,500",
       "paragraphs": [
-        "A website should do one job well: turn the people who find you into calls and enquiries. Everything I include is aimed at that, and at making sure people can find the site in the first place.",
+        "A painter's website has one job: turn the people who find you into quote requests. Many Melbourne painters run on a Facebook page or a one-page site, and Google has little to rank. Everything I include is aimed at fixing that.",
         "Why does \"SEO-ready\" matter? A website that looks good but is invisible to Google only helps people who already know your name. Setting up the structure, the page titles and the content properly at the start costs far less than fixing it later, and it gives any future SEO work a solid base."
       ],
       "list": [
         "<strong>Hosting</strong>, so there is no separate hosting company to deal with.",
-        "<strong>The pages your business needs</strong>: home, a page for each service, about and contact, plus area pages where they make sense.",
+        "<strong>The pages a painter needs</strong>: home, a page for each service (interior, exterior, commercial, whatever you do), about, contact, and pages for the suburbs you want work in.",
         "<strong>On-site SEO</strong>: page titles, descriptions, headings and structured data set up properly from the start.",
         "<strong>A proper sitemap and site structure</strong>, so Google can find every page and understand how they fit together.",
         "<strong>Written content for each service page</strong>, so your pages say something useful rather than sitting empty.",
-        "<strong>A contact form that reaches you</strong>, plus click-to-call on phones."
+        "<strong>A contact form that reaches you</strong>, plus click-to-call on phones.",
+        "<strong>A gallery of your jobs</strong>, set up so you can keep adding before and after photos."
       ]
     },
     {
@@ -130,10 +131,10 @@
       }
     },
     {
-      "h2": "Built for the way Melbourne customers search",
+      "h2": "Built for the way Melbourne homeowners search",
       "paragraphs": [
-        "Plenty of people looking for a local business are on their phone, often in a hurry. So I build for phones first: the phone number is one tap away, the important information sits at the top, and pages load quickly even on a weak connection.",
-        "Being found also depends on how the site is organised. One page that lists every service in a single paragraph gives Google little to rank. A clear page for each service, with plain detail about what you do and where, gives it far more. If you serve particular parts of Melbourne, they get a mention where it is genuinely useful, never as a copy-and-paste list of suburbs.",
+        "Most homeowners looking for a painter are on their phone. So I build for phones first: the phone number is one tap away, your best job photos sit near the top, and pages load quickly even on a weak connection.",
+        "Being found depends on how the site is organised. A page that lists every service in one paragraph gives Google little to rank. A clear page for each service, plus a useful page for each suburb you paint in, gives it far more. When I checked several Melbourne suburbs on 5 December 2026, the painters holding page one were the ones with suburb pages.",
         "Trust signals matter as much as rankings. Real reviews, your phone number and your hours should be easy to find, and every page should make the next step obvious, whether that is calling or filling in a short form. A visitor who has to hunt for your number is a visitor who goes back to Google.",
         "Your website and your Google Business Profile should also tell the same story: the same business name, phone number, suburb and services. When they match, Google and AI tools can connect the two with confidence, and customers who check both see a business that has its details in order."
       ]
@@ -154,10 +155,10 @@
       ],
       "list": [
         "Keep your services, hours and prices up to date, so customers and Google see the right details.",
-        "Add photos of real jobs when you can. They build trust and give your pages something fresh.",
+        "Add before and after photos of real jobs when you can. They build trust and give your pages something fresh.",
         "Ask happy customers for Google reviews and link to them from your site.",
         "Make sure your Google Business Profile links to your new website, and that both show the same phone number and hours.",
-        "If you want to climb further in search and the map pack, my <a href=\"/services/local-seo/\">local SEO plan</a> picks up where the build leaves off."
+        "If you want to climb further in the map listings and search, my <a href=\"/services/painter-marketing/\">marketing plans for painters</a> pick up where the build leaves off."
       ],
       "after": [
         "Hosting is part of the price, so the site stays online without you having to manage another account."
@@ -191,8 +192,7 @@
     "Kajal S."
   ],
   "related": [
-    "/services/local-seo/",
-    "/services/ai-seo/"
+    "/services/painter-marketing/"
   ],
   "relatedBlog": "/blog/how-much-does-a-website-cost/",
   "faqs": [
@@ -206,7 +206,7 @@
     },
     {
       "q": "Will my new website show up on Google?",
-      "a": "It is built so Google can find and understand every page, with on-site SEO set up from the start. Ranking well also depends on reviews, your Business Profile and competition, which is what my local SEO plan works on."
+      "a": "It is built so Google can find and understand every page, with on-site SEO set up from the start. Ranking well also depends on reviews, your Business Profile and competition, which is what my marketing plans for painters works on."
     },
     {
       "q": "Can I update the website myself?",

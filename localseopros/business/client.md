@@ -21,11 +21,14 @@ Interview date: 28 Nov 2026. Sources: "owner" = Saurav's answers in the intervie
 
 ## What they sell (one sentence)
 
-Local SEO for Australian local businesses: getting found in the Google map pack, in organic search, and recommended by AI assistants like ChatGPT and Claude, done personally by one specialist, with website design when a site is holding a business back. (source: owner)
+Local SEO and websites for Melbourne painters: getting painting businesses found in the Google map pack, in organic search and in AI answers for the suburbs they work in, done personally by one specialist. (source: owner chose "local SEO for painters in Melbourne" as the niche, Dec 2026; full switch approved 5 Dec 2026)
+
+Previous positioning (until Dec 2026): local SEO for Australian local businesses in general. Kept here as history only.
 
 ## Primary call to action
 
-1. "Get your free SEO audit" (form). (owner)
+1. "Get your free painter audit" (form). (owner approved the painter switch 5 Dec 2026)
+   > CONFIRM: button wording "Get your free painter audit" vs keeping "Get your free SEO audit"
 2. "Or call me directly: 0473 119 978". (owner)
 3. Optional only: "Book a call" via https://calendly.com/saurav-localseopros/30min (owner; never the main button)
 
@@ -44,7 +47,8 @@ Local SEO for Australian local businesses: getting found in the Google map pack,
 3. Real Google reviews from Melbourne businesses whose websites he built. (GBP)
 4. No lock-in contracts: month to month. (owner: "yes if needed")
 5. Building websites for Melbourne businesses since 2025. (owner)
-6. Free audit up front, so a business sees the work before paying. (owner approved offer)
+6. Free audit up front, so a painter sees the work before paying. (owner approved offer)
+7. Proof in the trade: Saurav's own painting lead-gen site, House Painters Brunswick, showed #1 in Brunswick's Google map listings on 5 Dec 2026 and earned a $500 referral from one lead. (owner; DataForSEO map results 5 Dec 2026) See proof.md.
 
 - Insurance: none held. The site says nothing about insurance or licences. (owner)
 - Reviews: quote individual reviews only. Do not show an overall "5.0 from 9 reviews" figure, because one of the 9 is from a family member. (owner left the choice to Claude)

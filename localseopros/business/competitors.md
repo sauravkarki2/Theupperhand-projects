@@ -1,5 +1,21 @@
 # Competitors
 
+## Painter niche (added 5 Dec 2026)
+
+### What painters use instead of SEO
+- Lead marketplaces: hipages ("hipages" 27,100/mo, "hipages alternative" 70/mo), Service Seeking (6,600/mo), Oneflare (3,600/mo, but retired on 30 June 2026 and now redirects to Airtasker, per Airtasker support). (DataWise, Australia) Painters pay per lead there; the pitch is owning their own leads.
+- Google Ads: "painters near me" costs about $13.30 a click in Melbourne (DataForSEO). Painters bidding pay this every click.
+
+### Who outranks local painters on page one (what a client competes against)
+- Multi-suburb painting firms with a page per suburb: Women at Work, M.J. Harris, Quinns, McIntosh, Warren's, ROA, Stavros. (Google results, 5 Dec 2026, Brunswick, Essendon, Craigieburn, Glen Waverley) Use as context in audits, never name them on the website.
+
+### Agencies selling SEO to painters
+- Not yet checked for Australia. > CONFIRM: owner's phone screenshots of "seo for painters", "websites for painters", "hipages alternative" results.
+
+---
+
+## General local SEO (28 Nov 2026, earlier positioning)
+
 Owner did not know who he loses jobs to and asked for research. Everything below comes from Google searches run in the owner's own browser (location Melbourne / Craigieburn) on 28 Nov 2026, plus Google ads seen on those pages. Ratings and counts are as shown by Google that day.
 
 ## 1. Map pack, "seo craigieburn" (closest rivals)

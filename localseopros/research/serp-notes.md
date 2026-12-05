@@ -31,3 +31,15 @@ Live Google results read on 28 Nov 2026 from the owner's browser (Google localis
 - "seo sydney / brisbane / perth" (2,400 each), "seo adelaide" (1,000): owner's plan is other capitals only after results exist. Not in this site map.
 - "seo ballarat" (50), "seo bendigo" (40): too small for pages now.
 - "seo audit" and tool variants: tool intent.
+
+---
+
+## Painter switch, 5 Dec 2026
+
+Source: DataWise People Also Ask (Australia, depth 2) for the four main painter clusters. Live result pages not yet checked for Australia: waiting for the owner's phone screenshots ("websites for painters", "painter website", "seo for painters", "hipages alternative", "how to get painting leads", "painting business marketing").
+
+- **websites for painters**: every PAA question is about artists (selling art online, art rules). This search is art painters, not house painters. Not targeted.
+- **seo for painters**: PAA is generic SEO questions (cost, can I do it myself, is SEO dead with AI) plus painting-business questions (how to advertise a painting business, how do I get more leads for my painting business, how much do painting leads cost). Used for home FAQs.
+- **hipages alternative**: PAA is tradie-side cost questions (is hipages worth it for tradies, how much per month, does it take a cut, what other sites are like hipages, hipages vs Service Seeking vs Airtasker). Supports a blog post.
+- **how to get painting leads**: PAA mixes lead questions (free leads, cost of leads, 5-minute response rule) with homeowner painting questions. Supports a blog post that stays on the business side.
+- Facts checked for the hipages post: plans $139 / $249 / $449 / $649 a month plus GST after a July 2026 rise, credits per lead, each lead to up to 3 businesses, 6-month first term then 12-month renewals (whatsthedamage.com.au/tradies/hipages-cost/, checked Oct 2026, a lead seller that competes with hipages; NRMA member page for the term structure). Oneflare retired 30 June 2026 (Airtasker support article).

@@ -1,5 +1,10 @@
 # Areas
 
+## Painter niche (5 Dec 2026)
+
+- Target clients: painting businesses across Melbourne metro. First prospects are in Craigieburn, Point Cook and Frankston. (prospect list, 5 Dec 2026)
+- No suburb pages on localseopros.com.au: painters do not search "seo for painters <suburb>" (DataWise shows 0). Suburb pages are what Saurav builds FOR clients.
+
 ## Base
 
 - Home base: Craigieburn VIC 3064, Melbourne. Street address is never shown. (owner)

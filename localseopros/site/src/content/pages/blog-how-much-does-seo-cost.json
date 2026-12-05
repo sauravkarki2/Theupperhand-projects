@@ -13,8 +13,8 @@
     "src": "/illustrations/blog-seo-cost-800.webp",
     "alt": "Illustration of a price tag beside columns rising over time"
   },
-  "serviceUrl": "/services/local-seo/",
-  "answer": "<p>Most Australian small businesses pay about <strong>$1,500 to $3,000 a month</strong> for SEO in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Campaigns aimed at a single suburb can cost less: the same guide puts them at about $499 to $2,500 a month in Melbourne (<a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">November 2026</a>). My <a href=\"/services/local-seo/\">local SEO</a> starts at $495 a month at the founding rate, with AI visibility included and no lock-in.</p>",
+  "serviceUrl": "/services/painter-marketing/",
+  "answer": "<p>Most Australian small businesses pay about <strong>$1,500 to $3,000 a month</strong> for SEO in 2026, according to an independent cost guide (<a href=\"https://whatsthedamage.com.au/seo-cost/\" rel=\"noopener\">whatsthedamage.com.au</a>). Campaigns aimed at a single suburb can cost less: the same guide puts them at about $499 to $2,500 a month in Melbourne (<a href=\"https://whatsthedamage.com.au/seo-cost-melbourne/\" rel=\"noopener\">November 2026</a>). For painters, my <a href=\"/services/painter-marketing/\">marketing plans</a> are $990, $1,490 or $1,990 a month, with a $495 founding rate for the first 5 painters, AI visibility included and no lock-in.</p>",
   "sections": [
     {
       "h2": "Typical SEO prices in 2026",
@@ -69,8 +69,8 @@
           },
           {
             "label": "Local SEO Pros",
-            "min": 495,
-            "display": "From $495 a month (founding rate)",
+            "min": 990,
+            "display": "Painter plans from $990 a month ($495 founding rate)",
             "highlight": true
           }
         ],
@@ -125,14 +125,14 @@
       ]
     },
     {
-      "h2": "What $495 a month gets you with me",
+      "h2": "What my painter plans cost",
       "paragraphs": [
-        "My founding rate is for my first 5 clients, in return for permission to publish a case study. Each month it covers Google Business Profile optimisation and 4 posts, review requests, directory listings, one new or improved page, on-page fixes, an AI visibility check and a report you can actually read. It is month to month, and the free audit comes first so you can see what needs doing before you spend anything."
+        "I work with one trade, Melbourne painters, in three plans: Foundation at $990, Growth at $1,490 and Authority at $1,990 a month. The first 5 painters pay a founding rate of $495 a month in return for permission to publish a case study. Every plan covers your Google Business Profile and posts, review requests, directory listings, new suburb pages, an AI visibility check and a report you can actually read. It is month to month, and the free painter audit comes first so you can see what needs doing before you spend anything."
       ]
     }
   ],
-  "ctaText": "Want to know what SEO would involve for your business?",
-  "ctaLink": "See what my local SEO includes",
+  "ctaText": "Want to know what SEO would involve for your painting business?",
+  "ctaLink": "See my plans for painters",
   "faqs": [
     {
       "q": "Is low-cost SEO worth it?",

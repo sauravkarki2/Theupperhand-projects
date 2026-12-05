@@ -19,5 +19,6 @@ export const site = {
   areaServed: ["Melbourne", "Australia"],
   // Suburbs named in the approved site map note; the owner meets clients anywhere in Melbourne (business/areas.md).
   suburbs: ["Craigieburn", "Epping", "Preston", "Coburg"],
-  prices: { localSeo: 495, website: 1500 },
+  // Painter plans PROPOSED 5 Dec 2026, awaiting owner approval (business/services.md).
+  prices: { foundation: 990, growth: 1490, authority: 1990, founding: 495, website: 1500 },
 };

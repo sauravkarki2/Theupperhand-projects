@@ -3,12 +3,11 @@
   "type": "about",
   "page_name": "About Saurav",
   "breadcrumb": "About",
-  "title": "SEO Consultant Melbourne: Meet Saurav | Local SEO Pros",
-  "description": "Meet Saurav Karki, an SEO consultant in Melbourne who works directly on every client account, with no account managers. Get your free SEO audit.",
-  "target_keyword": "seo consultant melbourne",
-  "h1": "Saurav Karki, your SEO consultant in Melbourne",
-  "lead": "I run Local SEO Pros from Craigieburn. I help local businesses show up on Google Maps, in search and in AI answers, and I do every bit of the work myself.",
-  "summary": "Who runs Local SEO Pros and how I work.",
+  "title": "About Saurav: SEO for Melbourne Painters | Local SEO Pros",
+  "description": "Meet Saurav Karki, who helps Melbourne painters get found on Google and works directly on every account, with no account managers. Get your free painter audit.",
+  "h1": "Saurav Karki, SEO for Melbourne painters",
+  "lead": "I run Local SEO Pros from Craigieburn. I help painting businesses show up in the map listings, on page one and in AI answers, and I do every bit of the work myself.",
+  "summary": "Who runs Local SEO Pros, why painters, and how I work.",
   "sections": [
     {
       "h2": "Why I work on my own",
@@ -18,26 +17,33 @@
       ]
     },
     {
+      "h2": "Why painters",
+      "paragraphs": [
+        "My first real lesson in local search came from painting. Between about 2019 and 2021 I ran a lead site called House Painters Brunswick: a basic website, a Facebook page and a Google Business Profile with no reviews. Enquiries kept coming in by form, text and phone, even after I stopped running ads, and a painter friend paid me $500 for one double-storey job.",
+        "Painting jobs are big, good painters are busy, and most of them have no time for marketing. That is why I now work with one trade."
+      ]
+    },
+    {
       "h2": "What I have done so far",
       "paragraphs": [
         "I have been building websites for Melbourne businesses since 2025, for a pet groomer, two tutoring services, a Nepalese caterer, an online coffee store, an online boutique and others. Their Google reviews keep coming back to the same things: modern sites, easy booking, and being easier to find on Google.",
-        "Building websites that are set up properly for search led me to focus on local SEO itself: the map pack, local search results, and now the AI answers that more customers read first."
+        "Building websites that are set up properly for search led me to focus on local SEO itself, and then on one trade where I had already seen it work: painters."
       ]
     },
     {
       "h2": "How I work",
       "list": [
-        "<strong>Free audit first</strong>, so you can see where you stand before spending anything.",
+        "<strong>Free painter audit first</strong>, so you can see where you stand before spending anything.",
         "<strong>Month to month</strong>, with no lock-in contract.",
         "<strong>Honest promises.</strong> Nobody controls Google or AI tools, so I promise the work and the reporting, not rankings.",
         "<strong>Plain reports</strong>, as a PDF plus a short screen recording when that is easier to follow.",
-        "<strong>Proof on my own business.</strong> I am doing the same work on my own website and Google Business Profile, so you can judge the results yourself."
+        "<strong>Proof on my own business.</strong> I do the same work on my own website and Google Business Profile, so you can judge the results yourself."
       ]
     },
     {
       "h2": "Where I work",
       "paragraphs": [
-        "I'm based in Craigieburn and meet clients anywhere in Melbourne, 9am to 7pm, 7 days. Most of the work is online, so I also help local businesses anywhere in Australia."
+        "I'm based in Craigieburn and meet painters anywhere in Melbourne, 9am to 7pm, 7 days."
       ]
     }
   ],

@@ -62,7 +62,7 @@ export function buildGraph(page) {
       "@type": "Person",
       "@id": PERSON,
       name: site.owner,
-      jobTitle: "SEO consultant",
+      jobTitle: "SEO consultant for painters",
       worksFor: { "@id": ORG },
       sameAs: [site.linkedin],
     },

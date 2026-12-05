@@ -1,15 +1,15 @@
 ---
 // Free audit request form. Posts to the Cloudflare Pages Function at /api/contact, which redirects to /thanks/.
 import { site } from "../data/site.js";
-const { page, heading = "Get your free SEO audit" } = Astro.props;
+const { page, heading = "Get your free painter audit" } = Astro.props;
 ---
 <section id="estimate" class="scroll-mt-6 bg-ink text-paper" aria-labelledby="estimate-h">
   <div class="mx-auto grid max-w-page gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1.15fr] md:py-20">
     <div>
       <h2 id="estimate-h" class="!mt-0 text-paper">{heading}</h2>
       <p class="prose-measure mt-4 text-mist">
-        Tell me about your business and I will check where you show up on Google Maps, in search and in AI answers.
-        You get a PDF, plus a short screen recording of me explaining it when that helps. No cost, no obligation.
+        Tell me about your painting business and I will check where you show up in the map listings for your suburb,
+        which firms hold page one, and how your reviews compare. You get a one-page PDF. No cost, no obligation.
       </p>
       <ul class="mt-6 space-y-2 text-mist">
         <li><span class="font-semibold text-paper">Call:</span> <a href={site.phoneHref} class="text-coral-soft">{site.phone}</a></li>
