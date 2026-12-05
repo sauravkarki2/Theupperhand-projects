@@ -38,17 +38,17 @@ Getting a painting business into the map pack and page one for the suburbs it wa
 
 All tiers: AI visibility check (ChatGPT, Claude, Google AI) monthly, monthly report, direct access to Saurav, no account managers. (carried over from the earlier approved plan)
 
-Pricing logic: a typical Melbourne painting job is about $6,500 (whatsthedamage.com.au), so one job a quarter covers Growth ($4,470 a quarter).
+Pricing logic: a whole-house interior repaint on a 3-bedroom Melbourne home typically costs $4,000 to $8,000, and most Melbourne painting jobs are $315 to $12,600 (whatsthedamage.com.au/painter-cost-melbourne/, July 2026). So about one such job a quarter covers Growth ($4,470 a quarter). The earlier "~$6,500" figure was not stated by the source and is no longer used.
 
 Words painters use: "seo for painters" 30/mo, "seo for painting contractors" 20/mo, "painting leads" 20/mo, "marketing for painters" 10/mo, "painter marketing" 10/mo, "painting business marketing" 10/mo, "how to get painting leads" 10/mo, "google ads for painters" 10/mo. (DataWise)
 
-## 2. Websites for painters (secondary, and the main search opportunity)
+## 2. Websites for painters (secondary)
 
 - Price: from $1,500. (owner approved, Nov 2026)
 - Includes: hosting, the pages the business needs, on-site SEO, sitemap and structure, written content for each service page. (owner, 28 Nov 2026)
 - Fit: painters with no website or a Facebook page only (4 of the 7 first prospects have no website).
 - Proof: 8 Google reviews for websites Saurav built (testimonials.json). None are painters.
-- Words painters use: "websites for painters" 210/mo, "website for painters" 210/mo (one cluster), "painter website" 260/mo (intent unclear: may be people looking up a painter). (DataWise)
+- Words painters use: "painting company website" 10/mo, "painter website design" 10/mo. NOT "websites for painters" / "website for painters" (210/mo): People Also Ask shows those searchers are artists. "painter website" 260/mo: intent unclear until the results page is checked. (DataWise, 5 Dec 2026)
 
 ## 3. Free painter audit (entry offer, not a paid service)
 
