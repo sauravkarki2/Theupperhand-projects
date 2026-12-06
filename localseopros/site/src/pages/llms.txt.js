@@ -14,7 +14,7 @@ export function GET() {
     "",
     `> ${site.name} is ${site.owner}'s local SEO business in ${site.locality} ${site.region}, Australia. He works with one trade, painters in Melbourne: getting painting businesses into the Google map pack, onto page one for the suburbs they work in and into AI answers such as ChatGPT, and building SEO-ready websites for them. One person does the work, with no account managers.`,
     "",
-    `- Marketing for painters: three plans at $${site.prices.foundation}, $${site.prices.growth.toLocaleString("en-AU")} and $${site.prices.authority.toLocaleString("en-AU")} a month, founding rate $${site.prices.founding} a month for the first 5 painters, AI search visibility included, month to month, free painter audit first.`,
+    `- Marketing for painters: three plans at $${site.prices.foundation.toLocaleString("en-AU")}, $${site.prices.growth.toLocaleString("en-AU")} and $${site.prices.authority.toLocaleString("en-AU")} a month, one-off setup fee waived on a 6-month commitment, free Google check first.`,
     `- Websites: from $${site.prices.website.toLocaleString("en-AU")}, including hosting, the pages the business needs, on-site SEO and a proper sitemap.`,
     `- Areas: painters anywhere in Melbourne.`,
     `- Contact: ${site.phone}, ${site.email}, ${site.hoursText}.`,

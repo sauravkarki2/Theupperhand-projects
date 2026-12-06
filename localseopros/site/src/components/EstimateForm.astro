@@ -1,7 +1,7 @@
 ---
 // Free audit request form. Posts to the Cloudflare Pages Function at /api/contact, which redirects to /thanks/.
 import { site } from "../data/site.js";
-const { page, heading = "Get your free painter audit" } = Astro.props;
+const { page, heading = "Get your free Google check" } = Astro.props;
 ---
 <section id="estimate" class="scroll-mt-6 bg-ink text-paper" aria-labelledby="estimate-h">
   <div class="mx-auto grid max-w-page gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1.15fr] md:py-20">
@@ -48,7 +48,7 @@ const { page, heading = "Get your free painter audit" } = Astro.props;
           <textarea name="message" rows="3"></textarea>
         </label>
       </div>
-      <button type="submit" class="btn btn-primary mt-6 w-full">Send my free audit request</button>
+      <button type="submit" class="btn btn-primary mt-6 w-full">Send my free Google check request</button>
       <p class="mt-3 text-small text-slate">I only use your details to reply. See the <a href="/privacy-policy/">privacy policy</a>.</p>
     </form>
   </div>

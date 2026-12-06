@@ -3,10 +3,10 @@
   "type": "home",
   "page_name": "Home",
   "title": "SEO for Painters in Melbourne: Get Found | Local SEO Pros",
-  "description": "SEO for painters in Melbourne: get found in the map pack and on page one for the suburbs you paint in. Plans from $990 a month. Get your free painter audit.",
+  "description": "SEO for painters in Melbourne: get found in the map pack and on page one for the suburbs you paint in. Plans from $1,000 a month. Get your free Google check.",
   "target_keyword": "seo for painters",
   "h1": "SEO for painters: I get Melbourne painting businesses found on Google.",
-  "summary": "Local SEO and websites for Melbourne painters, done by one person. Free painter audit first.",
+  "summary": "Local SEO and websites for Melbourne painters, done by one person. Free Google check first.",
   "servicesHeading": "Two ways I help painters win more jobs",
   "servicesIntro": "Most painters start with a marketing plan. If you have no website, or only a Facebook page, a website comes first.",
   "tiles": [
@@ -15,7 +15,7 @@
       "image": "/illustrations/tile-local-seo-800.webp",
       "alt": "Illustration of a neighbourhood map with one business pin standing out",
       "text": "Your Business Profile, reviews, listings and a page for each suburb you want work in, worked on every month. AI visibility included.",
-      "price": "Three plans, from $990 a month"
+      "price": "Three plans, from $1,000 a month"
     },
     {
       "url": "/services/websites-for-painters/",
@@ -32,62 +32,62 @@
   "stepsHeading": "How it works",
   "steps": [
     {
-      "title": "Free painter audit",
+      "title": "Free Google check",
       "text": "I check where you show up in the map listings for your suburb, which firms hold page one, how your reviews compare and whether you have suburb pages. You get a one-page PDF."
     },
     {
       "title": "Pick a plan",
-      "text": "You choose the plan that fits the work you want. Month to month, no lock-in."
+      "text": "You choose the plan that fits the work you want. Commit to 6 months and the setup fee is waived."
     },
     {
       "title": "Monthly work",
-      "text": "Business Profile posts with your before and after photos, review requests, listings and new suburb pages, all done by me."
+      "text": "Profile posts with your job photos, review replies and requests, citations and page fixes, all done by me."
     },
     {
       "title": "Monthly report",
-      "text": "Calls, quote requests, rankings and what I did, in plain English. If it stops paying for itself, you can stop."
+      "text": "Calls, quote requests, rankings and what I did, in plain English."
     }
   ],
   "pricing": {
     "h2": "Three plans, priced in painting jobs",
     "paragraphs": [
       "A whole-house interior repaint on a 3-bedroom home in Melbourne typically costs <strong>$4,000 to $8,000</strong> (<a href=\"https://whatsthedamage.com.au/painter-cost-melbourne/\" rel=\"noopener\">whatsthedamage.com.au, July 2026</a>). So about one job like that a quarter covers the Growth plan.",
-      "My first <strong>5 painters</strong> get a founding rate of <strong>$495 a month</strong>, in return for permission to publish a case study of their results. No GST is charged and every plan is month to month."
+      "A one-off setup fee applies, and it is waived when you commit to 6 months. No GST is charged. Need a new website? That is built separately."
     ],
     "tiers": [
       {
         "name": "Foundation",
         "promise": "Get found",
-        "price": 990,
+        "price": 1000,
         "includes": [
-          "Business Profile optimised for painting",
-          "Review requests to real customers",
-          "Directory clean-up",
-          "4 before and after posts a month",
-          "1 suburb page a month"
+          "Full SEO audit and on-page fixes",
+          "Google Business Profile optimised",
+          "Review replies and a review-request funnel",
+          "Monthly performance report"
         ]
       },
       {
         "name": "Growth",
-        "promise": "Get quote requests",
-        "price": 1490,
+        "promise": "Get calls",
+        "price": 1500,
         "badge": "Most popular",
         "includes": [
-          "Everything in Foundation",
-          "8 to 12 posts a month",
-          "New directory listings",
-          "2 suburb or service pages a month",
-          "Call and quote-form tracking"
+          "Everything in Foundation, plus",
+          "Google posts 2 to 3 times a week (blog and Instagram)",
+          "Local citations and authority building",
+          "Call and conversion tracking",
+          "Weekly work order (active optimisation)"
         ]
       },
       {
         "name": "Authority",
-        "promise": "Own your suburbs",
-        "price": 1990,
+        "promise": "Get ahead",
+        "price": 2000,
         "includes": [
-          "Everything in Growth",
-          "4 suburb or service pages a month",
-          "Tracking against the multi-suburb firms",
+          "Everything in Growth, plus",
+          "New service and location pages monthly",
+          "Content refresh on decaying pages",
+          "Citation scaling and priority reporting",
           "Monthly strategy call"
         ]
       }
@@ -95,7 +95,7 @@
     "includes": []
   },
   "testimonialsHeading": "What website clients say",
-  "testimonialsNote": "These Google reviews are from businesses whose websites I built. None of them are painters yet; painter case studies will come from my founding clients.",
+  "testimonialsNote": "These Google reviews are from businesses whose websites I built. None of them are painters yet; painter case studies will come from my first painter clients.",
   "testimonials": [
     "Rajiv P.",
     "Prakash S.",
@@ -119,7 +119,7 @@
     },
     {
       "q": "How much does SEO for painters cost?",
-      "a": "My plans are $990, $1,490 and $1,990 a month, and the first 5 painters pay a founding rate of $495 a month. No GST is charged and there is no lock-in. See <a href=\"/services/painter-marketing/\">marketing for painters</a> for what each plan includes."
+      "a": "My plans are $1,000, $1,500 and $2,000 a month. A one-off setup fee applies, and it is waived when you commit to 6 months. No GST is charged. See <a href=\"/services/painter-marketing/\">marketing for painters</a> for what each plan includes."
     },
     {
       "q": "Is SEO worth it if I already get work from hipages?",
@@ -130,7 +130,7 @@
       "a": "It builds over months, not days. The first month is mostly fixing your profile, listings and website basics. Your monthly report shows what moved, so you are never guessing."
     },
     {
-      "q": "What is in the free painter audit?",
+      "q": "What is in the free Google check?",
       "a": "Where you show in the map listings for your suburb, which firms hold page one, how your reviews compare, whether you have suburb pages and whether AI tools mention you. It is a one-page PDF, with a short screen recording when that helps."
     },
     {

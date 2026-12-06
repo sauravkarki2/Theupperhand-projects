@@ -27,8 +27,7 @@ Previous positioning (until Dec 2026): local SEO for Australian local businesses
 
 ## Primary call to action
 
-1. "Get your free painter audit" (form). (owner approved the painter switch 5 Dec 2026)
-   > CONFIRM: button wording "Get your free painter audit" vs keeping "Get your free SEO audit"
+1. "Get your free Google check" (form). (owner chose this wording 6 Dec 2026; "free painter audit" read as confusing)
 2. "Or call me directly: 0473 119 978". (owner)
 3. Optional only: "Book a call" via https://calendly.com/saurav-localseopros/30min (owner; never the main button)
 
