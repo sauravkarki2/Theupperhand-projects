@@ -82,12 +82,12 @@ const [main, ...rest] = page.tiles;
   </div>
 </section>
 
-<section class="bg-sand" aria-labelledby="proof-h">
+{page.proof && (<section class="bg-sand" aria-labelledby="proof-h">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8 md:py-20">
     <h2 id="proof-h" class="!mt-0 max-w-[24ch]">{page.proof.h2}</h2>
     {page.proof.paragraphs.map((p) => <p class="prose-measure mt-4" set:html={p} />)}
   </div>
-</section>
+</section>)}
 
 <Testimonials names={page.testimonials} heading={page.testimonialsHeading} note={page.testimonialsNote} />
 

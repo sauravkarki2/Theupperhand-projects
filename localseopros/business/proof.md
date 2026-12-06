@@ -22,15 +22,9 @@
 - Insurance: none. Say nothing about insurance. (owner)
 - Guarantees: none. Never promise rankings (see brand-voice.md never-say list).
 
-## House Painters Brunswick (main proof for painters)
+## House Painters Brunswick
 
-- Saurav's own test lead-gen business, around 2019 to 2021: a basic website, a Facebook page and a Google Business Profile with no reviews, plus ads for a while. (owner)
-- Leads (form submissions, texts, calls) kept coming after the ads stopped. A painter friend closed one, a double-storey whole-house paint job, and paid Saurav $500 cash for the lead. (owner)
-- Showed #1 in the Google map listings for a Brunswick painter search on 5 Dec 2026. (DataForSEO map results, located in Brunswick)
-- Owner no longer has access to its Search Console or call data. (owner)
-- Wording rule: present it as "my own painting site", never as a client result.
-- Planned: a Google review on the Local SEO Pros profile from the painter who got the leads, and possibly a Messenger testimonial (with his written OK to publish). Neither exists yet.
-> CONFIRM: send the review text once it is posted, so it can go in testimonials.json
+- Not used. Owner said on 6 Dec 2026 it is no longer relevant. Do not mention it on the website or in pitches.
 
 ## Your own results (planned proof)
 

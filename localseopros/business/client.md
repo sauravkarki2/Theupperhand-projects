@@ -48,7 +48,7 @@ Previous positioning (until Dec 2026): local SEO for Australian local businesses
 4. No lock-in contracts: month to month. (owner: "yes if needed")
 5. Building websites for Melbourne businesses since 2025. (owner)
 6. Free audit up front, so a painter sees the work before paying. (owner approved offer)
-7. Proof in the trade: Saurav's own painting lead-gen site, House Painters Brunswick, showed #1 in Brunswick's Google map listings on 5 Dec 2026 and earned a $500 referral from one lead. (owner; DataForSEO map results 5 Dec 2026) See proof.md.
+7. (Removed 6 Dec 2026: owner said House Painters Brunswick is no longer relevant; not used as proof.)
 
 - Insurance: none held. The site says nothing about insurance or licences. (owner)
 - Reviews: quote individual reviews only. Do not show an overall "5.0 from 9 reviews" figure, because one of the 9 is from a family member. (owner left the choice to Claude)
