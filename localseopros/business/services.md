@@ -2,11 +2,12 @@
 
 Niche (owner, Dec 2026): local SEO and websites for painters in Melbourne. One trade, one city.
 
-Tier names, inclusions and prices below are PROPOSED by Claude on 5 Dec 2026 and not yet approved by the owner. No GST charged (owner not registered). Month to month. (owner, earlier)
+Tiers, prices and terms set by the owner on 6 Dec 2026 (copied from his course offer deck). No GST charged (owner not registered).
 
-> CONFIRM: tier prices $990 / $1,490 / $1,990 a month
-> CONFIRM: founding rate $495 a month for the first 5 painters, in exchange for a case study
-> CONFIRM: month to month, or a setup fee waived on a 6-month term
+- Terms: one-off setup fee, waived on a 6-month commitment. (owner) > CONFIRM: setup fee amount; the deck line read "Setup fee = 3 months", not stated on the website.
+- No founding rate. (owner removed it, 6 Dec 2026)
+- Home headline: "SEO for Melbourne painters: be the first painter they call." (owner, 6 Dec 2026)
+- Main button: "Get your free Google check". (owner, 6 Dec 2026)
 
 Customer search words come from DataWise, Australia (location 2036), pulled 5 Dec 2026. Painters rarely add a city to these searches.
 
@@ -14,31 +15,29 @@ Customer search words come from DataWise, Australia (location 2036), pulled 5 De
 
 ## 1. SEO for painters ★ MONEY-MAKER
 
-Getting a painting business into the map pack and page one for the suburbs it wants work in, and recommended by AI answers. Main gap it fixes: a few multi-suburb painting firms rank a page for every suburb, so well-reviewed local painters lose page one (Google results, 5 Dec 2026, see research/serp-notes.md).
+### Foundation: "Get found", $1,000/month
+- Full SEO audit + on-page fixes
+- Google Business Profile optimised
+- Review replies + review-request funnel
+- Monthly performance report
 
-### Foundation: "Get found", $990/month (proposed)
-- Google Business Profile optimised for painting services
-- Review requests sent to real customers (no incentives)
-- Directory clean-up
-- 4 before/after posts a month
-- 1 suburb page a month
-
-### Growth: "Get quote requests", $1,490/month (proposed, lead tier, "Most popular")
+### Growth: "Get calls", $1,500/month ("Most popular")
 - Everything in Foundation, plus
-- 8 to 12 posts a month
-- New directory listings
-- 2 suburb or service pages a month
-- Call and quote-form tracking
+- Google posts 2 to 3 times a week (blog + Instagram)
+- Local citations & authority building
+- Call & conversion tracking
+- Weekly work order (active optimisation)
 
-### Authority: "Own your suburbs", $1,990/month (proposed)
+### Authority: "Get ahead", $2,000/month
 - Everything in Growth, plus
-- 4 suburb or service pages a month
-- Tracking against the multi-suburb firms
+- New service + location pages monthly
+- Content refresh on decaying pages
+- Citation scaling + priority reporting
 - Monthly strategy call
 
-All tiers: AI visibility check (ChatGPT, Claude, Google AI) monthly, monthly report, direct access to Saurav, no account managers. (carried over from the earlier approved plan)
+The website also says every plan includes a monthly AI visibility check (carried over from the earlier approved plan, not in the deck). > CONFIRM: keep or remove.
 
-Pricing logic: a whole-house interior repaint on a 3-bedroom Melbourne home typically costs $4,000 to $8,000, and most Melbourne painting jobs are $315 to $12,600 (whatsthedamage.com.au/painter-cost-melbourne/, July 2026). So about one such job a quarter covers Growth ($4,470 a quarter). The earlier "~$6,500" figure was not stated by the source and is no longer used.
+Pricing logic: a whole-house interior repaint on a 3-bedroom Melbourne home typically costs $4,000 to $8,000 (whatsthedamage.com.au/painter-cost-melbourne/, July 2026), so about one such job a quarter covers Growth ($4,500 a quarter).
 
 Words painters use: "seo for painters" 30/mo, "seo for painting contractors" 20/mo, "painting leads" 20/mo, "marketing for painters" 10/mo, "painter marketing" 10/mo, "painting business marketing" 10/mo, "how to get painting leads" 10/mo, "google ads for painters" 10/mo. (DataWise)
 
