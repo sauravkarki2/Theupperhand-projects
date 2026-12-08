@@ -13,6 +13,20 @@ const { s, cols = false } = Astro.props;
   </div>
 )}
 {s.after?.map((p) => <p set:html={p} />)}
+{s.figure && (
+  <figure class="post-fig">
+    <img
+      src={s.figure.src}
+      srcset={`${s.figure.src} 800w, ${s.figure.src.replace("-800.webp", "-1600.webp")} 1600w`}
+      sizes="(min-width: 1100px) 900px, 100vw"
+      alt={s.figure.alt}
+      width={s.figure.width ?? 800}
+      height={s.figure.height ?? 453}
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+)}
 {s.subsections && (
   <div class="subs">
     {s.subsections.map((sub) => (
@@ -26,6 +40,8 @@ const { s, cols = false } = Astro.props;
 )}
 
 <style>
+  .post-fig { margin: 1.5rem 0 0; max-width: 900px; }
+  .post-fig img { display: block; width: 100%; height: auto; border-radius: 0.75rem; border: 1px solid rgb(20 33 61 / 0.12); }
   .cols { column-gap: 2.5rem; }
   .cols :global(p) { margin-top: 0 !important; margin-bottom: 1em; break-inside: avoid; }
   @media (min-width: 900px) { .cols { columns: 2; margin-top: 1rem; } }

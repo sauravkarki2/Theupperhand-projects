@@ -4,7 +4,7 @@
 import SectionBody from "./SectionBody.astro";
 import Visual from "./Visual.astro";
 const { sections, wide = false, variant = "prose" } = Astro.props;
-const kindOf = (s) => (s.visual ? "visual" : s.table ? "table" : s.subsections ? "subs" : s.list ? "list" : "plain");
+const kindOf = (s) => (s.visual ? "visual" : s.figure ? "figure" : s.table ? "table" : s.subsections ? "subs" : s.list ? "list" : "plain");
 const blocks = [];
 if (variant === "panels") {
   let flip = false;
