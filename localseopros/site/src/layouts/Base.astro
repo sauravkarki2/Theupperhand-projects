@@ -11,6 +11,9 @@ const { page } = Astro.props;
 const canonical = new URL(page.url, Astro.site).href;
 const graph = JSON.stringify(buildGraph(page));
 const ogImage = page.image?.src ?? "/img/band-home-1600.webp";
+// GA4 measurement ID (looks like G-XXXXXXXXXX). Leave empty to switch tracking off.
+const GA_ID = "G-1R15SE59TP";
+const isThanks = page.url === "/thanks/";
 ---
 <!doctype html>
 <html lang="en-AU">
@@ -33,6 +36,14 @@ const ogImage = page.image?.src ?? "/img/band-home-1600.webp";
     <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
     <meta property="og:locale" content="en_AU" />
     <script type="application/ld+json" set:html={graph} />
+    {GA_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>}
+    {GA_ID && <script is:inline define:vars={{ GA_ID, isThanks }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", GA_ID);
+      if (isThanks) gtag("event", "generate_lead", { form: "contact" });
+    </script>}
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-30 focus:bg-paper focus:px-4 focus:py-2">Skip to content</a>
