@@ -2,7 +2,7 @@
 import { linkTo } from "../lib/pages.js";
 const { urls, heading = "Related services", blog } = Astro.props;
 const items = urls.map((u) => linkTo(u));
-const post = blog ? linkTo(blog) : null;
+const posts = (Array.isArray(blog) ? blog : blog ? [blog] : []).map((u) => linkTo(u));
 ---
 <section class="bg-paper" aria-labelledby="related-h">
   <div class="mx-auto max-w-page px-5 py-14 sm:px-8">
@@ -14,12 +14,12 @@ const post = blog ? linkTo(blog) : null;
           <span class="mt-2 block text-slate">{p.summary}</span>
         </a>
       ))}
-      {post && (
+      {posts.map((post) => (
         <a href={post.url} class="group rounded-card border border-ink/12 bg-sand p-5 text-ink no-underline hover:border-teal-deep">
           <span class="text-small font-semibold uppercase tracking-wider text-slate">From the blog</span>
           <span class="mt-1 block font-display text-[1.25rem] font-semibold group-hover:underline">{post.page_name}</span>
         </a>
-      )}
+      ))}
     </div>
   </div>
 </section>

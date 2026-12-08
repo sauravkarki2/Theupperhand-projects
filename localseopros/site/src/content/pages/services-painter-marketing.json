@@ -181,7 +181,10 @@
   "related": [
     "/services/websites-for-painters/"
   ],
-  "relatedBlog": "/blog/how-to-get-painting-leads/",
+  "relatedBlog": [
+    "/blog/how-to-get-painting-leads/",
+    "/blog/how-to-market-a-painting-company/"
+  ],
   "faqs": [
     {
       "q": "Which plan should I start with?",
